@@ -24,7 +24,9 @@ p+p { margin-top: .7rem }
 .top,.foot,.brand,nav,.actions { display: flex; align-items: center; flex-wrap: wrap }
 .top,.foot { justify-content: space-between; gap: .6rem; padding-block: 1.2rem; border-bottom: 1px solid var(--line) }
 .brand { text-decoration: none; font-weight: 700; gap: .7rem; font-size: 1.08rem }
-.brand b { background: var(--accent); color: var(--bg); border-radius: .45rem; padding: .32rem .5rem; letter-spacing: -.07em }
+.brand img { display: block; border-radius: 50%; width: 2.75rem; height: 2.75rem }
+.resume-link { border: 1px solid var(--line); padding: .5rem 1rem; border-radius: 2rem; font-weight: 600; text-decoration: none }
+.resume-link:hover { border-color: var(--accent) }
 nav { gap: clamp(.85rem,3vw,2rem) }
 nav a { padding-block: .5rem; text-decoration: none; font-size: .96rem; font-weight: 500 }
 .hero,.about,.cards { display: grid; gap: 1.5rem }
@@ -43,7 +45,7 @@ nav a { padding-block: .5rem; text-decoration: none; font-size: .96rem; font-wei
 .hero-art::before { content: ""; position: absolute; inset: -2% -2% 3% 2%; z-index: -1; border: 1px solid #9dbd7e; border-radius: 49% 49% 1.4rem 1.4rem }
 .contours { position: absolute; inset: 52% -3% 0 -4%; overflow: hidden; border-radius: 0 0 1.4rem 1.4rem; pointer-events: none }
 .contours i { position: absolute; inset: calc(57% + var(--i)*3.2%) -32% -80% -25%; border: 1px solid #c5ff78a0; border-radius: 50%; transform: rotate(-16deg) }
-.work,.about,.contact { padding-block: clamp(3rem,7vw,5.5rem) }
+.work,.about,.training,.contact { padding-block: clamp(3rem,7vw,5.5rem) }
 .section-title>p:last-child,.contact>p:not(.eyebrow) { margin-top: .7rem; color: var(--muted) }
 .cards { gap: 1rem; margin-top: 2rem }
 .card { display: flex; position: relative; border: 1px solid var(--line); border-radius: 1rem; background: var(--panel) }
@@ -68,10 +70,40 @@ dd { margin: 0; color: var(--muted) }
 .detail section { padding-block: 1.7rem; border-top: 1px solid var(--line) }
 .detail h2 { font-size: clamp(1.75rem,4vw,2.55rem); margin-bottom: .8rem }
 .detail .button { margin-top: 1rem }
-.resume .button { margin-bottom: 2rem }
+.resume .actions { margin: 1.1rem 0 2rem }
+.resume .actions .button { margin: 0; color: var(--ink); background: transparent }
+.resume .actions .primary { background: var(--accent); color: var(--bg) }
+.resume .social { margin: .75rem 0 }
+.resume strong { color: var(--ink) }
+.resume p,.contact p,.social a { overflow-wrap: anywhere }
+.social,.case-actions,.profile-links { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.15rem }
+.social a { font-weight: 500 }
+.case-actions { margin-top: auto; line-height: 1.6; gap: .5rem 1rem }
+.case-actions a { color: var(--accent); font-weight: 600; padding-block: .35rem }
+.next-study { justify-content: space-between; border-top: 1px solid var(--line); padding-top: 1rem; color: var(--accent) }
+.next-study a { text-decoration: underline }
+.training-grid { display: grid; gap: 2rem; margin-top: 2rem }
+.training-grid h3,#profiles h3 { font-size: 1.35rem; letter-spacing: -.025em; line-height: 1.25 }
+.training-grid strong { display: block; font-size: clamp(3.5rem,6.2vw,5.1rem); font-weight: 500; letter-spacing: -.055em; color: var(--accent); font-variant-numeric: tabular-nums }
+.training-grid p { max-width: 52ch; margin-top: .75rem; color: var(--muted); font-size: 1.07rem }
+.profile-links { margin: 1.5rem 0 2.35rem; gap: .5rem 1.25rem }
+.profile-links a { padding-block: .35rem; color: var(--accent); font-weight: 600 }
+.story { display: inline-block; font-size: 1.08rem; margin-top: .6rem; max-width: 36ch }
+.dataset-links { list-style: none; margin: 1rem 0 0; padding: 0 }
+.dataset-links li { border-top: 1px solid var(--line) }
+.dataset-links a { text-decoration: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; padding: 1rem 0 }
+.dataset-links strong { text-decoration: underline; text-underline-offset: .23em }
+.dataset-links span { color: var(--muted); font-size: .94rem }
+@media(min-width: 42rem) {
+  .training-grid { grid-template-columns: 1.1fr 1fr; gap: 1.5rem }
+  .training-grid>div:first-child { padding-right: 1.25rem }
+  #profiles>div:first-child { padding-right: 1rem }
+}
 .resume h3 { font-size: 1.3rem; letter-spacing: -.015em }
-@media(max-width: 39rem) {
-  .top nav { width: 100%; justify-content: space-between; gap: .4rem }
+@media(max-width: 50rem) {
+  .top nav { order: 3; width: 100%; justify-content: space-between; gap: .4rem }
+  .top nav a { font-size: clamp(.875rem,3.6vw,.96rem) }
+  .resume-link { padding: .45rem .75rem; font-size: .94rem }
   .button { font-size: .95rem; padding: .72rem .92rem }
 }
 @media(min-width: 42rem) {
@@ -95,11 +127,12 @@ dd { margin: 0; color: var(--muted) }
 }
 @media print {
   :root { color-scheme: light; --bg: white; --ink: black; --muted: #222; --line: #bbb; font-size: 10pt }
-  .skip,.top,.foot,.button { display: none }
+  .skip,.top,.foot,.button,.resume .actions { display: none }
   .resume { width: 100%; max-width: none; padding: 0 }
   .resume h1 { font-size: 28pt }
   .resume h2 { font-size: 16pt; margin-bottom: .4rem }
   .resume .intro,.resume p,.resume dl { margin: .35rem 0 }
   .resume section { padding: .7rem 0; break-inside: avoid }
+  .resume section:nth-of-type(3) { break-before: page }
   .resume dl div { padding: .35rem 0 }
 }

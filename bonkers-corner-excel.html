@@ -1,39 +1,112 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Bonkers Corner Excel Project Brief | Arjun Gupta</title>
-<meta name="description" content="Retail analytics workbook. How can an Excel workbook make retail performance easier to review?">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bonkers Corner Sales and Margin Analysis in Excel | Arjun Gupta</title>
+<meta name="description" content="Arjun Gupta’s Excel dashboard compares sales and margins across 74,625 simulated retail transactions, including Black Friday and regular sales.">
+<meta name="author" content="Arjun Gupta">
 <link rel="canonical" href="https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html">
-<meta property="og:title" content="Bonkers Corner Excel Project Brief | Arjun Gupta">
-<meta property="og:description" content="Retail analytics workbook. How can an Excel workbook make retail performance easier to review?">
-<meta property="og:url" content="https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html">
-<meta property="og:type" content="article">
-<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="192x192" href="/arjun-analyst.png">
+<link rel="apple-touch-icon" href="/arjun-analyst.png">
 <link rel="stylesheet" href="/style.css">
-<meta property="og:image" content="https://arjunguptadataanalyst.github.io/arjun-gupta.webp">
-<meta property="og:image:alt" content="Arjun Gupta, Data Analyst">
-<meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#101811">
+<meta property="og:site_name" content="Arjun Analyst">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bonkers Corner Sales and Margin Analysis in Excel | Arjun Gupta">
+<meta property="og:description" content="Arjun Gupta’s Excel dashboard compares sales and margins across 74,625 simulated retail transactions, including Black Friday and regular sales.">
+<meta property="og:url" content="https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html">
+<meta property="og:image" content="https://arjunguptadataanalyst.github.io/arjun-gupta.webp">
+<meta property="og:image:alt" content="Arjun Gupta, data analyst in New Delhi">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Bonkers Corner Sales and Margin Analysis in Excel",
+      "url": "https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html",
+      "mainEntityOfPage": "https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html",
+      "description": "Arjun Gupta’s Excel dashboard compares sales and margins across 74,625 simulated retail transactions, including Black Friday and regular sales.",
+      "author": {
+        "@type": "Person",
+        "name": "Arjun Gupta",
+        "@id": "https://arjunguptadataanalyst.github.io/#arjun",
+        "url": "https://arjunguptadataanalyst.github.io/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Arjun Analyst",
+        "url": "https://arjunguptadataanalyst.github.io/",
+        "@id": "https://arjunguptadataanalyst.github.io/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Arjun Analyst",
+          "item": "https://arjunguptadataanalyst.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Bonkers Corner",
+          "item": "https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
-<body><a class="skip" href="#main">Skip to content</a>
-<header class="shell top"><a class="brand" href="/"><b>AG</b><span>Arjun Analyst</span></a>
-<nav aria-label="Main navigation"><a href="/#work">Work</a><a href="/#about">About</a><a href="/resume.html">Résumé</a><a href="/#contact">Contact</a></nav>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell top">
+  <a class="brand" href="/"><img src="/arjun-analyst.png" alt="" width="44" height="44"><span>Arjun Analyst</span></a>
+  <nav aria-label="Main navigation">
+    <a href="/#work">Work</a>
+    <a href="/#about">About</a>
+    <a href="/#training">Training</a>
+    <a href="/#profiles">Profiles</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+  <a class="resume-link" href="/resume.html">Résumé</a>
 </header>
 <main id="main" tabindex="-1" class="shell detail"><a class="case-link" href="/#work">All projects</a>
 <article>
 <header>
-<p class="eyebrow">Excel · Independent study · Project brief</p>
+<p class="eyebrow">Excel · Independent study · Simulated data</p>
 <h1>Bonkers Corner</h1>
-<p class="intro">Retail analytics workbook</p>
+<p class="intro">Black Friday generated ₹1.49 crore in simulated net sales. Its margin was 31%, compared with 47% for regular sales.</p>
 </header>
 <section>
-<h2>Business question</h2>
-<p>How can an Excel workbook make retail performance easier to review?</p></section>
+<h2>What did the promotion cost in margin?</h2>
+<p>I compared promotional and regular sales to understand how much margin the business retained for each rupee of net sales in the simulation.</p>
+</section>
 <section>
-<h2>Analysis plan</h2>
-<p>Start by checking whether each row represents an order or an individual item. For orders with several items, count each order ID once when calculating average order value. Compare the monthly totals against the original sales records before building the summary view.</p></section>
+<h2>The Excel dashboard</h2>
+<p>I built a dashboard from 74,625 simulated retail transactions using 12 PivotTables, six charts and four slicers. The dashboard lets a reader compare products, locations and promotional periods under the same filters.</p>
+</section>
 <section>
-<h2>Project scope</h2>
-<p>This brief outlines a proposed Excel analysis. The workbook and results are pending review.</p></section></article></main>
-<footer class="shell foot"><span>Arjun Gupta · New Delhi, India</span><a href="https://github.com/arjunguptadataanalyst">GitHub</a></footer>
-</body></html>
+<h2>What the comparison showed</h2>
+<p>The Black Friday margin was 16 percentage points below the regular sales margin. I recommended reviewing discount levels by product before expanding the promotion.</p>
+</section>
+</article>
+<nav class="next-study" aria-label="Case study navigation"><a href="/#work">All projects</a><a href="/airtel-telecom-sql.html">Next study · Airtel Telecom</a></nav>
+</main>
+<footer class="shell foot">
+  <span>Arjun Gupta · New Delhi, India</span>
+  <div class="social" role="group" aria-label="Professional profiles">
+    <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/">LinkedIn</a>
+    <a rel="me" href="https://github.com/arjunguptadataanalyst">GitHub</a>
+    <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst">Kaggle</a>
+    <a rel="me" href="https://arjunguptadataanalyst.medium.com/">Medium</a>
+    <a rel="me" href="https://about.me/arjunguptadataanalyst">About.me</a>
+  </div>
+</footer>
+</body>
+</html>

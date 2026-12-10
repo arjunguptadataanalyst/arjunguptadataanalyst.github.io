@@ -1,39 +1,112 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Online Bookstore SQL Case Study | Arjun Gupta</title>
-<meta name="description" content="Relational database &amp; sales analysis. How can an online bookstore track customer spending, book demand and inventory using related tables?">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Online Bookstore Inventory Analysis in SQL | Arjun Gupta</title>
+<meta name="description" content="Arjun Gupta used SQL Server to compare orders with stock across three tables and flag 30 book titles for inventory reconciliation.">
+<meta name="author" content="Arjun Gupta">
 <link rel="canonical" href="https://arjunguptadataanalyst.github.io/online-bookstore-sql.html">
-<meta property="og:title" content="Online Bookstore SQL Case Study | Arjun Gupta">
-<meta property="og:description" content="Relational database &amp; sales analysis. How can an online bookstore track customer spending, book demand and inventory using related tables?">
-<meta property="og:url" content="https://arjunguptadataanalyst.github.io/online-bookstore-sql.html">
-<meta property="og:type" content="article">
-<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="192x192" href="/arjun-analyst.png">
+<link rel="apple-touch-icon" href="/arjun-analyst.png">
 <link rel="stylesheet" href="/style.css">
-<meta property="og:image" content="https://arjunguptadataanalyst.github.io/arjun-gupta.webp">
-<meta property="og:image:alt" content="Arjun Gupta, Data Analyst">
-<meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#101811">
+<meta property="og:site_name" content="Arjun Analyst">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Online Bookstore Inventory Analysis in SQL | Arjun Gupta">
+<meta property="og:description" content="Arjun Gupta used SQL Server to compare orders with stock across three tables and flag 30 book titles for inventory reconciliation.">
+<meta property="og:url" content="https://arjunguptadataanalyst.github.io/online-bookstore-sql.html">
+<meta property="og:image" content="https://arjunguptadataanalyst.github.io/arjun-gupta.webp">
+<meta property="og:image:alt" content="Arjun Gupta, data analyst in New Delhi">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Online Bookstore Inventory Analysis in SQL",
+      "url": "https://arjunguptadataanalyst.github.io/online-bookstore-sql.html",
+      "mainEntityOfPage": "https://arjunguptadataanalyst.github.io/online-bookstore-sql.html",
+      "description": "Arjun Gupta used SQL Server to compare orders with stock across three tables and flag 30 book titles for inventory reconciliation.",
+      "author": {
+        "@type": "Person",
+        "name": "Arjun Gupta",
+        "@id": "https://arjunguptadataanalyst.github.io/#arjun",
+        "url": "https://arjunguptadataanalyst.github.io/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Arjun Analyst",
+        "url": "https://arjunguptadataanalyst.github.io/",
+        "@id": "https://arjunguptadataanalyst.github.io/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Arjun Analyst",
+          "item": "https://arjunguptadataanalyst.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Online Bookstore",
+          "item": "https://arjunguptadataanalyst.github.io/online-bookstore-sql.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
-<body><a class="skip" href="#main">Skip to content</a>
-<header class="shell top"><a class="brand" href="/"><b>AG</b><span>Arjun Analyst</span></a>
-<nav aria-label="Main navigation"><a href="/#work">Work</a><a href="/#about">About</a><a href="/resume.html">Résumé</a><a href="/#contact">Contact</a></nav>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell top">
+  <a class="brand" href="/"><img src="/arjun-analyst.png" alt="" width="44" height="44"><span>Arjun Analyst</span></a>
+  <nav aria-label="Main navigation">
+    <a href="/#work">Work</a>
+    <a href="/#about">About</a>
+    <a href="/#training">Training</a>
+    <a href="/#profiles">Profiles</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+  <a class="resume-link" href="/resume.html">Résumé</a>
 </header>
 <main id="main" tabindex="-1" class="shell detail"><a class="case-link" href="/#work">All projects</a>
 <article>
 <header>
-<p class="eyebrow">SQL · Independent study · Dataset source unverified</p>
+<p class="eyebrow">SQL Server · Independent database study</p>
 <h1>Online Bookstore</h1>
-<p class="intro">Relational database &amp; sales analysis</p>
+<p class="intro">I flagged 30 titles where the recorded order quantity exceeded listed stock.</p>
 </header>
 <section>
-<h2>Business question</h2>
-<p>How can an online bookstore track customer spending, book demand and inventory using related tables?</p></section>
+<h2>Which books need an inventory check?</h2>
+<p>A bookstore needs a way to identify titles whose order records and inventory counts warrant a second look. I compared demand and stock at the title level.</p>
+</section>
 <section>
-<h2>Method</h2>
-<p>The Microsoft SQL Server case study connects customers, products and transactions with primary and foreign keys. Bulk imports populate the tables, while joins and aggregations support the reporting queries.</p></section>
+<h2>The database</h2>
+<p>I designed three related tables for books, customers and orders, linked them with primary and foreign keys, and imported 1,500 records. I wrote 20 SQL queries covering sales, demand and inventory.</p>
+</section>
 <section>
-<h2>Project scope</h2>
-<p>The database contains 1,500 records across three tables. The 20 queries cover customer spending, title demand and inventory. A left join from books to sales also lets the analysis retain titles with zero orders.</p></section></article></main>
-<footer class="shell foot"><span>Arjun Gupta · New Delhi, India</span><a href="https://github.com/arjunguptadataanalyst">GitHub</a></footer>
-</body></html>
+<h2>From query to review list</h2>
+<p>The comparison produced a shortlist of 30 titles for inventory reconciliation. A follow-up check would align the order dates with the stock count date and account for any replenishments.</p>
+</section>
+</article>
+<nav class="next-study" aria-label="Case study navigation"><a href="/#work">All projects</a><a href="/walmart-sql.html">Next study · Walmart</a></nav>
+</main>
+<footer class="shell foot">
+  <span>Arjun Gupta · New Delhi, India</span>
+  <div class="social" role="group" aria-label="Professional profiles">
+    <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/">LinkedIn</a>
+    <a rel="me" href="https://github.com/arjunguptadataanalyst">GitHub</a>
+    <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst">Kaggle</a>
+    <a rel="me" href="https://arjunguptadataanalyst.medium.com/">Medium</a>
+    <a rel="me" href="https://about.me/arjunguptadataanalyst">About.me</a>
+  </div>
+</footer>
+</body>
+</html>
