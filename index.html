@@ -9,7 +9,8 @@
 <link rel="canonical" href="https://arjunguptadataanalyst.github.io/">
 <link rel="icon" type="image/png" sizes="192x192" href="/arjun-analyst.png?v=2">
 <link rel="apple-touch-icon" href="/arjun-analyst.png?v=2">
-<link rel="stylesheet" href="/style.css?v=2">
+<link rel="stylesheet" href="/style.css?v=3">
+<script defer src="/motion.js?v=3"></script>
 <meta name="theme-color" content="#101811">
 <meta property="og:site_name" content="Arjun Analyst">
 <meta property="og:type" content="website">
@@ -123,7 +124,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="shell top">
+<header class="shell top" id="home">
   <a class="brand" href="/"><img src="/arjun-analyst.png?v=2" alt="" width="44" height="44"><span>Arjun Analyst</span></a>
   <nav aria-label="Main navigation">
     <a href="/#work">Work</a>
@@ -143,10 +144,10 @@
 <div class="hero-art"><img src="/arjun-gupta.webp?v=2" width="1080" height="1440" fetchpriority="high" alt="Arjun Gupta">
 <div class="contours" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i></div></div></section>
 <section class="shell work" id="work">
-  <div class="section-title">
+  <div class="section-title" id="projects">
     <p class="eyebrow">PORTFOLIO</p>
     <h2>Selected work</h2>
-    <p>Six independent case studies. Each finding describes the data used in that project.</p>
+    <p>Six independent case studies. Each finding describes the data used in that project. <a href="https://www.linkedin.com/in/arjunguptadataanalyst/details/projects/">Projects on LinkedIn</a></p>
   </div>
   <div class="cards">
   <article class="card">
@@ -207,17 +208,40 @@
 </section>
 <section class="shell about" id="about">
   <div>
-    <p class="eyebrow">PROFESSIONAL EXPERIENCE</p>
+    <p class="eyebrow">ABOUT</p>
     <h2>My background</h2>
     <a class="case-link" href="/resume.html">View full résumé</a>
+    <nav class="section-nav" aria-label="Explore my background">
+      <a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#credentials">Credentials</a><a href="#datasets">Datasets</a><a href="#insights">Writing</a>
+    </nav>
   </div>
   <div>
-    <p>I’m Arjun Gupta, a data analyst based in New Delhi. I joined Delhi School of Skill Development as an intern in June 2023 and became Lead Data Analyst in December 2025.</p>
-    <p>I build Power BI dashboards for institutional reporting. Before sharing a report, I check each total against the source data and investigate discrepancies with SQL, Excel and Python.</p>
+    <p>I’m Arjun Gupta, a data analyst in New Delhi. My work in analytics architecture starts with a reporting question. I design the tables, check the source records and build a dashboard that someone can use to make a decision.</p>
+    <p>I have more than three years of experience including my internship. At Delhi School of Skill Development, I’ve built 10+ interactive Power BI dashboards for reporting and demonstrations.</p>
+  </div>
+</section>
+<section class="shell about" id="experience" aria-labelledby="experience-title">
+  <div>
+    <h2 id="experience-title">Professional experience</h2>
+    <p><a href="https://www.linkedin.com/school/delhi-school-of-skill-development/">Delhi School of Skill Development</a> · New Delhi</p>
+    <a class="case-link" href="https://www.linkedin.com/in/arjunguptadataanalyst/details/experience/">Experience on LinkedIn</a>
+  </div>
+  <div>
+    <dl class="experience-list">
+      <div><dt>Lead Data Analyst · December 2025 to present</dt><dd>I design institutional reports, define KPIs in DAX and reconcile Power BI totals with source data. I use SQL, Python and Excel to build reporting workflows that can be run again as new records arrive.</dd></div>
+      <div><dt>Data Analyst · August 2023 to December 2025</dt><dd>I queried data in SQL Server to investigate anomalies, then used Python, Power BI and Tableau to show where the numbers changed.</dd></div>
+      <div><dt>Data Analyst Intern · June to August 2023</dt><dd>I prepared and validated records in SQL and Excel for dashboards used in institutional planning.</dd></div>
+    </dl>
+  </div>
+</section>
+<section class="shell about" id="skills" aria-labelledby="skills-title">
+  <div><h2 id="skills-title">Tools &amp; methods</h2><a class="case-link" href="https://www.linkedin.com/in/arjunguptadataanalyst/details/skills/">Skills on LinkedIn</a></div>
+  <div>
     <dl>
-      <div><dt>Databases</dt><dd>SQL Server, T-SQL, window functions and stored procedures</dd></div>
-      <div><dt>Analysis</dt><dd>Python, pandas, NumPy, Matplotlib and Advanced Excel</dd></div>
-      <div><dt>Reporting</dt><dd>Power BI, DAX, Power Query, Tableau and Looker Studio</dd></div>
+      <div><dt>SQL &amp; databases</dt><dd>SQL Server, T-SQL and MySQL. I design normalised schemas, define keys and constraints, bulk-load records and work with transactions. My queries use joins, subqueries, CTEs, window functions, views and stored procedures. <a href="/airtel-telecom-sql.html">Explore the Airtel database</a>.</dd></div>
+      <div><dt>Business intelligence</dt><dd>Power BI, Tableau and Looker Studio for KPI reporting. I use Power Query to prepare data and DAX to define measures. <a href="/retail-sales-power-bi.html">See the retail dashboard study</a>.</dd></div>
+      <div><dt>Python &amp; statistics</dt><dd>pandas, NumPy and Matplotlib for exploratory analysis, customer comparisons, performance measures and visualisation. <a href="/itc-hotels-python.html">See the hotel booking analysis</a>.</dd></div>
+      <div><dt>Data preparation &amp; modelling</dt><dd>Advanced Excel, data cleaning, validation and relational and dimensional modelling. <a href="/bonkers-corner-excel.html">See the Excel margin analysis</a>.</dd></div>
     </dl>
   </div>
 </section>
@@ -246,11 +270,11 @@
     <a rel="me" href="https://arjunguptadataanalyst.medium.com/">Medium</a>
     <a rel="me" href="https://about.me/arjunguptadataanalyst">About.me</a>
     </div>
-    <h3>On Medium</h3>
-    <a class="story" href="https://arjunguptadataanalyst.medium.com/arjun-gupta-what-i-actually-do-as-a-data-analyst-in-india-dce322c196cf">What I actually do as a data analyst in India</a>
+    <a class="case-link" href="#insights">Browse my articles and posts</a>
   </div>
-  <div>
+  <div id="datasets">
     <h3>Datasets on Kaggle</h3>
+    <p>Practice data for exploring retail, hospitality, automotive and food-service questions.</p>
     <ul class="dataset-links">
     <li><a href="https://www.kaggle.com/datasets/arjunguptadatanalyst/itc-hotels-sales"><strong>ITC Hotels</strong><span>Hospitality · Synthetic bookings</span></a></li>
     <li><a href="https://www.kaggle.com/datasets/arjunguptadatanalyst/apple-india-sales-analysis-dataset-arjun-gupta"><strong>Apple India</strong><span>Consumer electronics</span></a></li>
@@ -258,7 +282,105 @@
     <li><a href="https://www.kaggle.com/datasets/arjunguptadatanalyst/maruti-suzuki-sales-dataset-arjun-gupta"><strong>Maruti Suzuki</strong><span>Automotive sales</span></a></li>
     <li><a href="https://www.kaggle.com/datasets/arjunguptadatanalyst/bittoo-tikki-sales-analytics-dataset-india"><strong>Bittoo Tikki</strong><span>Food service · Simulated sales</span></a></li>
     </ul>
+    <a class="case-link" href="https://www.kaggle.com/arjunguptadatanalyst">All Kaggle contributions</a>
   </div>
+</section>
+<section class="shell about" id="education" aria-labelledby="education-title">
+  <div><h2 id="education-title">Education</h2><a class="case-link" href="https://www.linkedin.com/in/arjunguptadataanalyst/details/education/">Education on LinkedIn</a></div>
+  <dl>
+    <div><dt>B.Sc. Physical Sciences with Computer Science</dt><dd>Keshav Mahavidyalaya, University of Delhi. I studied mathematics, physics and computer science from 2021 to 2024 and completed the degree in 2025.</dd></div>
+    <div><dt>Core Programming and Analytics</dt><dd>Additional professional learning at Delhi School of Skill Development.</dd></div>
+  </dl>
+</section>
+<section class="shell about" id="credentials" aria-labelledby="credentials-title">
+  <div>
+    <h2 id="credentials-title">Credentials &amp; learning</h2>
+    <p>Open a topic to see the courses, assessments and practice programmes I’ve completed.</p>
+    <a class="case-link" href="https://www.linkedin.com/in/arjunguptadataanalyst/details/certifications/">Credentials on LinkedIn</a>
+  </div>
+  <div>
+    <details class="credential-group" open>
+      <summary>SQL &amp; databases</summary>
+      <ul>
+        <li><a href="https://www.hackerrank.com/certificates/257d8d878d81">SQL (Advanced)</a> · HackerRank · June 2024</li>
+        <li><a href="https://www.hackerrank.com/certificates/078ad08dec88">SQL (Intermediate)</a> · HackerRank · November 2025</li>
+        <li><a href="https://www.hackerrank.com/certificates/f37838992364">SQL (Basic)</a> · HackerRank · November 2023</li>
+      </ul>
+    </details>
+    <details class="credential-group">
+      <summary>Python &amp; programming</summary>
+      <ul>
+        <li><a href="https://www.hackerrank.com/certificates/8b38ec7876c7">Python (Basic)</a> · HackerRank · September 2023</li>
+        <li><a href="https://www.coursera.org/account/accomplishments/specialization/L2C8WHHHFT7E">Python for Everybody Specialization</a> · University of Michigan · April 2024</li>
+        <li><a href="https://www.coursera.org/verify/HLP4VUVJ3TF8">Data Analysis with Python</a> · IBM · November 2023 · <a href="https://www.credly.com/badges/4ba5a3e7-2e99-4910-a913-281bd41c91a1/public_url">IBM digital badge</a></li>
+        <li>Retrieving, Processing, and Visualizing Data with Python (capstone) · University of Michigan · April 2024</li>
+        <li>Using Databases with Python · University of Michigan · April 2024</li>
+        <li><a href="https://www.coursera.org/verify/5RHYTFU8566C">Using Python to Access Web Data</a> · University of Michigan · March 2024</li>
+        <li><a href="https://www.coursera.org/verify/WG3BJRVDDFFN">Python Data Structures</a> · University of Michigan · December 2023</li>
+        <li><a href="https://www.coursera.org/verify/Q72KS2U7UX43">Programming for Everybody (Getting Started with Python)</a> · University of Michigan · December 2023</li>
+      </ul>
+    </details>
+    <details class="credential-group">
+      <summary>AI &amp; professional learning</summary>
+      <ul>
+        <li>Python &amp; Artificial Intelligence Bootcamp · DevTown · November–December 2023</li>
+        <li>Gemini Certified Faculty · Google for Education · March 2026 to March 2029</li>
+        <li>Gemini Certified Educator · Google for Education · November 2025 to November 2028</li>
+        <li>Introduction to Generative AI · Google · February 2024</li>
+      </ul>
+    </details>
+    <details class="credential-group">
+      <summary>Analytics &amp; Excel</summary>
+      <ul>
+        <li><a href="https://www.credly.com/badges/f7d32538-5b17-4456-9340-1daa362e4276">Data Analytics Essentials</a> · Cisco · April 2024</li>
+        <li><a href="https://www.coursera.org/verify/E1G7ZTMALRWE">Preparing Data for Analysis with Microsoft Excel</a> · Microsoft · August 2024</li>
+        <li><a href="https://www.coursera.org/verify/54QB6WL83DV7">Foundations: Data, Data, Everywhere</a> · Google · March 2024</li>
+        <li>Master Data Management · TCS iON · February 2025 to February 2027</li>
+        <li>Excel Data MasterMind with GenAI · WsCube Tech</li>
+      </ul>
+    </details>
+    <details class="credential-group">
+      <summary>Microsoft Fabric learning achievements</summary>
+      <ul>
+        <li><a href="https://learn.microsoft.com/api/achievements/share/en-us/arjunguptain/NZRZRVZF">Get started with Microsoft Fabric</a> · Microsoft Learn · April 2024</li>
+        <li><a href="https://learn.microsoft.com/api/achievements/share/en-us/arjunguptain/8AXACKHW">Implement a Lakehouse with Microsoft Fabric</a> · Microsoft Learn · April 2024</li>
+        <li><a href="https://learn.microsoft.com/api/achievements/share/en-us/arjunguptain/45J5YPMK">Ingest data with Microsoft Fabric</a> · Microsoft Learn · April 2024</li>
+      </ul>
+    </details>
+    <details class="credential-group">
+      <summary>Job simulations</summary>
+      <ul>
+        <li>Quantium Data Analytics · Forage · April 2026</li>
+        <li>Deloitte Australia Data Analytics · Forage · April 2026</li>
+        <li>Tata Group Data Visualisation: Empowering Business with Effective Insights · Forage · April 2024</li>
+      </ul>
+    </details>
+    <details class="credential-group">
+      <summary>Technical education &amp; trainer development</summary>
+      <ul>
+        <li>EduBridge 4 Employment, Train the Trainer · EduBridge Learning · August 2025</li>
+        <li>EduBridge 4 Employment, Data Entry Operator Train the Trainer · EduBridge Learning · September 2025</li>
+        <li>NAB India Data Analytics, Post Trainer Assessment · NAB · May 2025</li>
+      </ul>
+    </details>
+  </div>
+</section>
+<section class="shell about" id="insights" aria-labelledby="insights-title">
+  <div>
+    <h2 id="insights-title">Writing &amp; insights</h2>
+    <p>I write about SQL, interpreting dashboards and teaching analytics.</p>
+    <div class="profile-links"><a href="https://arjunguptadataanalyst.medium.com/">More on Medium</a><a href="https://www.linkedin.com/in/arjunguptadataanalyst/recent-activity/all/">Recent LinkedIn activity</a></div>
+  </div>
+  <ul class="dataset-links reading-list">
+    <li><a href="https://arjunguptadataanalyst.medium.com/arjun-gupta-what-i-actually-do-as-a-data-analyst-in-india-dce322c196cf"><strong>What I actually do as a data analyst in India</strong><span>Medium · Article</span></a></li>
+    <li><a href="https://www.linkedin.com/pulse/mastering-joins-t-sql-types-techniques-arjun-gupta-dntbc"><strong>Mastering joins in T-SQL</strong><span>LinkedIn · Article</span></a></li>
+    <li><a href="https://www.linkedin.com/pulse/introduction-t-sql-career-opportunities-applications-arjun-gupta-xnirc"><strong>Introduction to T-SQL and where it’s used</strong><span>LinkedIn · Article</span></a></li>
+    <li><a href="https://www.linkedin.com/pulse/openais-india-first-learning-accelerator-redefining-future-gupta-gqumc"><strong>AI tools in Indian classrooms</strong><span>LinkedIn · Article</span></a></li>
+    <li><a href="https://www.linkedin.com/posts/arjunguptadataanalyst_i-put-bittoo-tikki-wala-on-kaggle-yes-the-activity-7459899384357470208-n3Xq"><strong>Why I published the Bittoo Tikki dataset</strong><span>LinkedIn · Post</span></a></li>
+    <li><a href="https://www.linkedin.com/posts/arjunguptadataanalyst_most-dashboards-show-you-charts-very-few-activity-7485506620983115776-CFho"><strong>Reading the story behind a dashboard</strong><span>LinkedIn · Post</span></a></li>
+    <li><a href="https://www.linkedin.com/posts/arjunguptadataanalyst_a-student-came-to-me-with-his-internship-activity-7461951200364769280-H4Eb"><strong>Finding data quality issues in a student project</strong><span>LinkedIn · Post</span></a></li>
+    <li><a href="https://www.linkedin.com/posts/arjunguptadataanalyst_a-student-spent-40000-on-certifications-activity-7460139283572740096-0azM"><strong>Certifications and portfolios in hiring</strong><span>LinkedIn · Post</span></a></li>
+  </ul>
 </section>
 <section class="shell contact" id="contact">
   <p class="eyebrow">CONTACT</p>
@@ -267,11 +389,13 @@
   <div class="actions">
     <a class="button primary" href="mailto:arjunguptain@outlook.com">Email Arjun</a>
     <a class="button" href="https://www.linkedin.com/in/arjunguptadataanalyst/">Connect on LinkedIn</a>
+    <a href="https://www.linkedin.com/in/arjunguptadataanalyst/details/recommendations/">LinkedIn recommendations</a>
   </div>
 </section>
 </main>
 <footer class="shell foot">
   <span>Arjun Gupta · New Delhi, India</span>
+  <a href="#home">Back to top</a>
   <div class="social" role="group" aria-label="Professional profiles">
     <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/">LinkedIn</a>
     <a rel="me" href="https://github.com/arjunguptadataanalyst">GitHub</a>

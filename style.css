@@ -100,6 +100,43 @@ dd { margin: 0; color: var(--muted) }
   #profiles>div:first-child { padding-right: 1rem }
 }
 .resume h3 { font-size: 1.3rem; letter-spacing: -.015em }
+.section-nav { gap: .4rem .6rem; max-width: 29rem; margin-top: 1.4rem }
+.section-nav a { border: 1px solid var(--line); border-radius: 1rem; padding: .35rem .8rem }
+.section-nav a:is(:hover,:focus-visible) { border-color: var(--accent) }
+.about>div,.about>dl,.about>ul { min-width: 0 }
+.about h2,.reading-list strong { overflow-wrap: anywhere }
+.about+.about { border-top: 0 }
+.about h2+p,.about h2+a,.about h2+nav { margin-top: 1rem }
+.experience-list { border-left: 1px solid var(--line); margin: 0 0 0 .3rem; padding-left: 1.35rem }
+.experience-list>div { position: relative; padding: .85rem 0 1.3rem; border: 0 }
+.experience-list>div::before { content: ""; position: absolute; left: -1.62rem; top: 1.4rem; width: .46rem; height: .46rem; border-radius: 50%; background: var(--accent) }
+.experience-list dd { margin-top: .35rem }
+.credential-group { border-bottom: 1px solid var(--line); padding: 0 .15rem }
+.credential-group:first-child { border-top: 1px solid var(--line) }
+.credential-group summary { padding: .95rem .25rem; cursor: pointer; font-weight: 650 }
+.credential-group summary::marker { color: var(--accent) }
+.credential-group[open] summary { color: var(--accent) }
+.credential-group ul { margin: 0 0 1rem; padding-left: 1.4rem; color: var(--muted) }
+.credential-group li+li { margin-top: .5rem }
+.reading-list { margin-top: 0 }
+.reading-list a { align-items: baseline }
+.reading-list strong { flex: 1 1 16rem }
+.card:first-child {
+  border-color: #698456;
+  background: radial-gradient(ellipse at 100% 0, #344828, transparent 67%), var(--panel);
+}
+.card:first-child h3 { font-size: clamp(2.2rem,4.5vw,3.8rem) }
+.card:first-child .question { max-width: 50ch }
+.card .case-link::after {
+  content: "";
+  display: inline-block;
+  width: .42em;
+  height: .42em;
+  margin: 0 .15em .07em .55em;
+  border-top: .1em solid currentColor;
+  border-right: .1em solid currentColor;
+  transform: rotate(45deg);
+}
 @media(max-width: 50rem) {
   .top nav { order: 3; width: 100%; justify-content: space-between; gap: .4rem }
   .top nav a { font-size: clamp(.875rem,3.6vw,.96rem) }
@@ -113,17 +150,33 @@ dd { margin: 0; color: var(--muted) }
   .cards { grid-template-columns: repeat(2,minmax(0,1fr)) }
 }
 @media(min-width: 65rem) {
-  .cards { grid-template-columns: repeat(3,minmax(0,1fr)) }
+  .cards { grid-template-columns: repeat(6,minmax(0,1fr)) }
+  .card { grid-column: span 3 }
+  .card:first-child { grid-column: span 4 }
+  .card:nth-child(2) { grid-column: span 2 }
 }
-@media(prefers-reduced-motion: no-preference) {
+@media screen and (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth }
-  .hero-art,.hero>div:first-child { animation: arrive .65s ease-out both }
-  .hero-art { animation-delay: .08s }
+  .hero .eyebrow,.hero h1,.hero .intro,.hero .actions,.hero-art,.detail header h1 {
+    animation: arrive .58s cubic-bezier(.2,.72,.22,1) backwards;
+  }
+  .hero h1 { animation-delay: 45ms }
+  .hero-art { animation-delay: 90ms }
+  .hero .intro { animation-delay: 125ms }
+  .hero .actions { animation-delay: 170ms }
   .card,.button { transition: transform .22s ease,border-color .22s ease,background-color .22s ease }
-  .card:hover,.button:hover { transform: translateY(-3px) }
-  .contours { animation: trace 1.1s ease-out both }
-  @keyframes arrive { from { opacity: .35; transform: translateY(12px) } }
+  .card .case-link::after { transition: transform .2s ease-out }
+  .card:focus-within .case-link::after { transform: translateX(.18em) rotate(45deg) }
+  .contours { animation: trace .95s ease-out both }
+  .in-view { animation: arrive .48s cubic-bezier(.2,.72,.22,1) backwards }
+  .card.in-view:nth-child(even) { animation-delay: 55ms }
+  .in-view:focus-within { animation: none }
+  @keyframes arrive { from { opacity: .55; translate: 0 1rem } to { opacity: 1; translate: 0 0 } }
   @keyframes trace { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0) } }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .card:hover,.button:hover { transform: translateY(-3px) }
+  .card:hover .case-link::after { transform: translateX(.18em) rotate(45deg) }
 }
 @media print {
   :root { color-scheme: light; --bg: white; --ink: black; --muted: #222; --line: #bbb; font-size: 10pt }
