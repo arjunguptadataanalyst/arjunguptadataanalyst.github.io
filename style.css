@@ -41,7 +41,7 @@ nav a { padding-block: .5rem; text-decoration: none; font-size: .96rem; font-wei
 .primary { background: var(--accent); color: var(--bg); border-color: var(--accent) }
 .primary:hover { background: #e1ffbf; color: var(--bg) }
 .hero-art { position: relative; width: 96%; max-width: 31rem; margin: 1rem auto 0; isolation: isolate }
-.hero-art img { display: block; width: 100%; height: auto; border-radius: 49% 49% 1.4rem 1.4rem }
+.hero-art img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1.06; object-fit: cover; object-position: center 35%; border-radius: 49% 49% 1.4rem 1.4rem }
 .hero-art::before { content: ""; position: absolute; inset: -2% -2% 3% 2%; z-index: -1; border: 1px solid #9dbd7e; border-radius: 49% 49% 1.4rem 1.4rem }
 .contours { position: absolute; inset: 52% -3% 0 -4%; overflow: hidden; border-radius: 0 0 1.4rem 1.4rem; pointer-events: none }
 .contours i { position: absolute; inset: calc(57% + var(--i)*3.2%) -32% -80% -25%; border: 1px solid #c5ff78a0; border-radius: 50%; transform: rotate(-16deg) }
