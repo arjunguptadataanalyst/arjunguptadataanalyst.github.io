@@ -5,6 +5,7 @@
   const elements = document.querySelectorAll([
     '.section-title', '.card', '.study-stats', '.margin-chart',
     '.about h2', '.about > div:nth-child(2) > p', '.about dl > div',
+    '.experience-top h2', '.employer-name', '.experience-list > div', '.csr-brands > li',
     '.dataset-links li', '.credential-group', '.training > h2', '.training-grid > div',
     '.contact h2', '.contact .actions', '.detail section h2', '.detail section p', '.margin-tool'
   ].join(','));

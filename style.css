@@ -6,11 +6,12 @@
   --muted: #bcc9bc;
   --line: #3c4b3e;
   --accent: #c5ff78;
+  --contact-height: calc(2.5rem + 1px);
   font-family: "Segoe UI", system-ui, sans-serif;
   line-height: 1.55;
 }
 * { box-sizing: border-box }
-html { scroll-padding-block-start: 5rem }
+html { scroll-padding-block-start: calc(var(--contact-height) + 5rem) }
 body { margin: 0; background: var(--bg); color: var(--ink) }
 a { color: inherit; text-underline-offset: .23em }
 a:hover { color: var(--accent) }
@@ -24,7 +25,10 @@ p+p { margin-top: .7rem }
 .skip:focus { transform: none }
 .foot,nav,.actions { display: flex; align-items: center; flex-wrap: wrap }
 .foot { justify-content: space-between; gap: .6rem; padding-block: 1.2rem }
-.contact-strip { background: #0c130e; color: var(--muted); border-bottom: 1px solid #2d3930 }
+.contact-strip {
+  position: sticky; top: 0; z-index: 21; height: var(--contact-height);
+  background: #0c130e; color: var(--muted); border-bottom: 1px solid #2d3930
+}
 .contact-inner,.utility-email,.profile-icons,.nav-inner { display: flex; align-items: center }
 .contact-inner,.nav-inner { justify-content: space-between; column-gap: .75rem }
 .utility-email { gap: .5rem; min-height: 2.5rem; text-decoration: none; font-size: .875rem }
@@ -34,7 +38,7 @@ p+p { margin-top: .7rem }
 .profile-icons a { display: grid; place-items: center; width: 2.25rem; height: 2.5rem; border-radius: .3rem }
 .profile-icons a:is(:hover,:focus-visible) { color: var(--accent); background: #223126 }
 .profile-icons svg,.utility-email svg { display: block; fill: currentColor; pointer-events: none }
-.site-header { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line) }
+.site-header { position: sticky; top: var(--contact-height); z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line) }
 .nav-inner { min-height: 4.1rem; position: relative }
 .brand { text-decoration: none; font-size: clamp(1.2rem,2vw,1.45rem); font-weight: 720; letter-spacing: -.045em; white-space: nowrap }
 .main-nav { gap: clamp(.9rem,2vw,1.65rem) }
@@ -132,6 +136,41 @@ dd { margin: 0; color: var(--muted) }
 .experience-list>div { position: relative; padding: .85rem 0 1.3rem; border: 0 }
 .experience-list>div::before { content: ""; position: absolute; left: -1.62rem; top: 1.4rem; width: .46rem; height: .46rem; border-radius: 50%; background: var(--accent) }
 .experience-list dd { margin-top: .35rem }
+.experience { padding-block: clamp(3rem,6vw,5rem) }
+.experience-top { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .75rem 1.25rem }
+.experience-top h2 { text-wrap: balance; overflow-wrap: anywhere }
+.experience-top a { margin: 0 }
+.employer {
+  display: grid; gap: 1.75rem 3rem; align-items: start;
+  margin-top: clamp(2rem,4vw,3.25rem); padding-top: clamp(1.8rem,3.5vw,2.75rem);
+  border-top: 1px solid var(--line)
+}
+.employer-name .eyebrow { margin-bottom: .65rem }
+.employer-name h3 { font-size: clamp(1.8rem,3vw,2.7rem); text-wrap: balance; line-height: 1.1; overflow-wrap: anywhere }
+.employer-name a { margin-top: .7rem; font-size: .94rem }
+.employer .experience-list > div:first-child { padding-top: .2rem }
+.employer .experience-list > div:first-child::before { top: .75rem }
+.employer .experience-list > div:last-child { padding-bottom: .2rem }
+.employer dd + dd { margin-top: .7rem }
+.csr-support { grid-column: 1/-1 }
+.csr-support h4 { font-size: 1.08rem; font-weight: 600; margin: .3rem 0 1rem }
+.csr-brands {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.25rem clamp(.7rem,1.45vw,1.15rem);
+  margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: clamp(.85rem,1.45vw,1rem); text-align: center
+}
+.csr-brands li { text-wrap: balance; line-height: 1.35 }
+.brand-mark {
+  display: grid; place-items: center; height: clamp(5.3rem,9.25vw,7.2rem);
+  margin-bottom: .75rem; background: white; border-radius: .75rem
+}
+.brand-mark img { display: block; width: min(70%,9rem); height: auto }
+.brand-mark .ambit { width: min(86%,11.25rem) }
+.brand-mark .hdfc { width: min(80%,11.125rem) }
+.brand-mark .nab { width: min(65%,8.25rem) }
+@media(min-width: 48rem) {
+  .employer { grid-template-columns: minmax(0, .85fr) minmax(0,1.15fr) }
+  .csr-brands { grid-template-columns: repeat(4,minmax(0,1fr)) }
+}
 .credential-group { border-bottom: 1px solid var(--line); padding: 0 .15rem }
 .credential-group:first-child { border-top: 1px solid var(--line) }
 .credential-group summary { padding: .95rem .25rem; cursor: pointer; font-weight: 650 }
@@ -167,7 +206,7 @@ dd { margin: 0; color: var(--muted) }
     display: flex; position: absolute; top: 100%; inset-inline: 0; align-items: stretch;
     flex-direction: column; flex-wrap: nowrap; gap: 0; padding: .35rem .75rem .65rem;
     background: var(--panel); border: 1px solid var(--line); border-radius: 0 0 .75rem .75rem;
-    max-height: calc(100dvh - 6.5rem); overflow-y: auto; box-shadow: 0 1rem 1.7rem #080e0b60;
+    max-height: calc(100dvh - var(--contact-height) - 4.25rem); overflow-y: auto; box-shadow: 0 1rem 1.7rem #080e0b60;
   }
   .menu-ready .main-nav a { padding: .68rem .5rem }
   .menu-ready .main-nav .resume-link { align-self: start; margin: .4rem 0 .12rem; padding: .42rem .9rem }
@@ -177,6 +216,10 @@ dd { margin: 0; color: var(--muted) }
   .utility-email .long-label { display: none }
   .utility-email .short-label { display: inline }
   .profile-icons { gap: 0 }
+}
+@media(max-width: 21rem) {
+  .contact-inner { column-gap: .3rem }
+  .profile-icons a { width: 2.05rem }
 }
 @media(min-width: 42rem) {
   .shell { width: min(calc(100% - 5rem),72rem) }
@@ -249,7 +292,8 @@ dd { margin: 0; color: var(--muted) }
   }
   /* Short, finite entrance sequences. JS adds in-view once, without hiding any pending elements. */
   .in-view { animation: lift-in .63s var(--glide) var(--lag,0ms) backwards }
-  h2.in-view,.section-title.in-view h2 { animation: headline-in .76s var(--glide) backwards }
+  h2.in-view,.section-title.in-view h2,.employer-name.in-view { animation: headline-in .76s var(--glide) backwards }
+  .csr-brands li.in-view { animation: card-in .62s var(--glide) var(--lag,0ms) backwards }
   .section-title.in-view,.training-grid > .in-view { animation: none }
   .section-title.in-view .eyebrow { animation: slide-in .55s var(--glide) backwards }
   .section-title.in-view > p:last-child { animation: lift-in .65s var(--glide) 100ms backwards }
