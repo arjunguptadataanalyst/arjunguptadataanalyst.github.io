@@ -6,12 +6,13 @@
 <title>Bonkers Corner Sales and Margin Analysis in Excel | Arjun Gupta</title>
 <meta name="description" content="Arjun Gupta’s Excel dashboard compares sales and margins across 74,625 simulated retail transactions, including Black Friday and regular sales.">
 <meta name="author" content="Arjun Gupta">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html">
 <link rel="icon" type="image/png" sizes="192x192" href="/arjun-analyst.png?v=2">
 <link rel="apple-touch-icon" href="/arjun-analyst.png?v=2">
-<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/style.css?v=5">
 <script defer src="/nav.js"></script>
-<script defer src="/motion.js?v=3"></script>
+<script defer src="/motion.js?v=4"></script>
 <meta name="theme-color" content="#101811">
 <meta property="og:site_name" content="Arjun Analyst">
 <meta property="og:type" content="article">
@@ -40,14 +41,18 @@
         "@type": "Person",
         "name": "Arjun Gupta",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
-        "url": "https://arjunguptadataanalyst.github.io/"
+        "url": "https://arjunguptadataanalyst.github.io/",
+        "alternateName": "Arjun Analyst"
       },
       "isPartOf": {
         "@type": "WebSite",
         "name": "Arjun Analyst",
         "url": "https://arjunguptadataanalyst.github.io/",
         "@id": "https://arjunguptadataanalyst.github.io/#website"
-      }
+      },
+      "@id": "https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html#article",
+      "dateModified": "2026-12-12",
+      "inLanguage": "en"
     },
     {
       "@type": "BreadcrumbList",
@@ -111,6 +116,7 @@
 <h1>Bonkers Corner</h1>
 <p class="intro">Black Friday generated ₹1.49 crore in simulated net sales. Its margin was 31%, compared with 47% for regular sales.</p>
 </header>
+<p class="eyebrow">By <a rel="author" href="/#about">Arjun Gupta</a> · Data Analyst</p>
 <section>
 <h2>What did the promotion cost in margin?</h2>
 <p>I compared promotional and regular sales to understand how much margin the business retained for each rupee of net sales in the simulation.</p>
@@ -123,6 +129,12 @@
 <h2>What the comparison showed</h2>
 <p>The Black Friday margin was 16 percentage points below the regular sales margin. I recommended reviewing discount levels by product before expanding the promotion.</p>
 <p><a href="/data-analyst-work.html#retail-margin">See what those margin rates mean for ₹100 in net sales</a>.</p>
+</section>
+<section>
+<h2>How to check the overall margin in Excel</h2>
+<p>Suppose one product earns a 30% margin on ₹900 of net sales and another earns 50% on ₹100. Averaging the two rates gives 40%, even though the lower-margin product accounts for most of the sales.</p>
+<p>In this example, the two products earn ₹270 and ₹50 in margin. Dividing the total of ₹320 by ₹1,000 in net sales gives the <strong>overall margin of 32%</strong>. That’s the calculation I’d use to check a PivotTable total after applying a product filter.</p>
+<p>My <a href="/retail-sales-power-bi.html">Power BI retail dashboard</a> shows how to compare sales and profit across categories under the same filters.</p>
 </section>
 </article>
 <nav class="next-study" aria-label="Case study navigation"><a href="/#work">All projects</a><a href="/airtel-telecom-sql.html">Next study · Airtel Telecom</a></nav>

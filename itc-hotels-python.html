@@ -6,12 +6,13 @@
 <title>ITC Hotels Revenue Analysis in Python | Arjun Gupta</title>
 <meta name="description" content="Arjun Gupta compared net revenue per booking across channels using 300,000 synthetic hotel bookings. Direct bookings led MakeMyTrip by about 0.2%.">
 <meta name="author" content="Arjun Gupta">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://arjunguptadataanalyst.github.io/itc-hotels-python.html">
 <link rel="icon" type="image/png" sizes="192x192" href="/arjun-analyst.png?v=2">
 <link rel="apple-touch-icon" href="/arjun-analyst.png?v=2">
-<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/style.css?v=5">
 <script defer src="/nav.js"></script>
-<script defer src="/motion.js?v=3"></script>
+<script defer src="/motion.js?v=4"></script>
 <meta name="theme-color" content="#101811">
 <meta property="og:site_name" content="Arjun Analyst">
 <meta property="og:type" content="article">
@@ -40,7 +41,8 @@
         "@type": "Person",
         "name": "Arjun Gupta",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
-        "url": "https://arjunguptadataanalyst.github.io/"
+        "url": "https://arjunguptadataanalyst.github.io/",
+        "alternateName": "Arjun Analyst"
       },
       "isPartOf": {
         "@type": "WebSite",
@@ -51,7 +53,10 @@
       "citation": [
         "https://github.com/arjunguptadataanalyst/itc-hotels-project",
         "https://www.kaggle.com/datasets/arjunguptadatanalyst/itc-hotels-sales"
-      ]
+      ],
+      "@id": "https://arjunguptadataanalyst.github.io/itc-hotels-python.html#article",
+      "dateModified": "2026-12-12",
+      "inLanguage": "en"
     },
     {
       "@type": "BreadcrumbList",
@@ -115,18 +120,21 @@
 <h1>ITC Hotels</h1>
 <p class="intro">Direct website bookings earned about 0.2% more net revenue per booking than MakeMyTrip in the synthetic sample.</p>
 </header>
+<p class="eyebrow">By <a rel="author" href="/#about">Arjun Gupta</a> · Data Analyst</p>
 <section>
 <h2>Is the channel gap large enough to act on?</h2>
 <p>A hotel can earn more from a channel simply because it attracts more bookings. I compared net revenue per booking to see how much each reservation contributed.</p>
 </section>
 <section>
-<h2>The analysis</h2>
+<h2>Comparing booking channels in Python</h2>
 <p>I analysed 300,000 synthetic bookings across 15 hotels in 10 cities. I used pandas and NumPy to calculate revenue per night, revenue per guest, discount percentage and a high-rating indicator. I documented 55 analytical tasks and created seven figures in Matplotlib.</p>
 <p>The dataset began with 28 fields. I grouped bookings by city, booking channel and quarter to compare performance and ranked groups by revenue. The four calculated fields let me compare stays of different lengths and party sizes.</p>
 </section>
 <section>
-<h2>What I would check next</h2>
+<h2>How much could acquisition costs change the result?</h2>
 <p>The two channels were close on net revenue per booking. I recommended comparing customer acquisition costs before shifting the booking budget.</p>
+<p>For illustration, suppose a booking through MakeMyTrip earns ₹5,000 in net revenue. A 0.2% advantage would put a direct booking at ₹5,010. If acquiring that direct booking costs ₹15 more, the hotel would keep <strong>₹5 less per booking</strong> after acquisition costs, assuming those costs are separate from net revenue.</p>
+<p>For a similar decision in retail, see <a href="/bonkers-corner-excel.html">how a Black Friday promotion affected margins in the sales simulation</a>.</p>
 <a class="button primary" href="https://github.com/arjunguptadataanalyst/itc-hotels-project">View code and charts on GitHub</a>
 </section>
 <p><a class="case-link" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/itc-hotels-sales">Explore the synthetic dataset on Kaggle</a></p>

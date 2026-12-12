@@ -6,12 +6,13 @@
 <title>Airtel Telecom Complaint Analysis in SQL | Arjun Gupta</title>
 <meta name="description" content="Arjun Gupta analysed 17,810 records in SQL Server. Failed recharges accounted for 25% of unresolved complaints in this independent telecom case study.">
 <meta name="author" content="Arjun Gupta">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://arjunguptadataanalyst.github.io/airtel-telecom-sql.html">
 <link rel="icon" type="image/png" sizes="192x192" href="/arjun-analyst.png?v=2">
 <link rel="apple-touch-icon" href="/arjun-analyst.png?v=2">
-<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/style.css?v=5">
 <script defer src="/nav.js"></script>
-<script defer src="/motion.js?v=3"></script>
+<script defer src="/motion.js?v=4"></script>
 <meta name="theme-color" content="#101811">
 <meta property="og:site_name" content="Arjun Analyst">
 <meta property="og:type" content="article">
@@ -40,14 +41,18 @@
         "@type": "Person",
         "name": "Arjun Gupta",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
-        "url": "https://arjunguptadataanalyst.github.io/"
+        "url": "https://arjunguptadataanalyst.github.io/",
+        "alternateName": "Arjun Analyst"
       },
       "isPartOf": {
         "@type": "WebSite",
         "name": "Arjun Analyst",
         "url": "https://arjunguptadataanalyst.github.io/",
         "@id": "https://arjunguptadataanalyst.github.io/#website"
-      }
+      },
+      "@id": "https://arjunguptadataanalyst.github.io/airtel-telecom-sql.html#article",
+      "dateModified": "2026-12-12",
+      "inLanguage": "en"
     },
     {
       "@type": "BreadcrumbList",
@@ -111,18 +116,24 @@
 <h1>Airtel Telecom</h1>
 <p class="intro">In the project dataset, one in four unresolved complaints involved a failed recharge.</p>
 </header>
+<p class="eyebrow">By <a rel="author" href="/#about">Arjun Gupta</a> · Data Analyst</p>
 <section>
 <h2>Which issues should be investigated first?</h2>
 <p>I looked at the complaints that were still open to identify service issues that could warrant a closer look.</p>
 </section>
 <section>
-<h2>The analysis</h2>
+<h2>How I analysed complaints in SQL Server</h2>
 <p>I modelled 17,810 records across six related tables and completed 31 analyses of customer segments, recharges, usage and complaints. I used joins, common table expressions, window functions and stored procedures in SQL Server.</p>
 <p>I loaded the records in bulk, used constraints to keep relationships consistent and created views for the recurring queries. The same database also supported comparisons of network performance.</p>
 </section>
 <section>
 <h2>Where to investigate</h2>
 <p>Failed recharges accounted for 25% of unresolved complaints in the dataset. I flagged recharge reliability for further investigation. The next step would be to check whether those complaints cluster around particular times or customer segments.</p>
+</section>
+<section>
+<h2>How often did recharges fail?</h2>
+<p>The complaint records alone can’t answer that question. In a hypothetical backlog of 40 open complaints, 10 about failed recharges would account for <strong>25% of the backlog</strong>. Customers who never filed a complaint would be missing from that calculation.</p>
+<p>To measure the failure rate, I would divide failed recharge attempts by all attempts in the same period. Choosing what to count also mattered in my <a href="/itc-hotels-python.html">comparison of hotel booking channels</a>, where I measured revenue per reservation.</p>
 </section>
 </article>
 <nav class="next-study" aria-label="Case study navigation"><a href="/#work">All projects</a><a href="/retail-sales-power-bi.html">Next study · Retail Sales</a></nav>

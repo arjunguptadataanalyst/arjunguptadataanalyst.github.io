@@ -65,6 +65,9 @@ nav a { padding-block: .5rem; text-decoration: none; font-size: .96rem; font-wei
 .contours i { position: absolute; inset: calc(57% + var(--i)*3.2%) -32% -80% -25%; border: 1px solid #c5ff78a0; border-radius: 50%; transform: rotate(-16deg) }
 .work,.about,.training,.contact { padding-block: clamp(3rem,7vw,5.5rem) }
 .section-title>p:last-child,.contact>p:not(.eyebrow) { margin-top: .7rem; color: var(--muted) }
+.work-links { display: flex; gap: .2rem 1.25rem; flex-wrap: wrap; align-items: center }
+.work-links a { padding-block: .2rem; color: var(--ink) }
+.work-links a:hover { color: var(--accent) }
 .cards { gap: 1rem; margin-top: 2rem }
 .card { display: flex; position: relative; border: 1px solid var(--line); border-radius: 1rem; background: var(--panel) }
 .card:hover,.card:focus-within { border-color: #93b383 }
@@ -187,28 +190,107 @@ dd { margin: 0; color: var(--muted) }
   .card:first-child { grid-column: span 4 }
   .card:nth-child(2) { grid-column: span 2 }
 }
+/* Data displays keep their labels and values in the document even without motion. */
+.hero h1 > * { display: inline-block }
+.hero h1 { text-wrap: nowrap }
+#about strong,.detail section strong { color: var(--ink) }
+.hero-art img { background-color: var(--panel) }
+.study-stats { display: flex; flex-wrap: wrap; gap: .5rem clamp(.9rem,3.5vw,3.2rem); margin: auto 0 1.55rem; color: var(--muted) }
+.study-stats span { font-size: .92rem }
+.study-stats b { display: block; color: var(--accent); font: italic clamp(2.1rem,3.3vw,3.1rem)/1.15 Georgia,serif; letter-spacing: -.05em }
+.study-stats + .case-actions { margin-top: 0 }
+.margin-chart { width: 100%; margin: .7rem 0 1.4rem; color: var(--muted) }
+.margin-chart div { display: grid; grid-template-columns: 1fr auto; gap: .32rem; font-size: .9rem; margin-top: .75rem }
+.margin-chart b { color: var(--ink); font-variant-numeric: tabular-nums }
+.margin-chart i { grid-column: 1/-1; height: .45rem; background: #354036; border-radius: 1rem }
+.margin-chart i::before { content: ""; display: block; background: var(--accent); border-radius: inherit; width: var(--share); height: 100%; transform-origin: left }
+.margin-chart div:first-of-type i::before { background: #c2ceba }
+.margin-tool { max-width: 38rem; margin-block: 1.5rem; padding: clamp(1rem,3vw,1.6rem); border: 1px solid var(--line); border-radius: 1rem; background: var(--panel) }
+.margin-tool label { display: flex; justify-content: space-between; gap: 1rem; font-weight: 600 }
+.margin-tool input { width: 100%; accent-color: var(--accent); height: 2.75rem; margin: .55rem 0; cursor: pointer }
+.margin-output { display: block; font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums }
+@media (max-width: 25rem) {
+  .hero h1 { font-size: 21.5vw }
+  .hero .actions { gap: .55rem }
+  .hero .button { padding: .72rem .78rem }
+}
+@media (max-width: 22rem) {
+  .hero .actions .button { font-size: .875rem; padding: .78rem .6rem }
+}
 @media screen and (prefers-reduced-motion: no-preference) {
+  :root { --glide: cubic-bezier(.2,.8,.17,1); --unveil: cubic-bezier(.65,0,.16,1) }
   html { scroll-behavior: smooth }
-  .hero .eyebrow,.hero h1,.hero .intro,.hero .actions,.hero-art,.detail header h1 {
-    animation: arrive .58s cubic-bezier(.2,.72,.22,1) backwards;
+  /* Each line rises through its own mask. Negative insets leave room for descenders. */
+  .hero h1 span,.hero h1 em,.detail header h1,.resume > h1 {
+    animation: headline-in .86s var(--glide) backwards;
   }
-  .hero h1 { animation-delay: 45ms }
-  .hero-art { animation-delay: 90ms }
-  .hero .intro { animation-delay: 125ms }
-  .hero .actions { animation-delay: 170ms }
-  .card,.button { transition: transform .22s ease,border-color .22s ease,background-color .22s ease }
-  .card .case-link::after { transition: transform .2s ease-out }
-  .card:focus-within .case-link::after { transform: translateX(.18em) rotate(45deg) }
-  .contours { animation: trace .95s ease-out both }
-  .in-view { animation: arrive .48s cubic-bezier(.2,.72,.22,1) backwards }
-  .card.in-view:nth-child(even) { animation-delay: 55ms }
-  .in-view:focus-within { animation: none }
-  @keyframes arrive { from { opacity: .55; translate: 0 1rem } to { opacity: 1; translate: 0 0 } }
-  @keyframes trace { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0) } }
+  .hero h1 em { animation-delay: .13s }
+  .hero .eyebrow,.detail header .eyebrow { animation: slide-in .65s var(--glide) backwards }
+  .hero .intro,.detail .intro { animation: lift-in .7s var(--glide) .26s backwards }
+  .hero .actions > * { animation: lift-in .65s var(--glide) .36s backwards }
+  .hero .actions > :nth-child(2) { animation-delay: .44s }
+  .hero-art::before { animation: arch-in .95s var(--glide) backwards }
+  .hero-art img { animation: portrait-in 1.05s var(--glide) backwards; transform-origin: 50% 65% }
+  .contours i { animation: draw-contour 1.05s var(--unveil) calc(.16s + var(--i) * 42ms) backwards }
+  .main-nav a:not(.resume-link) { position: relative }
+  .main-nav a:not(.resume-link)::after {
+    content: ""; position: absolute; bottom: .28rem; left: 0; right: 0; height: 1px;
+    background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .32s var(--glide)
+  }
+  .main-nav a:is(:hover,:focus-visible)::after { transform: scaleX(1) }
+  .menu-ready .nav-toggle[aria-expanded="true"] + .main-nav { animation: menu-in .22s ease-out }
+  .menu-ready .nav-toggle[aria-expanded="true"] + .main-nav a { animation: slide-in .38s var(--glide) backwards }
+  .menu-ready .nav-toggle[aria-expanded="true"] + .main-nav a:nth-child(n+4) { animation-delay: 55ms }
+  @supports (animation-timeline: scroll()) {
+    .site-header::after {
+      position: absolute; content: ""; inset: auto 0 -1px; height: 2px; background: var(--accent);
+      pointer-events: none; transform-origin: left; animation: grow-line auto linear both; animation-timeline: scroll(root block)
+    }
+  }
+  /* Short, finite entrance sequences. JS adds in-view once, without hiding any pending elements. */
+  .in-view { animation: lift-in .63s var(--glide) var(--lag,0ms) backwards }
+  h2.in-view,.section-title.in-view h2 { animation: headline-in .76s var(--glide) backwards }
+  .section-title.in-view,.training-grid > .in-view { animation: none }
+  .section-title.in-view .eyebrow { animation: slide-in .55s var(--glide) backwards }
+  .section-title.in-view > p:last-child { animation: lift-in .65s var(--glide) 100ms backwards }
+  .card.in-view { animation: card-in .74s var(--glide) var(--lag,0ms) backwards }
+  .card.in-view .tag,.card.in-view h3 { animation: slide-in .6s var(--glide) calc(90ms + var(--lag,0ms)) backwards }
+  .card.in-view h3 { animation-delay: calc(155ms + var(--lag,0ms)) }
+  .study-stats.in-view,.margin-chart.in-view { animation: none }
+  .study-stats.in-view span { animation: lift-in .6s var(--glide) 50ms backwards }
+  .study-stats.in-view span:nth-child(2) { animation-delay: 150ms }
+  .study-stats.in-view span:last-child { animation-delay: 250ms }
+  .margin-chart.in-view i::before { animation: grow-line .9s var(--glide) .1s backwards }
+  .margin-chart.in-view div:last-of-type i::before { animation-delay: .22s }
+  .experience-list > .in-view,.dataset-links > .in-view { animation-name: slide-in }
+  .training-grid > .in-view h3 { animation: headline-in .85s var(--glide) var(--lag,0ms) backwards }
+  .training-grid > .in-view p { animation: lift-in .62s var(--glide) calc(120ms + var(--lag,0ms)) backwards }
+  .credential-group[open] ul { animation: menu-in .35s var(--glide) }
+  .button,.card,.profile-icons a,.case-link::after { transition: transform .3s var(--glide),border-color .25s,background-color .25s }
+  .card:focus-within .case-link::after { transform: translateX(.28rem) rotate(45deg) }
+  .in-view:focus-within,.in-view:focus-within *,.hero a:focus-visible,.main-nav a:focus-visible { animation: none !important }
+  @keyframes headline-in {
+    from { clip-path: inset(-30% -15% 105%); translate: 0 .55em; opacity: .2 }
+    to { clip-path: inset(-30% -15% -35%); translate: 0 0; opacity: 1 }
+  }
+  @keyframes portrait-in {
+    from { clip-path: inset(80% 0 0 round 48% 48% 1.4rem 1.4rem); transform: scale(.93) translateY(5%); opacity: .25 }
+    62% { clip-path: inset(0 round 48% 48% 1.4rem 1.4rem); opacity: 1 }
+    to { clip-path: inset(0 round 48% 48% 1.4rem 1.4rem); transform: scale(1) }
+  }
+  @keyframes arch-in { from { opacity: 0; translate: -6% 4%; clip-path: inset(0 100% 0 0) } to { opacity: 1; translate: 0; clip-path: inset(0) } }
+  @keyframes draw-contour { from { clip-path: inset(0 95% 0 0); translate: 0 15% } to { clip-path: inset(0); translate: 0 0 } }
+  @keyframes card-in { from { opacity: 0; translate: 0 2.2rem; scale: .968 } to { opacity: 1; translate: 0; scale: 1 } }
+  @keyframes grow-line { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+  @keyframes menu-in { from { opacity: 0; translate: 0 -.5rem } to { opacity: 1; translate: 0 } }
+  @keyframes slide-in { from { opacity: 0; translate: -1rem 0 } to { opacity: 1; translate: 0 } }
+  @keyframes lift-in { from { opacity: 0; translate: 0 1.5rem } to { opacity: 1; translate: 0 } }
 }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .card:hover,.button:hover { transform: translateY(-3px) }
-  .card:hover .case-link::after { transform: translateX(.18em) rotate(45deg) }
+  .card:hover { transform: translateY(-5px) }
+  .button:hover,.profile-icons a:hover { transform: translateY(-2px) }
+  .card:hover .case-link::after { transform: translateX(.28em) rotate(45deg) }
+  .button:active { transform: translateY(0) }
 }
 @media print {
   :root { color-scheme: light; --bg: white; --ink: black; --muted: #222; --line: #bbb; font-size: 10pt }
