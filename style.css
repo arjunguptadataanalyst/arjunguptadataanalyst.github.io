@@ -10,6 +10,7 @@
   line-height: 1.55;
 }
 * { box-sizing: border-box }
+html { scroll-padding-block-start: 5rem }
 body { margin: 0; background: var(--bg); color: var(--ink) }
 a { color: inherit; text-underline-offset: .23em }
 a:hover { color: var(--accent) }
@@ -19,14 +20,31 @@ h1,h2,h3 { line-height: 1.06; letter-spacing: -.045em }
 h2 { font-size: clamp(2.45rem,5vw,4.4rem) }
 p+p { margin-top: .7rem }
 .shell { width: min(calc(100% - 2.5rem),72rem); margin-inline: auto }
-.skip { position: fixed; top: 1rem; left: 1rem; padding: 1rem; background: var(--bg); z-index: 5; transform: translateY(-200%) }
+.skip { position: fixed; top: 1rem; left: 1rem; padding: 1rem; background: var(--bg); z-index: 25; transform: translateY(-200%) }
 .skip:focus { transform: none }
-.top,.foot,.brand,nav,.actions { display: flex; align-items: center; flex-wrap: wrap }
-.top,.foot { justify-content: space-between; gap: .6rem; padding-block: 1.2rem; border-bottom: 1px solid var(--line) }
-.brand { text-decoration: none; font-weight: 700; gap: .7rem; font-size: 1.08rem }
-.brand img { display: block; border-radius: 50%; width: 2.75rem; height: 2.75rem }
-.resume-link { border: 1px solid var(--line); padding: .5rem 1rem; border-radius: 2rem; font-weight: 600; text-decoration: none }
-.resume-link:hover { border-color: var(--accent) }
+.foot,nav,.actions { display: flex; align-items: center; flex-wrap: wrap }
+.foot { justify-content: space-between; gap: .6rem; padding-block: 1.2rem }
+.contact-strip { background: #0c130e; color: var(--muted); border-bottom: 1px solid #2d3930 }
+.contact-inner,.utility-email,.profile-icons,.nav-inner { display: flex; align-items: center }
+.contact-inner,.nav-inner { justify-content: space-between; column-gap: .75rem }
+.utility-email { gap: .5rem; min-height: 2.5rem; text-decoration: none; font-size: .875rem }
+.utility-email svg { color: var(--accent) }
+.utility-email .short-label { display: none }
+.profile-icons { gap: .15rem }
+.profile-icons a { display: grid; place-items: center; width: 2.25rem; height: 2.5rem; border-radius: .3rem }
+.profile-icons a:is(:hover,:focus-visible) { color: var(--accent); background: #223126 }
+.profile-icons svg,.utility-email svg { display: block; fill: currentColor; pointer-events: none }
+.site-header { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line) }
+.nav-inner { min-height: 4.1rem; position: relative }
+.brand { text-decoration: none; font-size: clamp(1.2rem,2vw,1.45rem); font-weight: 720; letter-spacing: -.045em; white-space: nowrap }
+.main-nav { gap: clamp(.9rem,2vw,1.65rem) }
+.main-nav a { font-size: .96rem; text-decoration: none }
+.main-nav .resume-link,.nav-toggle { border: 1px solid #879b78; border-radius: 2rem; padding: .38rem .95rem; font-weight: 650 }
+.main-nav .resume-link:is(:hover,:focus-visible),.nav-toggle:is(:hover,:focus-visible) { border-color: var(--accent); color: var(--accent) }
+.nav-toggle { display: none; font: inherit; font-size: .94rem; font-weight: 650; background: transparent; color: var(--ink); cursor: pointer; align-items: center; gap: .55rem }
+.nav-toggle svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.6 }
+.nav-toggle .menu-close,.nav-toggle[aria-expanded="true"] .menu-open { display: none }
+.nav-toggle[aria-expanded="true"] .menu-close { display: block }
 nav { gap: clamp(.85rem,3vw,2rem) }
 nav a { padding-block: .5rem; text-decoration: none; font-size: .96rem; font-weight: 500 }
 .hero,.about,.cards { display: grid; gap: 1.5rem }
@@ -138,10 +156,24 @@ dd { margin: 0; color: var(--muted) }
   transform: rotate(45deg);
 }
 @media(max-width: 50rem) {
-  .top nav { order: 3; width: 100%; justify-content: space-between; gap: .4rem }
-  .top nav a { font-size: clamp(.875rem,3.6vw,.96rem) }
-  .resume-link { padding: .45rem .75rem; font-size: .94rem }
+  .site-header .nav-inner { min-height: 3.6rem; flex-wrap: wrap; padding-block: .5rem }
+  .main-nav { width: 100%; gap: .25rem .85rem; padding-block: .35rem }
+  .site-header.menu-ready .nav-toggle { display: inline-flex; min-height: 2.5rem }
+  .site-header.menu-ready .main-nav { display: none }
+  .site-header.menu-ready .nav-toggle[aria-expanded="true"] + .main-nav {
+    display: flex; position: absolute; top: 100%; inset-inline: 0; align-items: stretch;
+    flex-direction: column; flex-wrap: nowrap; gap: 0; padding: .35rem .75rem .65rem;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 0 0 .75rem .75rem;
+    max-height: calc(100dvh - 6.5rem); overflow-y: auto; box-shadow: 0 1rem 1.7rem #080e0b60;
+  }
+  .menu-ready .main-nav a { padding: .68rem .5rem }
+  .menu-ready .main-nav .resume-link { align-self: start; margin: .4rem 0 .12rem; padding: .42rem .9rem }
   .button { font-size: .95rem; padding: .72rem .92rem }
+}
+@media(max-width: 32rem) {
+  .utility-email .long-label { display: none }
+  .utility-email .short-label { display: inline }
+  .profile-icons { gap: 0 }
 }
 @media(min-width: 42rem) {
   .shell { width: min(calc(100% - 5rem),72rem) }
@@ -180,7 +212,7 @@ dd { margin: 0; color: var(--muted) }
 }
 @media print {
   :root { color-scheme: light; --bg: white; --ink: black; --muted: #222; --line: #bbb; font-size: 10pt }
-  .skip,.top,.foot,.button,.resume .actions { display: none }
+  .skip,.site-header,.contact-strip,.foot,.button,.resume .actions { display: none }
   .resume { width: 100%; max-width: none; padding: 0 }
   .resume h1 { font-size: 28pt }
   .resume h2 { font-size: 16pt; margin-bottom: .4rem }
