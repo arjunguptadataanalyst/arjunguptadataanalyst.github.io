@@ -147,29 +147,125 @@ dd { margin: 0; color: var(--muted) }
 }
 .employer-name .eyebrow { margin-bottom: .65rem }
 .employer-name h3 { font-size: clamp(1.8rem,3vw,2.7rem); text-wrap: balance; line-height: 1.1; overflow-wrap: anywhere }
-.employer-name a { margin-top: .7rem; font-size: .94rem }
+.employer-name h3 a { display: inline-block; text-decoration: none }
+.employer-site { display: block; margin-top: .7rem; font: 500 1rem/1.55 "Segoe UI",system-ui,sans-serif; letter-spacing: 0; color: var(--accent) }
+.employer-name h3 a:is(:hover,:focus-visible) .employer-site { text-decoration: underline; text-underline-offset: .25rem }
+.employer-name > .case-link { margin-top: .45rem; font-size: .94rem }
 .employer .experience-list > div:first-child { padding-top: .2rem }
 .employer .experience-list > div:first-child::before { top: .75rem }
 .employer .experience-list > div:last-child { padding-bottom: .2rem }
 .employer dd + dd { margin-top: .7rem }
-.csr-support { grid-column: 1/-1 }
-.csr-support h4 { font-size: 1.08rem; font-weight: 600; margin: .3rem 0 1rem }
+/* A continuous pale green band keeps the original blue, red and dark lettering legible. */
+.csr-support {
+  grid-column: 1/-1; display: grid; gap: 2rem; padding-block: 1.85rem;
+  background: #dcebdc; color: #10261b;
+  box-shadow: 0 0 0 100vmax #dcebdc; clip-path: inset(0 -100vmax)
+}
+.csr-support h4 { color: inherit; font-size: 1.03rem; font-weight: 650; margin: 0 0 1.15rem; text-align: center }
 .csr-brands {
-  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.25rem clamp(.7rem,1.45vw,1.15rem);
-  margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: clamp(.85rem,1.45vw,1rem); text-align: center
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.65rem 1rem;
+  margin: 0; padding: 0; list-style: none
 }
-.csr-brands li { text-wrap: balance; line-height: 1.35 }
-.brand-mark {
-  display: grid; place-items: center; height: clamp(5.3rem,9.25vw,7.2rem);
-  margin-bottom: .75rem; background: white; border-radius: .75rem
+.csr-brands li,.education-partner {
+  display: block; text-wrap: balance; font-size: .93rem; line-height: 1.4; color: #203829; text-align: center
 }
-.brand-mark img { display: block; width: min(70%,9rem); height: auto }
-.brand-mark .ambit { width: min(86%,11.25rem) }
-.brand-mark .hdfc { width: min(80%,11.125rem) }
-.brand-mark .nab { width: min(65%,8.25rem) }
+.education-partner { max-width: 14rem; margin-inline: auto; text-decoration: none }
+.education-partner:hover { color: #10533c; text-decoration: underline }
+.education-partner:focus-visible { outline-color: #10533c }
+.brand-mark { display: grid; place-items: center; height: 4rem; margin-bottom: .7rem }
+.brand-mark img { display: block; width: min(94%,8rem); max-height: 3.6rem; height: auto; object-fit: contain }
+.brand-mark .infosys { filter: url(#clear-paper); width: min(96%,9.2rem) }
+.brand-mark .ambit { width: min(94%,9.5rem) }
+.brand-mark .hdfc { width: min(96%,10.3rem) }
+.brand-mark .nab { width: min(82%,7.2rem) }
+.brand-mark .edu { width: 6rem }
 @media(min-width: 48rem) {
   .employer { grid-template-columns: minmax(0, .85fr) minmax(0,1.15fr) }
   .csr-brands { grid-template-columns: repeat(4,minmax(0,1fr)) }
+}
+@media(min-width: 60rem) {
+  .csr-support { grid-template-columns: minmax(0,4fr) minmax(13rem,1.1fr); gap: clamp(1rem,2vw,2.5rem); margin-top: .35rem }
+  .implementation { border-left: 1px solid #96ad9d; padding-left: clamp(1rem,2vw,2.5rem) }
+}
+/* The six original photos and their source links work without JavaScript. */
+.lecture-showcase { margin-top: clamp(2.75rem,5vw,4.5rem); padding-top: 2rem; border-top: 1px solid var(--line) }
+#lecture-title { font-size: clamp(2rem,3.6vw,3rem); margin: 0 0 1.5rem }
+.lecture-grid { display: grid; gap: 1rem }
+.lecture {
+  position: relative; isolation: isolate; margin: 0; min-width: 0; overflow: hidden;
+  border-radius: 1rem; background: var(--panel); aspect-ratio: 1.25
+}
+.lecture-photo,.lecture-photo img,.lecture-photo::after {
+  position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover
+}
+.lecture-photo { cursor: zoom-in }
+.lecture-photo:focus-visible { outline: 3px solid var(--accent); outline-offset: -4px; border-radius: inherit }
+.lecture-photo::after { content: ""; background: linear-gradient(0deg,rgba(4,12,7,.97),rgba(4,12,7,.7) 24%,transparent 68%) }
+.lecture-photo svg {
+  position: absolute; z-index: 1; top: 1rem; right: 1rem; width: 2.35rem; height: 2.35rem; padding: .55rem;
+  border-radius: 50%; color: white; background: #09140dc9; border: 1px solid #ffffff55
+}
+.lecture-photo:is(:hover,:focus-visible) svg { color: var(--bg); background: var(--accent) }
+.lecture figcaption { position: absolute; bottom: 0; left: 0; right: 0; color: #fff; pointer-events: none; padding: 1.25rem 1.25rem .9rem }
+.lecture figcaption > span { display: block; font-size: .91rem; line-height: 1.35; font-weight: 500; text-shadow: 0 1px 5px #000 }
+.lecture figcaption h4 { font-size: clamp(1.3rem,2.25vw,1.72rem); letter-spacing: -.025em; line-height: 1.13; margin: .35rem 0 .15rem; text-wrap: balance }
+.lecture figcaption a,.viewer-source { color: var(--accent); font-size: .92rem; font-weight: 600; text-decoration: none; pointer-events: auto; display: inline-block; padding-block: .5rem }
+.lecture figcaption a:hover,.viewer-source:hover { text-decoration: underline }
+.lecture:nth-child(2) img { object-position: 50% 24% }
+.lecture:nth-child(2) { aspect-ratio: .88 }
+.lecture-links { margin-top: 1.65rem; border-block: 1px solid var(--line) }
+.lecture-links summary { cursor: pointer; color: var(--ink); padding: 1rem .2rem; font-weight: 600 }
+.lecture-links summary::marker { color: var(--accent) }
+.lecture-links summary:hover { color: var(--accent) }
+@media(max-width: 23rem) {
+  .lecture-grid .lecture { aspect-ratio: 1/1.1 }
+  .lecture figcaption { padding: .92rem .92rem .45rem }
+}
+@media(min-width: 45rem) {
+  .lecture-grid { grid-template-columns: repeat(12,minmax(0,1fr)) }
+  .lecture { grid-column: span 4; aspect-ratio: 1.16 }
+  .lecture:first-child,.lecture:nth-child(3) { grid-column: 1 / span 7; aspect-ratio: 2.05 }
+  .lecture:nth-child(2) { grid-column: 8 / -1; grid-row: 1 / span 2; aspect-ratio: auto }
+  .lecture:nth-child(-n+3) figcaption h4 { font-size: clamp(1.65rem,2.75vw,2.4rem) }
+}
+@media(min-width:45rem) and (max-width:62rem) {
+  .lecture-grid .lecture:nth-child(-n+3) { min-height: 15rem }
+  .lecture-grid .lecture:nth-child(n+4) { aspect-ratio: auto; min-height: 16rem }
+  .lecture-grid figcaption { padding: .95rem .95rem .55rem }
+  .lecture figcaption > span { font-size: .84rem }
+}
+#lecture-viewer {
+  width: min(90vw,65rem); max-width: none; max-height: 96dvh; margin: auto;
+  padding: 0; color: var(--ink); background: #0d140f; border: 1px solid var(--line); border-radius: 1rem; overscroll-behavior: contain
+}
+#lecture-viewer::backdrop { background: #030804ed }
+html:has(#lecture-viewer[open]) { overflow: hidden }
+.viewer-bar,.viewer-info,.viewer-buttons { display: flex; align-items: center; gap: .75rem }
+.viewer-bar,.viewer-info { justify-content: space-between; padding: .7rem clamp(.75rem,2.35vw,1.6rem) }
+.viewer-count { color: var(--muted); font-size: .92rem; font-variant-numeric: tabular-nums }
+#lecture-viewer button {
+  background: none; border: 1px solid var(--line); cursor: pointer; min-width: 2.8rem; height: 2.8rem;
+  border-radius: 3rem; font: inherit; color: var(--ink); line-height: 1; padding: 0 .8rem
+}
+#lecture-viewer .viewer-buttons button,.viewer-close span { font-size: 1.3rem }
+#lecture-viewer button:is(:hover,:focus-visible) { color: var(--accent); border-color: var(--accent) }
+.viewer-stage { display: grid; background: #070c08; place-items: center; height: min(65dvh,44rem) }
+.viewer-stage img { display: block; width: 100%; height: 100%; object-fit: contain; min-height: 0 }
+.viewer-info h4 { margin: 0; font-size: clamp(1rem,2vw,1.4rem); line-height: 1.2; letter-spacing: -.015em }
+@media(max-width: 34rem) {
+  #lecture-viewer { width: 96vw }
+  .viewer-buttons { gap: .3rem }
+  .viewer-stage { height: 54dvh }
+}
+@media(max-height: 34rem) {
+  .viewer-stage { height: 43dvh }
+  .viewer-info,.viewer-bar { padding-block: .28rem }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  .lecture-photo img { transition: transform .6s var(--glide) }
+  .lecture-photo:is(:hover,:focus-visible) img { transform: scale(1.035) }
+  .lecture.in-view { animation: card-in .7s var(--glide) var(--lag,0ms) backwards }
+  #lecture-viewer[open],.viewer-stage img { animation: menu-in .25s ease-out }
 }
 .credential-group { border-bottom: 1px solid var(--line); padding: 0 .15rem }
 .credential-group:first-child { border-top: 1px solid var(--line) }
