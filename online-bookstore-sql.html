@@ -3,40 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Online Bookstore Inventory Analysis in SQL | Arjun Gupta</title>
-<meta name="description" content="Arjun Gupta used SQL Server to compare orders with stock across three tables and flag 30 book titles for inventory reconciliation.">
+<title>Online bookstore inventory in SQL Server | Arjun Gupta</title>
+<meta name="description" content="Arjun Gupta uses SQL Server to compare 500 orders with stock for 500 books. See the three-table schema and how grouping first revealed 30 inventory gaps.">
 <meta name="author" content="Arjun Gupta">
 <meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://arjunguptadataanalyst.github.io/online-bookstore-sql.html">
 <link rel="icon" type="image/png" sizes="192x192" href="/arjun-analyst.png?v=2">
 <link rel="apple-touch-icon" href="/arjun-analyst.png?v=2">
-<link rel="stylesheet" href="/style.css?v=6">
+<link rel="stylesheet" href="/style.css?v=9">
 <script defer src="/nav.js"></script>
-<script defer src="/motion.js?v=4"></script>
+<script defer src="/motion.js?v=6"></script>
+<script defer src="/projects.js"></script>
 <meta name="theme-color" content="#101811">
 <meta property="og:site_name" content="Arjun Analyst">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Online Bookstore Inventory Analysis in SQL | Arjun Gupta">
-<meta property="og:description" content="Arjun Gupta used SQL Server to compare orders with stock across three tables and flag 30 book titles for inventory reconciliation.">
+<meta property="og:title" content="Online bookstore inventory in SQL Server | Arjun Gupta">
+<meta property="og:description" content="Arjun Gupta uses SQL Server to compare 500 orders with stock for 500 books. See the three-table schema and how grouping first revealed 30 inventory gaps.">
 <meta property="og:url" content="https://arjunguptadataanalyst.github.io/online-bookstore-sql.html">
-<meta property="og:image" content="https://arjunguptadataanalyst.github.io/arjun-gupta-data-analyst.jpg">
-<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image" content="https://arjunguptadataanalyst.github.io/online-bookstore-sql-chart.png">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Arjun Gupta, data analyst in New Delhi">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Book 491 had the largest gap, with 20 copies ordered and 2 in listed stock.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://arjunguptadataanalyst.github.io/arjun-gupta-data-analyst.jpg">
-<meta name="twitter:image:alt" content="Arjun Gupta, Data Analyst in New Delhi">
+<meta name="twitter:image" content="https://arjunguptadataanalyst.github.io/online-bookstore-sql-chart.png">
+<meta name="twitter:image:alt" content="Book 491 had the largest gap, with 20 copies ordered and 2 in listed stock.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Online Bookstore Inventory Analysis in SQL",
+      "headline": "Online bookstore inventory in SQL Server",
       "url": "https://arjunguptadataanalyst.github.io/online-bookstore-sql.html",
       "mainEntityOfPage": "https://arjunguptadataanalyst.github.io/online-bookstore-sql.html",
-      "description": "Arjun Gupta used SQL Server to compare orders with stock across three tables and flag 30 book titles for inventory reconciliation.",
+      "description": "Arjun Gupta uses SQL Server to compare 500 orders with stock for 500 books. See the three-table schema and how grouping first revealed 30 inventory gaps.",
       "author": {
         "@type": "Person",
         "name": "Arjun Gupta",
@@ -52,8 +53,23 @@
       },
       "@id": "https://arjunguptadataanalyst.github.io/online-bookstore-sql.html#article",
       "datePublished": "2026-12-10T15:37:21+05:30",
-      "dateModified": "2026-12-12T17:37:31+05:30",
-      "inLanguage": "en"
+      "dateModified": "2026-12-12T22:45:47+05:30",
+      "inLanguage": "en",
+      "image": [
+        "https://arjunguptadataanalyst.github.io/online-bookstore-sql-chart.png",
+        "https://arjunguptadataanalyst.github.io/bookstore-schema.jpg"
+      ],
+      "citation": [
+        "https://github.com/arjunguptadataanalyst/online-bookstore-sql"
+      ],
+      "about": {
+        "@type": "CreativeWork",
+        "name": "Online Bookstore · SQL Server project",
+        "url": "https://github.com/arjunguptadataanalyst/online-bookstore-sql",
+        "author": {
+          "@id": "https://arjunguptadataanalyst.github.io/#arjun"
+        }
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -116,9 +132,10 @@
 <header>
 <p class="eyebrow">SQL Server · Independent database study</p>
 <h1>Online Bookstore</h1>
-<p class="intro">I flagged 30 titles where the recorded order quantity exceeded listed stock.</p>
+<p class="intro">Orders exceeded listed stock for 30 titles by 233 copies in total. I checked the join before flagging those books for review.</p>
 </header>
-<p class="eyebrow">By <a rel="author" href="/#about">Arjun Gupta</a> · Data Analyst</p>
+<div class="study-links"><p class="eyebrow">By <a rel="author" href="/#about">Arjun Gupta</a> · Data Analyst</p><a class="button primary repo-link" href="https://github.com/arjunguptadataanalyst/online-bookstore-sql">View project on GitHub ↗</a></div>
+<figure class="project-visual" data-title="Online bookstore inventory in SQL Server"><img src="/online-bookstore-sql-chart.png" width="1200" height="720" loading="lazy" decoding="async" alt="Book 491 had the largest gap, with 20 copies ordered and 2 in listed stock."><figcaption>The five largest differences between copies ordered and the stock listed in the catalogue.</figcaption></figure>
 <section>
 <h2>Which books need an inventory check?</h2>
 <p>A bookstore needs a way to identify titles whose order records and inventory counts warrant a second look. I compared demand and stock at the title level.</p>
@@ -128,10 +145,12 @@
 <p>I designed three related tables for books, customers and orders, linked them with primary and foreign keys, and imported 1,500 records. I wrote 20 SQL queries covering sales, demand and inventory.</p>
 <p>Joining the order lines to the customer and book records let me aggregate spending by customer and demand by title from the same set of transactions.</p>
 </section>
+<figure class="project-visual" data-title="Bookstore · Join keys"><img src="/bookstore-schema.jpg" width="1280" height="709" loading="lazy" decoding="async" alt="Orders joins to Books through Book_ID and to Customers through Customer_ID."><figcaption>The three source tables share two keys. I grouped order quantities by book before comparing them with stock.</figcaption></figure>
 <section>
 <h2>How a join can double the stock count</h2>
-<p>Suppose a title has five copies in stock and two orders for four and three copies. A join puts the same stock count on both order rows. Summing that column would show ten copies and hide a potential shortage.</p>
-<p>Grouping the orders by book ID first gives <strong>seven copies ordered against five listed</strong>. The two-copy gap is a reason to check the records.</p>
+<p>Each order row repeats the stock figure after a join. Adding stock at that level would count the same inventory multiple times. I grouped the 2,697 ordered copies by book ID before matching those totals to the catalogue. A left join kept the 183 titles without orders in the report.</p>
+<p>Book 491 was the first record I’d investigate. Its orders totalled 20 copies against 2 in stock. Without a stock count date or replenishment history, that gap alone cannot confirm a shortage.</p>
+<p><a href="/data-analyst-work.html">Try the SQL query in my guide to data analyst work</a>.</p>
 </section>
 <section>
 <h2>From query to review list</h2>

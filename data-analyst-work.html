@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>What does a data analyst do? Three project examples | Arjun Analyst</title>
-<meta name="description" content="Arjun Gupta explains how a data analyst investigates stock discrepancies, compares sales margins and evaluates booking channels using SQL, Excel and Python.">
+<title>What does a data analyst do? Six examples | Arjun Analyst</title>
+<meta name="description" content="Explore six data analyst projects with Arjun Gupta. Try a SQL inventory query, test a retail margin and see how Excel, Python and Power BI inform decisions.">
 <meta name="author" content="Arjun Gupta">
 <meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://arjunguptadataanalyst.github.io/data-analyst-work.html">
 <link rel="icon" type="image/png" sizes="192x192" href="/arjun-analyst.png?v=2">
 <link rel="apple-touch-icon" href="/arjun-analyst.png?v=2">
-<link rel="stylesheet" href="/style.css?v=6">
+<link rel="stylesheet" href="/style.css?v=9">
 <script defer src="/nav.js"></script>
-<script defer src="/motion.js?v=4"></script>
+<script defer src="/motion.js?v=6"></script>
 <script defer src="/margin.js"></script>
 <meta name="theme-color" content="#101811">
 <meta property="og:site_name" content="Arjun Analyst">
 <meta property="og:type" content="article">
-<meta property="og:title" content="What does a data analyst do? Three project examples | Arjun Analyst">
-<meta property="og:description" content="Arjun Gupta explains how a data analyst investigates stock discrepancies, compares sales margins and evaluates booking channels using SQL, Excel and Python.">
+<meta property="og:title" content="What does a data analyst do? Six examples | Arjun Analyst">
+<meta property="og:description" content="Explore six data analyst projects with Arjun Gupta. Try a SQL inventory query, test a retail margin and see how Excel, Python and Power BI inform decisions.">
 <meta property="og:url" content="https://arjunguptadataanalyst.github.io/data-analyst-work.html">
 <meta property="og:image" content="https://arjunguptadataanalyst.github.io/arjun-gupta-data-analyst.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -38,10 +38,13 @@
       "url": "https://arjunguptadataanalyst.github.io/data-analyst-work.html",
       "mainEntityOfPage": "https://arjunguptadataanalyst.github.io/data-analyst-work.html",
       "headline": "What does a data analyst do?",
-      "description": "Arjun Gupta explains how a data analyst investigates stock discrepancies, compares sales margins and evaluates booking channels using SQL, Excel and Python.",
+      "description": "Explore six data analyst projects with Arjun Gupta. Try a SQL inventory query, test a retail margin and see how Excel, Python and Power BI inform decisions.",
+      "image": "https://arjunguptadataanalyst.github.io/arjun-gupta-data-analyst.jpg",
+      "about": { "@type": "Occupation", "name": "Data analyst" },
+      "articleSection": ["Data analyst skills", "Inventory", "Promotional margins", "Hotel bookings", "Telecom complaints", "Retail sales", "Power BI dashboards", "Project interviews"],
       "inLanguage": "en",
       "datePublished": "2026-12-12T12:23:00+05:30",
-      "dateModified": "2026-12-12T17:37:31+05:30",
+      "dateModified": "2026-12-12T22:37:04+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
@@ -58,7 +61,10 @@
       "citation": [
         "https://arjunguptadataanalyst.github.io/online-bookstore-sql.html",
         "https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html",
-        "https://arjunguptadataanalyst.github.io/itc-hotels-python.html"
+        "https://arjunguptadataanalyst.github.io/itc-hotels-python.html",
+        "https://arjunguptadataanalyst.github.io/airtel-telecom-sql.html",
+        "https://arjunguptadataanalyst.github.io/walmart-sql.html",
+        "https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html"
       ]
     },
     {
@@ -123,18 +129,38 @@
     <header>
       <p class="eyebrow">By <a rel="author" href="/#about">Arjun Gupta</a> · <time datetime="2026-12-12">12 December 2026</time></p>
       <h1>What does a data analyst do?</h1>
-      <p class="intro">A data analyst turns a question into a measurement, checks whether the underlying records support it and explains what decision the result can inform. Here’s what that looked like in three of my independent projects.</p>
+      <p class="intro">A data analyst helps a team decide what to do next. That means choosing a measure, checking the records, comparing results and explaining what could change the conclusion.</p>
+      <nav class="section-nav" aria-label="Six project examples">
+        <a href="#inventory">Inventory</a>
+        <a href="#retail-margin">Margins</a>
+        <a href="#booking-channels">Hotel bookings</a>
+        <a href="#complaints">Complaints</a>
+        <a href="#sales-ranking">Sales rankings</a>
+        <a href="#power-bi">Power BI</a>
+      </nav>
     </header>
+    <section id="skills">
+      <h2>Which skills should I practise first?</h2>
+      <p>Start with one question you can answer by hand. Pick a few orders and work out whether each row represents a whole order or one item in it. Count the distinct order IDs. Then check that your spreadsheet or query gives the same answer.</p>
+      <p>In my six independent projects below, I used <strong>Excel</strong> to test a pricing decision, <strong>SQL</strong> to join and summarise records, <strong>Python</strong> to repeat a comparison with different filters and <strong>Power BI</strong> to let readers explore the results. The figures come from practice datasets.</p>
+    </section>
     <section id="inventory">
-      <h2>Find the stock records worth checking</h2>
-      <p>In my bookstore SQL study, the same title could appear on several order lines. To compare orders with inventory, I needed one total per title. I summed the copies ordered for each book and compared that total with its listed stock. Adding the stock figure on every joined order line would count the same stock several times.</p>
-      <p>The query flagged <strong>30 titles</strong>. Each flag identified a record for review. To establish whether a book actually ran out, I would need the date of the stock count, the orders covered by that count and any replenishments in between.</p>
+      <h2>Which books need a stock check?</h2>
+      <p>In the online bookstore, a book can appear on several orders. A SQL join repeats the same stock count on each matching row. I grouped by book ID and stock, then added only the quantities ordered.</p>
+      <pre><code>SELECT b.Book_ID, b.Stock,
+       SUM(o.Quantity) AS Ordered
+FROM Books AS b
+JOIN Orders AS o ON o.Book_ID = b.Book_ID
+GROUP BY b.Book_ID, b.Stock
+HAVING SUM(o.Quantity) &gt; b.Stock
+ORDER BY SUM(o.Quantity) - b.Stock DESC, b.Book_ID</code></pre>
+      <p>The query flagged <strong>30 titles</strong>. Book 491 came first, with 20 copies ordered against two listed in stock. Before placing an order for the 18-copy gap, I would check the stock count date and any deliveries since then.</p>
       <p><a class="case-link" href="/online-bookstore-sql.html">Explore the bookstore inventory study</a></p>
     </section>
     <section id="retail-margin">
-      <h2>Work out what a promotional sale earns</h2>
-      <p>In my Bonkers Corner Excel study, Black Friday generated ₹1.49 crore in net sales across the simulated promotion. Looking at sales alone left a question open. How much margin did each rupee of sales produce?</p>
-      <p>The Black Friday margin was <strong>31%</strong>, compared with <strong>47%</strong> on regular sales. For each ₹100 in net sales, that works out to ₹31 and ₹47 in margin respectively. At those rates, it would take about <strong>₹152 in promotional sales</strong> to produce the same margin amount as ₹100 in regular sales. That comparison assumes the margin rates stay constant.</p>
+      <h2>How much must a promotion sell to earn the same profit?</h2>
+      <p>In the Bonkers Corner simulation, 8,290 Black Friday transactions generated ₹1.49 crore (₹14.9 million) in net sales. I divided total profit by total net sales in each group so that a small purchase would carry less weight than a large one.</p>
+      <p>In Excel, the Black Friday margin rounded to <strong>31%</strong>, compared with <strong>47%</strong> for regular sales. At those rates, ₹100 in regular sales earns ₹47 in margin. Divide ₹47 by 0.31 and it takes about <strong>₹152 in promotional sales</strong> to earn the same amount.</p>
       <div class="margin-tool" hidden>
         <label for="promo-rate">Promotional margin <strong aria-hidden="true">31%</strong></label>
         <input id="promo-rate" type="range" min="10" max="60" step="1" value="31">
@@ -144,10 +170,33 @@
       <p><a class="case-link" href="/bonkers-corner-excel.html">See the sales and margin study</a></p>
     </section>
     <section id="booking-channels">
-      <h2>Choose a fair comparison between booking channels</h2>
-      <p>A booking channel can lead on total revenue because it handles more reservations. In my ITC Hotels Python study, I grouped 300,000 synthetic bookings by channel and compared <strong>net revenue per booking</strong>. Dividing each channel’s net revenue by its booking count gave me the average contribution from one reservation.</p>
-      <p>Direct bookings averaged about <strong>0.2% more</strong> than MakeMyTrip in this dataset. A difference that small makes customer acquisition cost a useful next check. It would take cost data from both channels to judge where to put an additional rupee of marketing budget.</p>
-      <p><a class="case-link" href="/itc-hotels-python.html">Review the hotel analysis and its Python code</a></p>
+      <h2>Does the leading booking channel change after checkout?</h2>
+      <p>In my ITC Hotels Python study, I used pandas to compare average booking value across six channels. Across 300,000 synthetic records, the hotel website averaged ₹96.26 more per record than MakeMyTrip.</p>
+      <p>Cancellations and no-shows also had recorded values. When I limited the comparison to 105,215 checked-out stays, <strong>MakeMyTrip led by ₹284.43</strong>. I would compare commissions, refunds and acquisition costs before moving a marketing budget.</p>
+      <p><a class="case-link" href="/itc-hotels-python.html">Compare the two hotel booking samples</a></p>
+    </section>
+    <section id="complaints">
+      <h2>What does a failed recharge complaint tell us?</h2>
+      <p>In the Airtel SQL project, I counted 227 open tickets and 246 in progress. Of these 473 unresolved tickets, <strong>117 involved failed recharges</strong>. That made recharge issues the largest part of the backlog at 24.7%.</p>
+      <p>Could I use that figure as the failure rate? All 4,000 transactions in the recharge log show success. I would need a record of both failed and successful attempts over the same period to calculate that rate.</p>
+      <p><a class="case-link" href="/airtel-telecom-sql.html">See the telecom complaint breakdown</a></p>
+    </section>
+    <section id="sales-ranking">
+      <h2>Which product line sells the most?</h2>
+      <p>In the Walmart exercise, I ranked six product lines twice in SQL Server. Across 2,000 invoices, <strong>Sports and travel</strong> sold 36,099 units, beating Food and beverages by 101. Yet <strong>Food and beverages</strong> generated 0.85% more in tax-inclusive sales than Sports and travel.</p>
+      <p>I would start a stock review with units sold. For a pricing review, I would compare sales value per unit and check the cost figures before making a recommendation.</p>
+      <p><a class="case-link" href="/walmart-sql.html">Compare volume and sales rankings</a></p>
+    </section>
+    <section id="power-bi">
+      <h2>Can the top-selling category earn less profit?</h2>
+      <p>In the Sample Superstore Power BI report, Office Supplies led on sales, but Technology earned more profit. Dividing total profit by total sales gave margins of <strong>11.6% for Office Supplies</strong> and <strong>19.2% for Technology</strong>.</p>
+      <p>Try narrowing the report to the Central region. Furniture made a loss there despite a positive margin across all regions. I would keep the same region selected and compare product groups to locate the losses.</p>
+      <p><a class="case-link" href="/retail-sales-power-bi.html">Explore the Power BI retail dashboard</a></p>
+    </section>
+    <section id="interview">
+      <h2>How can I explain a project in an interview?</h2>
+      <p>Give the decision first, then describe one check that affected your answer. For the hotel example, I’d say, “I wanted to know where to spend the next marketing rupee. The website led on average booking value until I filtered for completed stays. MakeMyTrip then led by ₹284.43, so I’d check the cost of acquiring those stays before shifting the budget.”</p>
+      <p>For your own project, pick one result a colleague could reproduce. Show the filter, calculation or query behind it and name the missing data that could change your advice.</p>
     </section>
   </article>
   <nav class="next-study" aria-label="More from Arjun Gupta"><a href="/#work">Browse all six projects</a><a href="/resume.html">Read my résumé</a></nav>

@@ -432,7 +432,71 @@ html:has(#lecture-viewer[open]) { overflow: hidden }
   .card:hover .case-link::after { transform: translateX(.28em) rotate(45deg) }
   .button:active { transform: translateY(0) }
 }
+/* The chart stays visible with scripting disabled. */
+.detail pre { max-width: 65ch; font: .95rem/1.55 ui-monospace,Consolas,monospace; padding: 1rem; overflow-x: auto; background: var(--panel); border-left: .2rem solid var(--accent); border-radius: .25rem; white-space: pre-wrap; overflow-wrap: anywhere }
+.project-visual { margin: 1.5rem 0; width: 100%; display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: .85rem }
+.project-visual img { grid-column: 1/-1; width: 100%; height: auto; border-radius: .75rem; border: 1px solid var(--line); display: block }
+.project-visual figcaption { color: var(--muted); font-size: .93rem }
+.project-visual .expand-visual,#project-viewer button {
+  cursor: pointer; font: inherit; font-size: .9rem; font-weight: 600; border-radius: 2rem;
+  color: var(--ink); background: var(--bg); border: 1px solid #647765; padding: .5rem .95rem;
+  display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; justify-content: center
+}
+.project-visual .expand-visual span { font: 1.25rem/1 system-ui,sans-serif }
+.project-visual .expand-visual:is(:hover,:focus-visible),#project-viewer button:is(:hover,:focus-visible) { color: var(--accent); border-color: var(--accent) }
+.card .project-visual { margin: 0 0 1rem; position: relative; display: block }
+.card .project-visual .expand-visual { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: .75rem; background: transparent; color: transparent; border: 1px solid transparent; cursor: zoom-in; font-size: 0 }
+.card .project-visual .expand-visual span { position: absolute; right: 0; bottom: calc(100% + .55rem); display: grid; place-items: center; width: 2.2rem; height: 2.2rem; color: var(--ink); border-radius: 100%; background: #1c2c21; border: 1px solid #526357 }
+.card h3 { padding-right: 2.75rem }
+.card .project-visual .expand-visual:is(:hover,:focus-visible) span { color: var(--bg); background: var(--accent) }
+.card .project-visual .expand-visual:is(:hover,:focus-visible) { color: transparent }
+.card .case-actions .case-link { margin-top: 0 }
+.card .project-visual .expand-visual:hover { border-color: var(--accent) }
+.card .case-actions { width: 100%; justify-content: space-between }
+.card .repo-link { display: inline-flex; align-items: center; gap: .5rem; color: var(--ink); text-decoration: none; min-height: 44px }
+.card .repo-link:hover { color: var(--accent) }
+.card .repo-link svg { fill: currentColor }
+.card .tag { margin-bottom: .75rem }
+.card .question { margin: 0 0 1.4rem; max-width: 55ch }
+.cards .card:first-child h3 { font-size: clamp(1.9rem,3vw,2.5rem) }
+.card .card-body { min-width: 0 }
+.detail .study-links { display: flex; gap: 1rem 2rem; align-items: baseline; flex-wrap: wrap; margin-bottom: 1.5rem }
+.detail .study-links .button { margin: 0 }
+.detail .study-links .eyebrow { margin: 0 }
+.detail .project-visual + section { border-top: 0 }
+.detail .portrait-plot img { max-height: 32rem; object-fit: contain; background: #fff }
+@media(min-width: 65rem) {
+  .cards .card:first-child,.cards .card:nth-child(2) { grid-column: span 3 }
+}
+@media(max-width: 36rem) {
+  .project-visual { grid-template-columns: 1fr }
+  .project-visual .expand-visual { justify-self: start }
+}
+#project-viewer {
+  width: min(96vw,86rem); padding: 0; margin: auto; max-height: 96dvh; max-width: none;
+  color: var(--ink); background: #0d140f; border-radius: 1rem; border: 1px solid var(--line);
+  overscroll-behavior: contain
+}
+#project-viewer::backdrop { background: #030804ed }
+html:has(#project-viewer[open]) { overflow: hidden }
+#project-viewer .zoom { margin-left: auto }
+#project-viewer .viewer-buttons[hidden] { display: none }
+#project-viewer .viewer-buttons button { font-size: 1.25rem; line-height: 1; width: 2.75rem; padding: 0 }
+#project-viewer .chart-stage { height: min(66dvh,51rem); overflow: auto; background: #080f0b; cursor: zoom-in; outline-offset: -4px }
+.chart-stage img { display: block; object-fit: contain; width: 100%; height: 100% }
+#project-viewer .chart-stage.zoomed { cursor: zoom-out }
+.chart-stage.zoomed img { width: max(67rem,155%); height: auto }
+@media(max-width: 38rem) {
+  #project-viewer .viewer-bar { gap: .4rem }
+  #project-viewer .viewer-bar button { font-size: .84rem; padding: .4rem .65rem }
+  #project-viewer .chart-stage { height: min(49dvh,25rem) }
+  #project-viewer .viewer-source { font-size: .84rem }
+}
+@media(prefers-reduced-motion: no-preference) {
+  #project-viewer[open],.chart-stage img { animation: menu-in .24s ease-out }
+}
 @media print {
+  .expand-visual { display: none !important }
   :root { color-scheme: light; --bg: white; --ink: black; --muted: #222; --line: #bbb; font-size: 10pt }
   .skip,.site-header,.contact-strip,.foot,.button,.resume .actions { display: none }
   .resume { width: 100%; max-width: none; padding: 0 }
