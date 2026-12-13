@@ -555,3 +555,82 @@ html:has(#project-viewer[open]) { overflow: hidden }
 }
 .foot .back-top { min-height: 44px; display: inline-flex; align-items: center; gap: .45rem; color: var(--accent); font-weight: 600; text-decoration: none }
 .foot .back-top:hover { text-decoration: underline }
+
+/* Project previews share the same frame, including wide dashboards. */
+#work .cards { grid-auto-rows: 1fr }
+#work .card h3 { font-size: clamp(1.4rem,6.65vw,1.88rem); line-height: 1.12; margin-bottom: .88rem }
+#work .card .project-visual {
+  aspect-ratio: 16/9; flex: none; min-height: 0; border-radius: .78rem; background: #101b14;
+  box-shadow: inset 0 0 0 1px #354737
+}
+#work .card .project-visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; border: 0 }
+#work .card:first-child .project-visual { background: #101e19 }
+#work .card .project-visual:has(.margin-proof) { background: #0d0d0d; container-type: inline-size }
+#work .card .project-visual:has(.margin-proof) img { height: 70%; border-radius: .75rem .75rem 0 0 }
+#work .margin-proof {
+  position: absolute; inset: auto 3% 0; height: 30%; border-top: 1px solid #464646;
+  display: flex; justify-content: space-between; align-items: center; color: #ddd;
+  font-size: clamp(.62rem,3.2cqi,.95rem); line-height: 1.2
+}
+#work .margin-proof > span:first-child {
+  color: #ffdc06; font-weight: 600; max-width: 9ch; text-transform: uppercase; letter-spacing: .055em; font-size: .84em
+}
+#work .margin-proof b { display: block; font-size: 1.48em; margin-top: .12em; color: #fff; letter-spacing: -.035em }
+#work .margin-proof span:last-child { padding-right: 3% }
+@media (max-width:41.99rem) {
+  #work .card .tag { font-size: .81rem; gap: .25rem .6rem }
+  #work .card .tag span { font-size: .8rem }
+}
+@media (min-width:42rem) {
+  #work .cards { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  #work .cards .card { grid-column: auto }
+  #work .card .tag { min-height: 1.6rem }
+  #work .card h3 { font-size: clamp(1.6rem,3vw,2.45rem) }
+}
+@media (max-width:22rem), (min-width:42rem) and (max-width:55rem) {
+  #work .card .tag { display: grid; gap: 0; min-height: 3rem }
+  #work .card h3 { font-size: clamp(1.24rem,2.7vw,1.52rem) }
+  #work .card-body { padding: 1rem }
+}
+@media (max-width:22rem) {
+  #work .card h3 { font-size: 1.18rem; min-height: 2.2rem; display: flex; align-items: center }
+}
+
+/* Supporting examples stay beside the detail lists on larger screens. */
+:is(#skills,#education,#credentials,#insights) { grid-template-columns: minmax(0,1fr) }
+:is(#skills,#education,#credentials,#insights) > div:first-child { align-self: start }
+:is(#skills,#education,#credentials,#insights) h2 { font-size: clamp(2.36rem,4.55vw,3.7rem); text-wrap: balance }
+:is(#skills,#education,#credentials,#insights,#work) .eyebrow { font-size: .78rem; letter-spacing: .11em }
+:is(#skills,#education) dl { margin-top: 0 }
+:is(#skills,#education) dl div { padding-block: 1.05rem }
+:is(#skills,#education) dt { font-size: 1.11rem }
+:is(#skills,#education) dd { margin-top: .32rem }
+:is(#skills,#education) dd a:not(:hover) { color: var(--ink) }
+:is(#skills,#education,#credentials,#insights) .case-link { margin-top: 1.1rem }
+#insights .profile-links { margin: 1rem 0 0; font-size: .95rem }
+#credentials .n { color: var(--muted); font: 500 .86rem ui-monospace,monospace; margin-left: .35rem }
+.focus-link {
+  display: grid; gap: .7rem; border: 1px solid #44563c; background: linear-gradient(115deg,#1b2b1e,#152118);
+  border-radius: 1rem; text-decoration: none; padding: clamp(1rem,2.1vw,1.6rem); margin-top: 1.5rem
+}
+.focus-link:is(:hover,:focus-visible) { border-color: var(--accent) }
+.focus-link .minor {
+  font: 600 .8rem/1.5 ui-monospace,monospace; letter-spacing: .07em; color: var(--accent);
+  display: flex; justify-content: space-between; align-items: center; gap: .5rem
+}
+.focus-link .minor b { font-size: 1.3rem; line-height: 1 }
+.focus-link strong { font-size: clamp(1.32rem,2.2vw,1.75rem); line-height: 1.15; letter-spacing: -.03em }
+.focus-link > span:not(.minor) { color: var(--muted) }
+#skills .evidence { display: grid; align-items: center; grid-template-columns: 3rem minmax(0,1fr) 3.5rem; gap: .75rem; font-size: .96rem }
+#skills .bar { height: .53rem; border-radius: 1rem; background: #324432 }
+#skills .bar i { display: block; height: 100%; background: #98d8d2; border-radius: inherit }
+#skills .evidence:last-child i { background: var(--accent) }
+#skills .evidence b { color: var(--ink); font-weight: 600; text-align: right }
+@media (min-width:55rem) {
+  :is(#skills,#education,#credentials,#insights) { grid-template-columns: .93fr 1.07fr; gap: clamp(2rem,5vw,5rem) }
+  :is(#skills,#education,#credentials,#insights) > div:first-child { max-width: 29rem }
+  .focus-link { max-width: 27rem }
+}
+@media screen and (min-width:55rem) and (min-height:43rem) {
+  :is(#skills,#education,#credentials,#insights) > div:first-child { position: sticky; top: calc(var(--contact-height) + 5rem) }
+}

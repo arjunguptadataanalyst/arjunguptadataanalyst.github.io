@@ -5,6 +5,8 @@
   const compact = matchMedia('(max-width: 50rem), (pointer: coarse)');
   const targets = document.querySelectorAll([
     '.section-title', '.card', '.about h2', '.about > div:nth-child(2) > p', '.about dl > div',
+    ':is(#skills, #education, #credentials, #insights) > div:first-child > p:not(.eyebrow)',
+    ':is(#skills, #credentials, #insights) .focus-link',
     '.experience-top h2', '.employer-name', '.experience-list > div', '.csr-brands > li', '.implementation',
     '.lecture', '.student-card', '.summit-feature', '.dataset-links li', '.credential-group',
     '.training > h2', '.training-grid > div',
