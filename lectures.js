@@ -1,51 +1,72 @@
-// Enhance local photo links with a keyboard-accessible viewer. Keep links usable if dialog is unsupported.
+// Native image and source links still work without dialog support.
 (() => {
   const dialog = document.getElementById('lecture-viewer');
-  if (!dialog || typeof dialog.showModal !== 'function') return;
-  const photos = Array.from(document.querySelectorAll('.lecture-photo'));
-  if (!photos.length) return;
+  if (!dialog || !dialog.showModal) return;
   const stage = dialog.querySelector('.viewer-stage');
   const source = dialog.querySelector('.viewer-source');
   const title = dialog.querySelector('#viewer-heading');
   const count = dialog.querySelector('.viewer-count');
-  let index = 0;
+  const zoom = dialog.querySelector('.viewer-zoom');
+  const controls = dialog.querySelector('.viewer-buttons');
+  const [prev, next] = controls.querySelectorAll('button');
+  let group, photos, index;
 
-  function showPhoto(next) {
-    index = (next + photos.length) % photos.length;
-    const photo = photos[index];
-    const caption = photo.parentElement.querySelector('figcaption');
-    const image = photo.querySelector('img').cloneNode(false);
-    image.loading = 'eager';
-    stage.replaceChildren(image);
-    title.textContent = caption.querySelector('h4').textContent;
-    source.href = caption.querySelector('a').href;
-    count.textContent = 'Photo ' + (index + 1) + ' of ' + photos.length;
+  function magnify(on) {
+    stage.classList.toggle('zoomed', on);
+    zoom.textContent = on ? 'Fit image' : 'Zoom in';
+    stage.scrollTo(0, 0);
   }
 
-  photos.forEach((photo, n) => {
-    photo.setAttribute('aria-haspopup', 'dialog');
-    photo.addEventListener('click', event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
-      event.preventDefault();
-      showPhoto(n);
+  function showPhoto(n) {
+    index = (n + photos.length) % photos.length;
+    const link = photos[index];
+    const caption = link.parentElement.querySelector('figcaption');
+    const image = link.querySelector('img').cloneNode(false);
+    image.removeAttribute('srcset');
+    image.removeAttribute('sizes');
+    image.loading = 'eager';
+    image.src = link.href;
+    stage.replaceChildren(image);
+    magnify(false);
+    const heading = caption.querySelector('h4').textContent;
+    const author = caption.querySelector('.student-credit');
+    title.textContent = author ? heading + ' · ' + author.firstChild.textContent.trim() : heading;
+    source.href = (caption.querySelector('a') || group.querySelector('.summit-links a')).href;
+    controls.hidden = photos.length === 1;
+    const label = author ? 'Project' : 'Photo';
+    count.textContent = controls.hidden ? 'Roundtable' : label + ' ' + (index + 1) + ' of ' + photos.length;
+  }
+  document.querySelectorAll('.show-photo').forEach(link => {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      group = link.closest('.lecture-showcase, .summit-feature');
+      if (!group) return;
+      photos = Array.from(group.querySelectorAll('.show-photo'));
+      e.preventDefault();
+      showPhoto(photos.indexOf(link));
       dialog.showModal();
     });
   });
-  const [prev, next] = dialog.querySelectorAll('.viewer-buttons button');
   prev.addEventListener('click', () => showPhoto(index - 1));
   next.addEventListener('click', () => showPhoto(index + 1));
+  zoom.addEventListener('click', () => {
+    magnify(!stage.classList.contains('zoomed'));
+    if (stage.classList.contains('zoomed')) stage.focus({ preventScroll: true });
+  });
+  stage.addEventListener('click', () => magnify(!stage.classList.contains('zoomed')));
   dialog.querySelector('.viewer-close').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('keydown', event => {
-    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
-      event.preventDefault();
-      showPhoto(index + (event.key === 'ArrowLeft' ? -1 : 1));
+  dialog.addEventListener('keydown', e => {
+    if (controls.hidden || stage.classList.contains('zoomed')) return;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      showPhoto(index + (e.key === 'ArrowLeft' ? -1 : 1));
     }
   });
-  dialog.addEventListener('click', event => {
-    if (event.target !== dialog) return;
-    const rect = dialog.getBoundingClientRect();
-    if (event.clientX < rect.left || event.clientX > rect.right ||
-        event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+  dialog.addEventListener('click', e => {
+    if (e.target !== dialog) return;
+    const r = dialog.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close();
   });
   dialog.addEventListener('close', () => stage.replaceChildren());
 })();

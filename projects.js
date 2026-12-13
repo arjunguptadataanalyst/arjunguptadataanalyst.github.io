@@ -34,6 +34,8 @@
     current = (i + figures.length) % figures.length;
     const figure = figures[current];
     const image = figure.querySelector('img').cloneNode(false);
+    image.removeAttribute('srcset');
+    image.removeAttribute('sizes');
     image.loading = 'eager';
     stage.replaceChildren(image);
     viewer.querySelector('.viewer-count').textContent = 'Visual ' + (current + 1) + ' of ' + figures.length;

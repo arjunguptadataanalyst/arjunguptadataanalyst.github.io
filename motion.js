@@ -6,7 +6,8 @@
   const targets = document.querySelectorAll([
     '.section-title', '.card', '.about h2', '.about > div:nth-child(2) > p', '.about dl > div',
     '.experience-top h2', '.employer-name', '.experience-list > div', '.csr-brands > li', '.implementation',
-    '.lecture', '.dataset-links li', '.credential-group', '.training > h2', '.training-grid > div',
+    '.lecture', '.student-card', '.summit-feature', '.dataset-links li', '.credential-group',
+    '.training > h2', '.training-grid > div',
     '.contact h2', '.contact .actions', '.detail section h2', '.detail section p', '.margin-tool'
   ].join(','));
   const consumed = new WeakSet();
@@ -32,7 +33,7 @@
       const small = compact.matches;
       const order = groups.get(el.parentElement) || 0;
       groups.set(el.parentElement, order + 1);
-      const isCard = el.matches('.card, .lecture');
+      const isCard = el.matches('.card, .lecture, .student-card, .summit-feature');
       const offset = small ? 12 : isCard ? 28 : 20;
       const animation = el.animate([
         { opacity: small ? 0.35 : 0.12, translate: '0 ' + offset + 'px' },
@@ -50,7 +51,12 @@
     observer.disconnect();
     settleAll();
     if (!reduced.matches) {
-      for (const el of targets) if (!consumed.has(el)) observer.observe(el);
+      for (const el of targets) {
+        // A figure within a featured project should move with its parent, never twice.
+        if (!consumed.has(el) && !el.parentElement?.closest('.student-card, .summit-feature')) {
+          observer.observe(el);
+        }
+      }
     }
   };
   document.addEventListener('focusin', e => {
