@@ -1,39 +1,64 @@
-// Keep the static document fully visible, even if a browser skips animation.
+// Progressive enhancement: every block starts readable. A visit can reveal it once.
 (() => {
-  if (!('IntersectionObserver' in window)) return;
+  if (!('IntersectionObserver' in window) || !Element.prototype.animate) return;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const elements = document.querySelectorAll([
-    '.section-title', '.card', '.study-stats', '.margin-chart',
-    '.about h2', '.about > div:nth-child(2) > p', '.about dl > div',
-    '.experience-top h2', '.employer-name', '.experience-list > div', '.csr-brands > li', '.implementation', '.lecture',
-    '.dataset-links li', '.credential-group', '.training > h2', '.training-grid > div',
+  const compact = matchMedia('(max-width: 50rem), (pointer: coarse)');
+  const targets = document.querySelectorAll([
+    '.section-title', '.card', '.about h2', '.about > div:nth-child(2) > p', '.about dl > div',
+    '.experience-top h2', '.employer-name', '.experience-list > div', '.csr-brands > li', '.implementation',
+    '.lecture', '.dataset-links li', '.credential-group', '.training > h2', '.training-grid > div',
     '.contact h2', '.contact .actions', '.detail section h2', '.detail section p', '.margin-tool'
   ].join(','));
-  const seen = new WeakSet();
+  const consumed = new WeakSet();
+  const active = new Map();
+  const settle = element => {
+    const animation = active.get(element);
+    if (!animation) return;
+    active.delete(element);
+    animation.cancel(); // The base styles are the fully visible final state.
+  };
+  const settleAll = () => active.forEach((_, element) => settle(element));
   const observer = new IntersectionObserver(entries => {
-    const siblings = new Map();
+    const groups = new Map();
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
       const el = entry.target;
       observer.unobserve(el);
-      if (reduced.matches || seen.has(el)) continue;
-      seen.add(el);
-      // Don't replay a whole screen on history restoration or a jump to a deep link.
-      if (entry.boundingClientRect.bottom < 0 || el.matches(':focus-within')) continue;
-      const group = el.parentElement;
-      const index = siblings.get(group) || 0;
-      siblings.set(group, index + 1);
-      if (index) el.style.setProperty('--lag', Math.min(3, index) * 85 + 'ms');
-      el.classList.add('in-view');
+      if (consumed.has(el)) continue;
+      consumed.add(el);
+      const bounds = entry.boundingClientRect;
+      if (reduced.matches || document.hidden || bounds.bottom < 0 ||
+          el.matches(':focus-within') || bounds.top < 0) continue;
+      const small = compact.matches;
+      const order = groups.get(el.parentElement) || 0;
+      groups.set(el.parentElement, order + 1);
+      const isCard = el.matches('.card, .lecture');
+      const offset = small ? 12 : isCard ? 28 : 20;
+      const animation = el.animate([
+        { opacity: small ? 0.35 : 0.12, translate: '0 ' + offset + 'px' },
+        { opacity: 1, translate: '0 0' }
+      ], {
+        duration: small ? 380 : isCard ? 660 : 540,
+        delay: small ? 0 : Math.min(3, order) * 55,
+        easing: 'cubic-bezier(.21,.8,.25,1)', fill: 'backwards'
+      });
+      active.set(el, animation);
+      animation.onfinish = animation.oncancel = () => active.delete(el);
     }
-  }, {threshold: 0});
-  function syncMotion() {
+  }, { rootMargin: '0px 0px 22px 0px' });
+  const observe = () => {
     observer.disconnect();
-    for (const el of elements) {
-      if (reduced.matches) el.classList.remove('in-view');
-      else if (!seen.has(el)) observer.observe(el);
+    settleAll();
+    if (!reduced.matches) {
+      for (const el of targets) if (!consumed.has(el)) observer.observe(el);
     }
-  }
-  syncMotion();
-  reduced.addEventListener('change', syncMotion);
+  };
+  document.addEventListener('focusin', e => {
+    active.forEach((_, el) => { if (el.contains(e.target)) settle(el); });
+  });
+  window.addEventListener('pagehide', settleAll);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) settleAll(); });
+  reduced.addEventListener?.('change', observe);
+  observe();
 })();
+

@@ -155,37 +155,36 @@ dd { margin: 0; color: var(--muted) }
 .employer .experience-list > div:first-child::before { top: .75rem }
 .employer .experience-list > div:last-child { padding-bottom: .2rem }
 .employer dd + dd { margin-top: .7rem }
-/* A continuous pale green band keeps the original blue, red and dark lettering legible. */
+/* One continuous dark background. Preserve the colour of the marks and contrast of the type. */
 .csr-support {
-  grid-column: 1/-1; display: grid; gap: 2rem; padding-block: 1.85rem;
-  background: #dcebdc; color: #10261b;
-  box-shadow: 0 0 0 100vmax #dcebdc; clip-path: inset(0 -100vmax)
+  grid-column: 1/-1; display: grid; gap: 2rem; padding-block: 2.25rem .35rem;
+  border-top: 1px solid var(--line); color: var(--ink)
 }
-.csr-support h4 { color: inherit; font-size: 1.03rem; font-weight: 650; margin: 0 0 1.15rem; text-align: center }
+.csr-support h4 { color: inherit; font-size: 1.04rem; font-weight: 650; margin: 0 0 1.35rem; text-align: center }
 .csr-brands {
   display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.65rem 1rem;
   margin: 0; padding: 0; list-style: none
 }
 .csr-brands li,.education-partner {
-  display: block; text-wrap: balance; font-size: .93rem; line-height: 1.4; color: #203829; text-align: center
+  display: block; text-wrap: balance; font-size: .93rem; line-height: 1.4; color: var(--muted); text-align: center
 }
-.education-partner { max-width: 14rem; margin-inline: auto; text-decoration: none }
-.education-partner:hover { color: #10533c; text-decoration: underline }
-.education-partner:focus-visible { outline-color: #10533c }
-.brand-mark { display: grid; place-items: center; height: 4rem; margin-bottom: .7rem }
-.brand-mark img { display: block; width: min(94%,8rem); max-height: 3.6rem; height: auto; object-fit: contain }
-.brand-mark .infosys { filter: url(#clear-paper); width: min(96%,9.2rem) }
-.brand-mark .ambit { width: min(94%,9.5rem) }
-.brand-mark .hdfc { width: min(96%,10.3rem) }
-.brand-mark .nab { width: min(82%,7.2rem) }
-.brand-mark .edu { width: 6rem }
+.education-partner { display: block; max-width: 14rem; margin-inline: auto; text-decoration: none }
+.education-partner:hover { color: var(--accent); text-decoration: underline }
+.brand-mark { display: grid; place-items: center; height: 4.3rem; margin-bottom: .85rem }
+.brand-mark img { display: block; width: min(96%,10rem); max-height: 4rem; height: auto; object-fit: contain }
+.brand-mark .infosys { filter: url(#clear-paper) brightness(1.28); width: min(96%,9.5rem) }
+.brand-mark .ambit,.brand-mark .nab { filter: url(#dark-surface) }
+.brand-mark .ambit { width: min(96%,10.2rem) }
+.brand-mark .hdfc { width: min(98%,10.6rem) }
+.brand-mark .nab { width: min(84%,7.5rem) }
+.brand-mark .edu { width: min(90%,8.5rem) }
 @media(min-width: 48rem) {
   .employer { grid-template-columns: minmax(0, .85fr) minmax(0,1.15fr) }
   .csr-brands { grid-template-columns: repeat(4,minmax(0,1fr)) }
 }
 @media(min-width: 60rem) {
   .csr-support { grid-template-columns: minmax(0,4fr) minmax(13rem,1.1fr); gap: clamp(1rem,2vw,2.5rem); margin-top: .35rem }
-  .implementation { border-left: 1px solid #96ad9d; padding-left: clamp(1rem,2vw,2.5rem) }
+  .implementation { border-left: 1px solid var(--line); padding-left: clamp(1rem,2vw,2.5rem) }
 }
 /* The six original photos and their source links work without JavaScript. */
 .lecture-showcase { margin-top: clamp(2.75rem,5vw,4.5rem); padding-top: 2rem; border-top: 1px solid var(--line) }
@@ -263,8 +262,7 @@ html:has(#lecture-viewer[open]) { overflow: hidden }
 }
 @media screen and (prefers-reduced-motion: no-preference) {
   .lecture-photo img { transition: transform .6s var(--glide) }
-  .lecture-photo:is(:hover,:focus-visible) img { transform: scale(1.035) }
-  .lecture.in-view { animation: card-in .7s var(--glide) var(--lag,0ms) backwards }
+  @media (hover: hover) and (pointer: fine) { .lecture-photo:hover img { transform: scale(1.035) } }
   #lecture-viewer[open],.viewer-stage img { animation: menu-in .25s ease-out }
 }
 .credential-group { border-bottom: 1px solid var(--line); padding: 0 .15rem }
@@ -386,29 +384,9 @@ html:has(#lecture-viewer[open]) { overflow: hidden }
       pointer-events: none; transform-origin: left; animation: grow-line auto linear both; animation-timeline: scroll(root block)
     }
   }
-  /* Short, finite entrance sequences. JS adds in-view once, without hiding any pending elements. */
-  .in-view { animation: lift-in .63s var(--glide) var(--lag,0ms) backwards }
-  h2.in-view,.section-title.in-view h2,.employer-name.in-view { animation: headline-in .76s var(--glide) backwards }
-  .csr-brands li.in-view { animation: card-in .62s var(--glide) var(--lag,0ms) backwards }
-  .section-title.in-view,.training-grid > .in-view { animation: none }
-  .section-title.in-view .eyebrow { animation: slide-in .55s var(--glide) backwards }
-  .section-title.in-view > p:last-child { animation: lift-in .65s var(--glide) 100ms backwards }
-  .card.in-view { animation: card-in .74s var(--glide) var(--lag,0ms) backwards }
-  .card.in-view .tag,.card.in-view h3 { animation: slide-in .6s var(--glide) calc(90ms + var(--lag,0ms)) backwards }
-  .card.in-view h3 { animation-delay: calc(155ms + var(--lag,0ms)) }
-  .study-stats.in-view,.margin-chart.in-view { animation: none }
-  .study-stats.in-view span { animation: lift-in .6s var(--glide) 50ms backwards }
-  .study-stats.in-view span:nth-child(2) { animation-delay: 150ms }
-  .study-stats.in-view span:last-child { animation-delay: 250ms }
-  .margin-chart.in-view i::before { animation: grow-line .9s var(--glide) .1s backwards }
-  .margin-chart.in-view div:last-of-type i::before { animation-delay: .22s }
-  .experience-list > .in-view,.dataset-links > .in-view { animation-name: slide-in }
-  .training-grid > .in-view h3 { animation: headline-in .85s var(--glide) var(--lag,0ms) backwards }
-  .training-grid > .in-view p { animation: lift-in .62s var(--glide) calc(120ms + var(--lag,0ms)) backwards }
   .credential-group[open] ul { animation: menu-in .35s var(--glide) }
   .button,.card,.profile-icons a,.case-link::after { transition: transform .3s var(--glide),border-color .25s,background-color .25s }
   .card:focus-within .case-link::after { transform: translateX(.28rem) rotate(45deg) }
-  .in-view:focus-within,.in-view:focus-within *,.hero a:focus-visible,.main-nav a:focus-visible { animation: none !important }
   @keyframes headline-in {
     from { clip-path: inset(-30% -15% 105%); translate: 0 .55em; opacity: .2 }
     to { clip-path: inset(-30% -15% -35%); translate: 0 0; opacity: 1 }
@@ -420,7 +398,6 @@ html:has(#lecture-viewer[open]) { overflow: hidden }
   }
   @keyframes arch-in { from { opacity: 0; translate: -6% 4%; clip-path: inset(0 100% 0 0) } to { opacity: 1; translate: 0; clip-path: inset(0) } }
   @keyframes draw-contour { from { clip-path: inset(0 95% 0 0); translate: 0 15% } to { clip-path: inset(0); translate: 0 0 } }
-  @keyframes card-in { from { opacity: 0; translate: 0 2.2rem; scale: .968 } to { opacity: 1; translate: 0; scale: 1 } }
   @keyframes grow-line { from { transform: scaleX(0) } to { transform: scaleX(1) } }
   @keyframes menu-in { from { opacity: 0; translate: 0 -.5rem } to { opacity: 1; translate: 0 } }
   @keyframes slide-in { from { opacity: 0; translate: -1rem 0 } to { opacity: 1; translate: 0 } }
