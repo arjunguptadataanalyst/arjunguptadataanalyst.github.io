@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+if (performance.getEntriesByType?.('navigation')[0]?.type === 'reload' && 'scrollRestoration' in history) {
+  history.scrollRestoration = 'manual';
+  if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
+  addEventListener('pageshow', event => {
+    // Chromium can replay the saved scroll offset after pageshow.
+    requestAnimationFrame(() => {
+      if (!event.persisted && !location.hash) window.scrollTo({ top: 0, behavior: 'instant' });
+      history.scrollRestoration = 'auto';
+    });
+  }, { once: true });
+}
+</script>
+<title>Teaching &amp; talks | Arjun Gupta (Arjun Analyst)</title>
+<meta name="description" content="Analytics training, guest lectures, CSR programmes and student projects by Arjun Gupta (Arjun Analyst), data analyst in New Delhi.">
+<meta name="author" content="Arjun Gupta">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://arjunguptadataanalyst.github.io/teaching.html">
+<link rel="icon" type="image/png" sizes="192x192" href="/arjun-gupta-data-analyst-favicon.png">
+<link rel="apple-touch-icon" href="/arjun-analyst.png?v=2">
+<link rel="stylesheet" href="/style.css?v=14">
+<script defer src="/nav.js?v=2"></script>
+<script defer src="/motion.js?v=9"></script>
+<script defer src="/projects.js?v=2"></script>
+<script defer src="/lectures.js?v=2"></script>
+<meta name="theme-color" content="#101811">
+<meta property="og:site_name" content="Arjun Analyst">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Teaching &amp; talks | Arjun Gupta (Arjun Analyst)">
+<meta property="og:description" content="Analytics training, guest lectures, CSR programmes and student projects by Arjun Gupta (Arjun Analyst), data analyst in New Delhi.">
+<meta property="og:url" content="https://arjunguptadataanalyst.github.io/teaching.html">
+<meta property="og:image" content="https://arjunguptadataanalyst.github.io/arjun-gupta-data-analyst.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arjun Gupta, data analyst in New Delhi">
+<meta name="twitter:title" content="Teaching &amp; talks | Arjun Gupta (Arjun Analyst)">
+<meta name="twitter:description" content="Analytics training, guest lectures, CSR programmes and student projects by Arjun Gupta (Arjun Analyst), data analyst in New Delhi.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://arjunguptadataanalyst.github.io/arjun-gupta-data-analyst.jpg">
+<meta name="twitter:image:alt" content="Arjun Gupta, Data Analyst in New Delhi">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://arjunguptadataanalyst.github.io/teaching.html#page",
+      "url": "https://arjunguptadataanalyst.github.io/teaching.html",
+      "name": "Teaching & talks | Arjun Gupta (Arjun Analyst)",
+      "description": "Analytics training, guest lectures, CSR programmes and student projects by Arjun Gupta (Arjun Analyst), data analyst in New Delhi.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://arjunguptadataanalyst.github.io/#arjun"
+      },
+      "isPartOf": {
+        "@id": "https://arjunguptadataanalyst.github.io/#website"
+      },
+      "hasPart": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://arjunguptadataanalyst.github.io/teaching.html#fsd-foundation",
+          "name": "CSR training at Futuristic Skill Development Foundation",
+          "description": "Arjun Gupta leads CSR data analytics training at FSD Foundation and has worked with EduBridge Learning Private Limited as an implementation partner.",
+          "about": {
+            "@id": "https://fsdfoundation.org/#organization"
+          },
+          "mentions": [
+            {
+              "@type": "Organization",
+              "name": "Infosys Foundation"
+            },
+            {
+              "@type": "Organization",
+              "name": "National Australia Bank"
+            },
+            {
+              "@type": "Organization",
+              "name": "HDFC Bank"
+            },
+            {
+              "@type": "Organization",
+              "name": "Ambit Foundation"
+            },
+            {
+              "@type": "Organization",
+              "name": "EduBridge Learning Private Limited",
+              "alternateName": "EduBridge",
+              "url": "https://www.edubridgeindia.com/our-company"
+            }
+          ],
+          "associatedMedia": [
+            {
+              "@type": "ImageObject",
+              "name": "Infosys Foundation logo",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/infosys-foundation-logo.png",
+              "width": 350,
+              "height": 144,
+              "caption": "Infosys Foundation",
+              "description": "CSR training supporter for skills training at FSD Foundation.",
+              "creditText": "Infosys Foundation",
+              "copyrightNotice": "© Infosys Foundation",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "Ambit Foundation logo",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/ambit-foundation-logo.png",
+              "width": 544,
+              "height": 160,
+              "caption": "Ambit Foundation",
+              "description": "CSR training supporter for skills training at FSD Foundation.",
+              "creditText": "Ambit Foundation",
+              "copyrightNotice": "© Ambit Foundation",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "HDFC Bank logo",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/hdfc-bank-logo.png",
+              "width": 712,
+              "height": 140,
+              "caption": "HDFC Bank",
+              "description": "CSR training supporter for skills training at FSD Foundation.",
+              "creditText": "HDFC Bank",
+              "copyrightNotice": "© HDFC Bank",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "National Australia Bank logo",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/national-australia-bank-logo.png",
+              "width": 500,
+              "height": 200,
+              "caption": "National Australia Bank",
+              "description": "CSR training supporter for skills training at FSD Foundation.",
+              "creditText": "National Australia Bank",
+              "copyrightNotice": "© National Australia Bank",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "EduBridge Learning Private Limited logo",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/edubridge-learning-logo.png",
+              "width": 640,
+              "height": 299,
+              "caption": "EduBridge Learning Private Limited",
+              "description": "Implementation partner for skills training at FSD Foundation.",
+              "creditText": "EduBridge Learning Private Limited",
+              "copyrightNotice": "© EduBridge Learning Private Limited",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            }
+          ]
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://arjunguptadataanalyst.github.io/teaching.html#student-projects",
+          "name": "Student projects",
+          "description": "Analytics projects by students who mentioned Arjun Gupta in their LinkedIn posts. Each preview credits its author.",
+          "associatedMedia": [
+            {
+              "@type": "ImageObject",
+              "name": "Netflix content library · Power BI by Deepanshu Dhakolia",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/netflix-content-power-bi-deepanshu-dhakolia.jpg",
+              "width": 800,
+              "height": 450,
+              "caption": "Netflix report with red bars for countries and ratings, a release timeline and a film duration chart.",
+              "description": "Deepanshu separated film and TV trends by year, then moved extra detail into a tooltip to keep the main report readable.",
+              "isBasedOn": "https://www.linkedin.com/posts/deepanshu-dhakolia-752b22385_powerbi-dataanalytics-dataanalyst-activity-7494806439463432192-YeV7",
+              "creator": {
+                "@type": "Person",
+                "name": "Deepanshu Dhakolia"
+              },
+              "creditText": "Deepanshu Dhakolia",
+              "copyrightNotice": "© Deepanshu Dhakolia",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "ITC Hotels net revenue · Excel by Manvi Jain",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/itc-hotels-revenue-excel-manvi-jain.jpg",
+              "width": 800,
+              "height": 325,
+              "caption": "Excel report with quarterly hotel revenue, a state breakdown, guest feedback and room type filters.",
+              "description": "Manvi used PivotTables and slicers to compare hotel revenue by quarter, room type and payment method across 300,000 bookings.",
+              "isBasedOn": "https://www.linkedin.com/posts/manvi-jain-71495a351_manvijain-exceldashboard-pivottables-activity-7481709312243879936-o223",
+              "creator": {
+                "@type": "Person",
+                "name": "Manvi Jain"
+              },
+              "creditText": "Manvi Jain",
+              "copyrightNotice": "© Manvi Jain",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "boAt sales by channel · Tableau by Aakash Kumar",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/boat-sales-tableau-aakash-kumar.jpg",
+              "width": 668,
+              "height": 360,
+              "caption": "Tableau dashboard with an India map, a customer segment treemap and sales bars for boAt products.",
+              "description": "Aakash compared sales across regions, customer segments and marketplaces to see which channels contributed the most revenue.",
+              "isBasedOn": "https://www.linkedin.com/posts/aakash-kumar-581149308_dssd-dataanalytics-tableau-activity-7505981484433047552-S04d",
+              "creator": {
+                "@type": "Person",
+                "name": "Aakash Kumar"
+              },
+              "creditText": "Aakash Kumar",
+              "copyrightNotice": "© Aakash Kumar",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "Zepto grocery sales · Looker Studio by Divya Gupta",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/zepto-grocery-sales-looker-studio-divya-gupta.jpg",
+              "width": 1280,
+              "height": 720,
+              "caption": "Purple Zepto dashboard showing monthly revenue, order status, products and payment methods.",
+              "description": "Divya compared monthly revenue with product categories, order status and payment methods in a grocery sales report.",
+              "isBasedOn": "https://www.linkedin.com/posts/divya-gupta-99737825a_dataanalytics-lookerstudio-datavisualization-activity-7483047742370381825-unIV",
+              "creator": {
+                "@type": "Person",
+                "name": "Divya Gupta"
+              },
+              "creditText": "Divya Gupta",
+              "copyrightNotice": "© Divya Gupta",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "Apple product sales · Power BI by Gurnoor Singh",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/apple-product-sales-power-bi-gurnoor-singh.jpg",
+              "width": 800,
+              "height": 446,
+              "caption": "Dark Apple sales report with a monthly line chart, a payment breakdown and city rankings.",
+              "description": "Gurnoor brought monthly sales, customer payment choices and accessory sales together in a single report.",
+              "isBasedOn": "https://www.linkedin.com/posts/gurnoor-singh-443161202_powerbi-dataanalytics-apple-activity-7407439688996884481-x88-",
+              "creator": {
+                "@type": "Person",
+                "name": "Gurnoor Singh"
+              },
+              "creditText": "Gurnoor Singh",
+              "copyrightNotice": "© Gurnoor Singh",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "Domino’s pizza demand · Excel by Abhinav Goyal",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/dominos-pizza-demand-excel-abhinav-goyal.jpg",
+              "width": 1276,
+              "height": 720,
+              "caption": "Domino’s Excel dashboard with paired top-ten charts for revenue and quantity, and filters for pizza size and category.",
+              "description": "Abhinav ranked pizzas by units and revenue, then added size and category filters. He credits the DSSD training team in his post.",
+              "isBasedOn": "https://www.linkedin.com/posts/abhinav-goyal-3b61a1272_dominospizza-exceldashboard-dataanalytics-activity-7423997413859827712-I9uo",
+              "creator": {
+                "@type": "Person",
+                "name": "Abhinav Goyal"
+              },
+              "creditText": "Abhinav Goyal",
+              "copyrightNotice": "© Abhinav Goyal",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "McDonald’s store sales · Power BI by Harbani Kaur",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/mcdonalds-store-sales-power-bi-harbani-kaur.jpg",
+              "width": 1226,
+              "height": 720,
+              "caption": "Sales overview for ten McDonald’s stores with headline figures and a time series below.",
+              "description": "Harbani used Emergent AI and Power BI to explore North India sales by city, menu item, order channel and payment method.",
+              "isBasedOn": "https://www.linkedin.com/posts/harbani-kaur-7081b5384_powerbi-dataanalytics-businessintelligence-activity-7481401471721472000-Q4p3",
+              "creator": {
+                "@type": "Person",
+                "name": "Harbani Kaur"
+              },
+              "creditText": "Harbani Kaur",
+              "copyrightNotice": "© Harbani Kaur",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "Zepto brand performance · Tableau by Aakash Kumar",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/zepto-brand-performance-tableau-aakash-kumar.jpg",
+              "width": 800,
+              "height": 426,
+              "caption": "Zepto Tableau dashboard showing a delivery map, annual profit, payment methods and brand comparisons.",
+              "description": "Aakash compared yearly sales with profit by brand and mapped deliveries across India in his first Tableau dashboard.",
+              "isBasedOn": "https://www.linkedin.com/posts/aakash-kumar-581149308_tableau-dataanalytics-dashboarddesign-activity-7499835831180947456-HFIp",
+              "creator": {
+                "@type": "Person",
+                "name": "Aakash Kumar"
+              },
+              "creditText": "Aakash Kumar",
+              "copyrightNotice": "© Aakash Kumar",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "Spotify listener retention · Power BI by Divya Gupta",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/spotify-listener-retention-power-bi-divya-gupta.jpg",
+              "width": 960,
+              "height": 720,
+              "caption": "Green Spotify report with a listener map, subscription breakdown, listening hours and churn measures.",
+              "description": "Divya explored listening hours, subscription plans and churn to understand how engagement varied across listeners.",
+              "isBasedOn": "https://www.linkedin.com/posts/divya-gupta-99737825a_dataanalytics-powerbi-datavisualization-activity-7512780164867686400-BuGz",
+              "creator": {
+                "@type": "Person",
+                "name": "Divya Gupta"
+              },
+              "creditText": "Divya Gupta",
+              "copyrightNotice": "© Divya Gupta",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "Apple retail performance · Power BI by Anshul Kumar",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/apple-retail-sales-power-bi-anshul-kumar.jpg",
+              "width": 720,
+              "height": 720,
+              "caption": "Cover of Anshul’s Apple retail walkthrough with sections for sales performance, products and store comparisons.",
+              "description": "Anshul compared store revenue and average order value across 19 countries using a five-year retail dataset.",
+              "isBasedOn": "https://www.linkedin.com/posts/anshul-kumar-dataanalyst_powerbi-dataanalytics-dax-activity-7447108404650848256-WXzN",
+              "creator": {
+                "@type": "Person",
+                "name": "Anshul Kumar"
+              },
+              "creditText": "Anshul Kumar",
+              "copyrightNotice": "© Anshul Kumar",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "McDonald’s North India · Excel by Aakash Kumar",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/mcdonalds-north-india-excel-aakash-kumar.jpg",
+              "width": 1280,
+              "height": 720,
+              "caption": "Excel dashboard for McDonald’s North India with city rankings, quarterly sales and menu categories.",
+              "description": "Aakash broke down a year of restaurant sales by city, quarter and menu category to compare high-performing locations.",
+              "isBasedOn": "https://www.linkedin.com/posts/aakash-kumar-581149308_dssd-dashboard-analytics-activity-7449154948757471232-mzKV",
+              "creator": {
+                "@type": "Person",
+                "name": "Aakash Kumar"
+              },
+              "creditText": "Aakash Kumar",
+              "copyrightNotice": "© Aakash Kumar",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "Netflix catalogue growth · Power BI by Anshul Kumar",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/netflix-catalogue-growth-power-bi-anshul-kumar.jpg",
+              "width": 720,
+              "height": 720,
+              "caption": "Opening slide of Anshul’s Netflix walkthrough, listing catalogue insights beside the Netflix wordmark.",
+              "description": "Anshul analysed 8,807 titles to compare movies with TV series and track when titles joined the catalogue.",
+              "isBasedOn": "https://www.linkedin.com/posts/anshul-kumar-dataanalyst_powerbi-dataanalytics-netflix-activity-7439498264191692801-_DiF",
+              "creator": {
+                "@type": "Person",
+                "name": "Anshul Kumar"
+              },
+              "creditText": "Anshul Kumar",
+              "copyrightNotice": "© Anshul Kumar",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            }
+          ]
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://arjunguptadataanalyst.github.io/teaching.html#guest-lectures",
+          "name": "Guest lectures and workshops by Arjun Gupta",
+          "associatedMedia": [
+            {
+              "@type": "ImageObject",
+              "name": "Excel dashboards for MBA students",
+              "caption": "Arjun Gupta points to the sales breakdown on an Excel dashboard during an MBA workshop.",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/its-engineering-college-excel-workshop.jpg",
+              "width": 800,
+              "height": 428,
+              "isBasedOn": "https://www.linkedin.com/posts/arjunguptadataanalyst_advancedexcel-businessintelligence-corporatetraining-activity-7380067057721204736-NQga",
+              "description": "Arjun Gupta points to the sales breakdown on an Excel dashboard during an MBA workshop.",
+              "creator": {
+                "@id": "https://arjunguptadataanalyst.github.io/#arjun"
+              },
+              "creditText": "Arjun Gupta",
+              "copyrightNotice": "© Arjun Gupta",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "Five days of applied AI",
+              "caption": "Arjun Gupta teaching during the DSSD applied AI programme at NCC Bhawan, Rohini.",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/dssd-ncc-applied-ai-training.jpg",
+              "width": 915,
+              "height": 1372,
+              "isBasedOn": "https://www.linkedin.com/posts/arjunguptadataanalyst_1delhinavalunit-indiannavy-ncc-activity-7410522413907709952-SH_Q",
+              "description": "Arjun Gupta teaching during the DSSD applied AI programme at NCC Bhawan, Rohini.",
+              "creator": {
+                "@id": "https://arjunguptadataanalyst.github.io/#arjun"
+              },
+              "creditText": "Arjun Gupta",
+              "copyrightNotice": "© Arjun Gupta",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "Hands-on AI workshop",
+              "caption": "Arjun Gupta discusses an AI demonstration with participants in the DSPSR computer lab.",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/dspsr-ai-lab-workshop.jpg",
+              "width": 800,
+              "height": 450,
+              "isBasedOn": "https://www.linkedin.com/posts/arjunguptadataanalyst_arjungupta-dataanalyst-agenticai-activity-7428267997997305857-_h4t",
+              "description": "Arjun Gupta discusses an AI demonstration with participants in the DSPSR computer lab.",
+              "creator": {
+                "@id": "https://arjunguptadataanalyst.github.io/#arjun"
+              },
+              "creditText": "Arjun Gupta",
+              "copyrightNotice": "© Arjun Gupta",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "A practical analytics exam",
+              "caption": "MBA students work on their laptops during an Excel and Power BI assessment with Arjun Gupta.",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/its-mba-analytics-practical.jpg",
+              "width": 800,
+              "height": 453,
+              "isBasedOn": "https://www.linkedin.com/posts/arjunguptadataanalyst_dataanalytics-mba-advancedexcel-activity-7404867675367051264-VBQx",
+              "description": "MBA students work on their laptops during an Excel and Power BI assessment with Arjun Gupta.",
+              "creator": {
+                "@id": "https://arjunguptadataanalyst.github.io/#arjun"
+              },
+              "creditText": "Arjun Gupta",
+              "copyrightNotice": "© Arjun Gupta",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "Mastering AI for BCA students",
+              "caption": "Arjun Gupta and BCA students after a ten-day AI course at Delhi School of Professional Studies and Research.",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/dspsr-bca-ai-masterclass.jpg",
+              "width": 800,
+              "height": 566,
+              "isBasedOn": "https://www.linkedin.com/posts/arjunguptadataanalyst_arjungupta-arjunguptaai-arjunguptaanalyst-activity-7431170885501349888-2OBX",
+              "description": "Arjun Gupta and BCA students after a ten-day AI course at Delhi School of Professional Studies and Research.",
+              "creator": {
+                "@id": "https://arjunguptadataanalyst.github.io/#arjun"
+              },
+              "creditText": "Arjun Gupta",
+              "copyrightNotice": "© Arjun Gupta",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            },
+            {
+              "@type": "ImageObject",
+              "name": "AI tools for NCC cadets",
+              "caption": "Arjun Gupta with an NCC training group in a computer lab after a session on AI tools.",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/ncc-cadets-ai-tools.jpg",
+              "width": 800,
+              "height": 450,
+              "isBasedOn": "https://www.linkedin.com/posts/arjunguptadataanalyst_ncc-artificialintelligence-aitraining-activity-7399445598979940352-9b00",
+              "description": "Arjun Gupta with an NCC training group in a computer lab after a session on AI tools.",
+              "creator": {
+                "@id": "https://arjunguptadataanalyst.github.io/#arjun"
+              },
+              "creditText": "Arjun Gupta",
+              "copyrightNotice": "© Arjun Gupta",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            }
+          ]
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://arjunguptadataanalyst.github.io/teaching.html#national-skill-summit",
+          "name": "Workforce skills at PHDCCI",
+          "description": "Arjun Gupta represented DSSD and FSD Foundation at a workforce skills roundtable ahead of the National Skill Summit 2026.",
+          "citation": [
+            "https://www.linkedin.com/posts/arjunguptadataanalyst_nationalskillssummit2026-skillindia-futurereadyworkforce-activity-7405619518909247489-RWR7",
+            "https://www.linkedin.com/posts/arjunguptadataanalyst_nationalskillsummit2026-viksitbharat2047-activity-7420669294360866816-JIiv"
+          ],
+          "associatedMedia": [
+            {
+              "@type": "ImageObject",
+              "name": "PHDCCI workforce skills roundtable",
+              "contentUrl": "https://arjunguptadataanalyst.github.io/phdcci-workforce-skills-roundtable-arjun-gupta.jpg",
+              "width": 800,
+              "height": 600,
+              "caption": "Participants gathered around the conference table at the PHD Chamber of Commerce and Industry in New Delhi.",
+              "description": "Arjun Gupta represented DSSD and FSD Foundation at a workforce skills roundtable ahead of the National Skill Summit 2026.",
+              "isBasedOn": "https://www.linkedin.com/posts/arjunguptadataanalyst_nationalskillssummit2026-skillindia-futurereadyworkforce-activity-7405619518909247489-RWR7",
+              "creator": {
+                "@id": "https://arjunguptadataanalyst.github.io/#arjun"
+              },
+              "creditText": "Arjun Gupta",
+              "copyrightNotice": "© Arjun Gupta",
+              "license": "https://arjunguptadataanalyst.github.io/#image-use",
+              "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://arjunguptadataanalyst.github.io/#arjun",
+      "name": "Arjun Gupta",
+      "alternateName": "Arjun Analyst",
+      "url": "https://arjunguptadataanalyst.github.io/",
+      "affiliation": {
+        "@type": "Organization",
+        "@id": "https://fsdfoundation.org/#organization",
+        "name": "Futuristic Skill Development Foundation",
+        "alternateName": "FSD Foundation",
+        "url": "https://fsdfoundation.org/",
+        "sameAs": "https://in.linkedin.com/company/futuristic-skill-development-foundation"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body id="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="contact-strip">
+  <div class="shell contact-inner">
+    <a class="utility-email" href="mailto:arjunguptain@outlook.com" aria-label="Email Arjun at arjunguptain@outlook.com">
+      <svg aria-hidden="true" focusable="false" width="17" height="17"><use href="/header-icons.svg#mail"></use></svg>
+      <span class="long-label">arjunguptain@outlook.com</span><span class="short-label">Email</span>
+    </a>
+    <div class="profile-icons" role="group" aria-label="Professional profiles">
+      <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#linkedin"></use></svg></a>
+      <a rel="me" href="https://github.com/arjunguptadataanalyst" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#github"></use></svg></a>
+      <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst" aria-label="Kaggle" title="Kaggle"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#kaggle"></use></svg></a>
+      <a rel="me" href="https://arjunguptadataanalyst.medium.com/" aria-label="Medium" title="Medium"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#medium"></use></svg></a>
+      <a rel="me" href="https://about.me/arjunguptadataanalyst" aria-label="About.me" title="About.me"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#about-me"></use></svg></a>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="shell nav-inner">
+    <a class="brand" href="/">Arjun Analyst</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-links">
+      Menu
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path class="menu-open" d="M2 6h16M2 10h16M2 14h16"/><path class="menu-close" d="m4 4 12 12M16 4 4 16"/></svg>
+    </button>
+    <nav class="main-nav" id="primary-links" aria-label="Main navigation">
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="/#experience">Experience</a>
+      <a href="/teaching.html" aria-current="page">Teaching</a>
+      <a href="/#profiles">Profiles</a>
+      <a href="/#contact">Contact</a>
+      <a class="resume-link" href="/resume.html">Résumé</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="shell hero" aria-labelledby="teaching-title"><div>
+<p class="eyebrow">TEACHING &amp; TALKS · NEW DELHI</p>
+<h1 id="teaching-title"><span>Teaching</span> <br><em>&amp; talks.</em></h1>
+<p class="intro">Since 2023 I’ve explained data to people who need to act on it: 1,560+ learners across DSSD and CSR programmes, and 25+ guest faculty sessions at colleges.</p>
+<div class="actions"><a class="button primary" href="#student-projects">See student projects</a><a class="button" href="/#work">My analytics projects</a></div></div>
+<div class="hero-art"><img src="/dssd-ncc-applied-ai-training.jpg" width="915" height="1372" fetchpriority="high" alt="Arjun Gupta, data analyst, leading the DSSD applied AI programme in Rohini, New Delhi"></div>
+</section>
+<section class="shell training" id="training">
+  <p class="eyebrow">TEACHING</p>
+  <h2>Training &amp; guest lectures</h2>
+  <nav class="training-nav" aria-label="Training highlights"><a href="#student-projects">Student projects</a><a href="#guest-lectures">In the classroom</a><a href="#national-skill-summit">National Skill Summit 2026</a></nav>
+  <div class="training-grid">
+    <div>
+      <h3><strong>1,560+</strong> learners trained</h3>
+      <p>Across <a href="/#dssd-experience">DSSD</a> and <a href="#fsd-foundation">FSD Foundation’s CSR programmes</a>, I guide learners from raw data to a report they can explain. They clean records, write SQL queries and build KPI dashboards using practice datasets and assessments I design.</p>
+    </div>
+    <div>
+      <h3><strong>25+</strong> guest faculty sessions</h3>
+      <p>I’ve taught MBA students at ITS Engineering College and BCA students at Delhi School of Professional Studies and Research (DSPSR). I also led DSSD’s five-day applied AI programme for the 1 Delhi Naval Unit.</p>
+    </div>
+  </div>
+  <div class="lecture-showcase student-showcase" id="student-projects" role="region" aria-labelledby="student-title">
+    <div class="student-heading">
+      <h3 id="student-title">Student projects</h3>
+      <span>12 projects · 8 students</span>
+    </div>
+    <p class="student-intro">These are my students’ practice projects. Select a dashboard to explore it, or read the student’s own account of how they built it on LinkedIn.</p>
+    <div class="student-grid">
+      <figure class="student-card">
+        <a class="show-photo student-image" href="/netflix-content-power-bi-deepanshu-dhakolia.jpg" aria-label="Enlarge Deepanshu Dhakolia’s Netflix content library project">
+          <img src="/netflix-content-power-bi-deepanshu-dhakolia.jpg" width="800" height="450" alt="Netflix report with red bars for countries and ratings, a release timeline and a film duration chart." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption>
+          <span class="student-credit">Deepanshu Dhakolia <span>Power BI</span></span>
+          <h4>Netflix content library</h4>
+          <p>Deepanshu separated film and TV trends by year, then moved extra detail into a tooltip to keep the main report readable.</p>
+          <a class="student-source" href="https://www.linkedin.com/posts/deepanshu-dhakolia-752b22385_powerbi-dataanalytics-dataanalyst-activity-7494806439463432192-YeV7" aria-label="Deepanshu Dhakolia’s Netflix content library post on LinkedIn">View on LinkedIn <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="student-card">
+        <a class="show-photo student-image" href="/itc-hotels-revenue-excel-manvi-jain.jpg" aria-label="Enlarge Manvi Jain’s ITC Hotels net revenue project">
+          <img src="/itc-hotels-revenue-excel-manvi-jain.jpg" width="800" height="325" alt="Excel report with quarterly hotel revenue, a state breakdown, guest feedback and room type filters." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption>
+          <span class="student-credit">Manvi Jain <span>Excel</span></span>
+          <h4>ITC Hotels net revenue</h4>
+          <p>Manvi used PivotTables and slicers to compare hotel revenue by quarter, room type and payment method across 300,000 bookings.</p>
+          <a class="student-source" href="https://www.linkedin.com/posts/manvi-jain-71495a351_manvijain-exceldashboard-pivottables-activity-7481709312243879936-o223" aria-label="Manvi Jain’s ITC Hotels net revenue post on LinkedIn">View on LinkedIn <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="student-card">
+        <a class="show-photo student-image" href="/boat-sales-tableau-aakash-kumar.jpg" aria-label="Enlarge Aakash Kumar’s boAt sales by channel project">
+          <img src="/boat-sales-tableau-aakash-kumar.jpg" width="668" height="360" alt="Tableau dashboard with an India map, a customer segment treemap and sales bars for boAt products." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption>
+          <span class="student-credit">Aakash Kumar <span>Tableau</span></span>
+          <h4>boAt sales by channel</h4>
+          <p>Aakash compared sales across regions, customer segments and marketplaces to see which channels contributed the most revenue.</p>
+          <a class="student-source" href="https://www.linkedin.com/posts/aakash-kumar-581149308_dssd-dataanalytics-tableau-activity-7505981484433047552-S04d" aria-label="Aakash Kumar’s boAt sales by channel post on LinkedIn">View on LinkedIn <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+    </div>
+    <details class="more-students">
+      <summary><span class="open-more">Explore 9 more student projects</span><span class="close-more">Show featured projects only</span><span aria-hidden="true"></span></summary>
+      <div class="student-grid">
+      <figure class="student-card">
+        <a class="show-photo student-image" href="/zepto-grocery-sales-looker-studio-divya-gupta.jpg" aria-label="Enlarge Divya Gupta’s Zepto grocery sales project">
+          <img src="/zepto-grocery-sales-looker-studio-divya-gupta.jpg" width="1280" height="720" alt="Purple Zepto dashboard showing monthly revenue, order status, products and payment methods." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption>
+          <span class="student-credit">Divya Gupta <span>Looker Studio</span></span>
+          <h4>Zepto grocery sales</h4>
+          <p>Divya compared monthly revenue with product categories, order status and payment methods in a grocery sales report.</p>
+          <a class="student-source" href="https://www.linkedin.com/posts/divya-gupta-99737825a_dataanalytics-lookerstudio-datavisualization-activity-7483047742370381825-unIV" aria-label="Divya Gupta’s Zepto grocery sales post on LinkedIn">View on LinkedIn <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="student-card">
+        <a class="show-photo student-image" href="/apple-product-sales-power-bi-gurnoor-singh.jpg" aria-label="Enlarge Gurnoor Singh’s Apple product sales project">
+          <img src="/apple-product-sales-power-bi-gurnoor-singh.jpg" width="800" height="446" alt="Dark Apple sales report with a monthly line chart, a payment breakdown and city rankings." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption>
+          <span class="student-credit">Gurnoor Singh <span>Power BI</span></span>
+          <h4>Apple product sales</h4>
+          <p>Gurnoor brought monthly sales, customer payment choices and accessory sales together in a single report.</p>
+          <a class="student-source" href="https://www.linkedin.com/posts/gurnoor-singh-443161202_powerbi-dataanalytics-apple-activity-7407439688996884481-x88-" aria-label="Gurnoor Singh’s Apple product sales post on LinkedIn">View on LinkedIn <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="student-card">
+        <a class="show-photo student-image" href="/dominos-pizza-demand-excel-abhinav-goyal.jpg" aria-label="Enlarge Abhinav Goyal’s Domino’s pizza demand project">
+          <img src="/dominos-pizza-demand-excel-abhinav-goyal.jpg" width="1276" height="720" alt="Domino’s Excel dashboard with paired top-ten charts for revenue and quantity, and filters for pizza size and category." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption>
+          <span class="student-credit">Abhinav Goyal <span>Excel</span></span>
+          <h4>Domino’s pizza demand</h4>
+          <p>Abhinav ranked pizzas by units and revenue, then added size and category filters. He credits the DSSD training team in his post.</p>
+          <a class="student-source" href="https://www.linkedin.com/posts/abhinav-goyal-3b61a1272_dominospizza-exceldashboard-dataanalytics-activity-7423997413859827712-I9uo" aria-label="Abhinav Goyal’s Domino’s pizza demand post on LinkedIn">View on LinkedIn <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="student-card">
+        <a class="show-photo student-image" href="/mcdonalds-store-sales-power-bi-harbani-kaur.jpg" aria-label="Enlarge Harbani Kaur’s McDonald’s store sales project">
+          <img src="/mcdonalds-store-sales-power-bi-harbani-kaur.jpg" width="1226" height="720" alt="Sales overview for ten McDonald’s stores with headline figures and a time series below." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption>
+          <span class="student-credit">Harbani Kaur <span>Power BI</span></span>
+          <h4>McDonald’s store sales</h4>
+          <p>Harbani used Emergent AI and Power BI to explore North India sales by city, menu item, order channel and payment method.</p>
+          <a class="student-source" href="https://www.linkedin.com/posts/harbani-kaur-7081b5384_powerbi-dataanalytics-businessintelligence-activity-7481401471721472000-Q4p3" aria-label="Harbani Kaur’s McDonald’s store sales post on LinkedIn">View on LinkedIn <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="student-card">
+        <a class="show-photo student-image" href="/zepto-brand-performance-tableau-aakash-kumar.jpg" aria-label="Enlarge Aakash Kumar’s Zepto brand performance project">
+          <img src="/zepto-brand-performance-tableau-aakash-kumar.jpg" width="800" height="426" alt="Zepto Tableau dashboard showing a delivery map, annual profit, payment methods and brand comparisons." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption>
+          <span class="student-credit">Aakash Kumar <span>Tableau</span></span>
+          <h4>Zepto brand performance</h4>
+          <p>Aakash compared yearly sales with profit by brand and mapped deliveries across India in his first Tableau dashboard.</p>
+          <a class="student-source" href="https://www.linkedin.com/posts/aakash-kumar-581149308_tableau-dataanalytics-dashboarddesign-activity-7499835831180947456-HFIp" aria-label="Aakash Kumar’s Zepto brand performance post on LinkedIn">View on LinkedIn <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="student-card">
+        <a class="show-photo student-image" href="/spotify-listener-retention-power-bi-divya-gupta.jpg" aria-label="Enlarge Divya Gupta’s Spotify listener retention project">
+          <img src="/spotify-listener-retention-power-bi-divya-gupta.jpg" width="960" height="720" alt="Green Spotify report with a listener map, subscription breakdown, listening hours and churn measures." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption>
+          <span class="student-credit">Divya Gupta <span>Power BI</span></span>
+          <h4>Spotify listener retention</h4>
+          <p>Divya explored listening hours, subscription plans and churn to understand how engagement varied across listeners.</p>
+          <a class="student-source" href="https://www.linkedin.com/posts/divya-gupta-99737825a_dataanalytics-powerbi-datavisualization-activity-7512780164867686400-BuGz" aria-label="Divya Gupta’s Spotify listener retention post on LinkedIn">View on LinkedIn <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="student-card">
+        <a class="show-photo student-image" href="/apple-retail-sales-power-bi-anshul-kumar.jpg" aria-label="Enlarge Anshul Kumar’s Apple retail performance project">
+          <img src="/apple-retail-sales-power-bi-anshul-kumar.jpg" width="720" height="720" alt="Cover of Anshul’s Apple retail walkthrough with sections for sales performance, products and store comparisons." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption>
+          <span class="student-credit">Anshul Kumar <span>Power BI</span></span>
+          <h4>Apple retail performance</h4>
+          <p>Anshul compared store revenue and average order value across 19 countries using a five-year retail dataset.</p>
+          <a class="student-source" href="https://www.linkedin.com/posts/anshul-kumar-dataanalyst_powerbi-dataanalytics-dax-activity-7447108404650848256-WXzN" aria-label="Anshul Kumar’s Apple retail performance post on LinkedIn">View on LinkedIn <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="student-card">
+        <a class="show-photo student-image" href="/mcdonalds-north-india-excel-aakash-kumar.jpg" aria-label="Enlarge Aakash Kumar’s McDonald’s North India project">
+          <img src="/mcdonalds-north-india-excel-aakash-kumar.jpg" width="1280" height="720" alt="Excel dashboard for McDonald’s North India with city rankings, quarterly sales and menu categories." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption>
+          <span class="student-credit">Aakash Kumar <span>Excel</span></span>
+          <h4>McDonald’s North India</h4>
+          <p>Aakash broke down a year of restaurant sales by city, quarter and menu category to compare high-performing locations.</p>
+          <a class="student-source" href="https://www.linkedin.com/posts/aakash-kumar-581149308_dssd-dashboard-analytics-activity-7449154948757471232-mzKV" aria-label="Aakash Kumar’s McDonald’s North India post on LinkedIn">View on LinkedIn <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="student-card">
+        <a class="show-photo student-image" href="/netflix-catalogue-growth-power-bi-anshul-kumar.jpg" aria-label="Enlarge Anshul Kumar’s Netflix catalogue growth project">
+          <img src="/netflix-catalogue-growth-power-bi-anshul-kumar.jpg" width="720" height="720" alt="Opening slide of Anshul’s Netflix walkthrough, listing catalogue insights beside the Netflix wordmark." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption>
+          <span class="student-credit">Anshul Kumar <span>Power BI</span></span>
+          <h4>Netflix catalogue growth</h4>
+          <p>Anshul analysed 8,807 titles to compare movies with TV series and track when titles joined the catalogue.</p>
+          <a class="student-source" href="https://www.linkedin.com/posts/anshul-kumar-dataanalyst_powerbi-dataanalytics-netflix-activity-7439498264191692801-_DiF" aria-label="Anshul Kumar’s Netflix catalogue growth post on LinkedIn">View on LinkedIn <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      </div>
+    </details>
+  </div>
+  <div class="lecture-showcase" id="guest-lectures" role="region" aria-labelledby="lecture-title">
+    <h3 id="lecture-title">In the classroom</h3>
+    <div class="lecture-grid">
+      <figure class="lecture">
+        <a class="lecture-photo show-photo" href="/its-engineering-college-excel-workshop.jpg" aria-label="Enlarge photo of Excel dashboards for MBA students">
+          <img src="/its-engineering-college-excel-workshop.jpg" width="800" height="428" alt="Arjun Gupta points to the sales breakdown on an Excel dashboard during an MBA workshop." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption><span>ITS Engineering College, Greater Noida</span><h4>Excel dashboards for MBA students</h4>
+          <a href="https://www.linkedin.com/posts/arjunguptadataanalyst_advancedexcel-businessintelligence-corporatetraining-activity-7380067057721204736-NQga" aria-label="LinkedIn post about Excel dashboards for MBA students">LinkedIn post <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="lecture">
+        <a class="lecture-photo show-photo" href="/dssd-ncc-applied-ai-training.jpg" aria-label="Enlarge photo of Five days of applied AI">
+          <img src="/dssd-ncc-applied-ai-training.jpg" width="915" height="1372" alt="Arjun Gupta teaching during the DSSD applied AI programme at NCC Bhawan, Rohini." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption><span>DSSD · 1 Delhi Naval Unit, Rohini</span><h4>Five days of applied AI</h4>
+          <a href="https://www.linkedin.com/posts/arjunguptadataanalyst_1delhinavalunit-indiannavy-ncc-activity-7410522413907709952-SH_Q" aria-label="LinkedIn post about Five days of applied AI">LinkedIn post <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="lecture">
+        <a class="lecture-photo show-photo" href="/dspsr-ai-lab-workshop.jpg" aria-label="Enlarge photo of Hands-on AI workshop">
+          <img src="/dspsr-ai-lab-workshop.jpg" width="800" height="450" alt="Arjun Gupta discusses an AI demonstration with participants in the DSPSR computer lab." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption><span>DSPSR, New Delhi</span><h4>Hands-on AI workshop</h4>
+          <a href="https://www.linkedin.com/posts/arjunguptadataanalyst_arjungupta-dataanalyst-agenticai-activity-7428267997997305857-_h4t" aria-label="LinkedIn post about Hands-on AI workshop">LinkedIn post <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="lecture">
+        <a class="lecture-photo show-photo" href="/its-mba-analytics-practical.jpg" aria-label="Enlarge photo of A practical analytics exam">
+          <img src="/its-mba-analytics-practical.jpg" width="800" height="453" alt="MBA students work on their laptops during an Excel and Power BI assessment with Arjun Gupta." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption><span>ITS Engineering College</span><h4>A practical analytics exam</h4>
+          <a href="https://www.linkedin.com/posts/arjunguptadataanalyst_dataanalytics-mba-advancedexcel-activity-7404867675367051264-VBQx" aria-label="LinkedIn post about A practical analytics exam">LinkedIn post <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="lecture">
+        <a class="lecture-photo show-photo" href="/dspsr-bca-ai-masterclass.jpg" aria-label="Enlarge photo of Mastering AI for BCA students">
+          <img src="/dspsr-bca-ai-masterclass.jpg" width="800" height="566" alt="Arjun Gupta and BCA students after a ten-day AI course at Delhi School of Professional Studies and Research." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption><span>DSPSR, New Delhi</span><h4>Mastering AI for BCA students</h4>
+          <a href="https://www.linkedin.com/posts/arjunguptadataanalyst_arjungupta-arjunguptaai-arjunguptaanalyst-activity-7431170885501349888-2OBX" aria-label="LinkedIn post about Mastering AI for BCA students">LinkedIn post <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+      <figure class="lecture">
+        <a class="lecture-photo show-photo" href="/ncc-cadets-ai-tools.jpg" aria-label="Enlarge photo of AI tools for NCC cadets">
+          <img src="/ncc-cadets-ai-tools.jpg" width="800" height="450" alt="Arjun Gupta with an NCC training group in a computer lab after a session on AI tools." loading="lazy" decoding="async">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </a>
+        <figcaption><span>National Cadet Corps</span><h4>AI tools for NCC cadets</h4>
+          <a href="https://www.linkedin.com/posts/arjunguptadataanalyst_ncc-artificialintelligence-aitraining-activity-7399445598979940352-9b00" aria-label="LinkedIn post about AI tools for NCC cadets">LinkedIn post <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+  <article class="summit-feature" id="national-skill-summit" aria-labelledby="summit-heading">
+    <header>
+      <p class="eyebrow">INDUSTRY ROUNDTABLE · NEW DELHI</p>
+      <h3 id="summit-heading">Workforce skills at PHDCCI</h3>
+    </header>
+    <figure>
+      <a class="show-photo summit-photo" href="/phdcci-workforce-skills-roundtable-arjun-gupta.jpg" aria-label="Enlarge the PHDCCI roundtable photograph">
+        <img src="/phdcci-workforce-skills-roundtable-arjun-gupta.jpg" width="800" height="600" alt="Participants gathered around the conference table at the PHD Chamber of Commerce and Industry in New Delhi." loading="lazy" decoding="async">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+      </a>
+      <figcaption><h4>Skill Development &amp; Entrepreneurship Committee</h4><span>Pre-summit roundtable · December 2025</span></figcaption>
+    </figure>
+    <div class="summit-copy">
+      <p>I represented <a href="#dssd-experience">Delhi School of Skill Development</a> and <a href="#fsd-foundation">FSD Foundation</a> in a workforce discussion at the PHD Chamber of Commerce and Industry. In January 2026, I returned for the <strong>National Skill Summit 2026</strong>.</p>
+      <p>I spoke with Prof. Ashok K Nagawat and Prof. Gagan Dhawan about how colleges and employers can design courses around entry-level roles. Tushar Gupta and Saleem Ahmed described a shift in manufacturing, where workers increasingly need to interpret data from automated systems.</p>
+      <p>That discussion gave me a useful test for a dashboard exercise. <strong>What decision could someone make with this report?</strong> A student who can explain which figure supports a recommendation is practising a skill the job requires.</p>
+      <div class="summit-links"><a href="https://www.linkedin.com/posts/arjunguptadataanalyst_nationalskillssummit2026-skillindia-futurereadyworkforce-activity-7405619518909247489-RWR7">Roundtable notes <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/posts/arjunguptadataanalyst_nationalskillsummit2026-viksitbharat2047-activity-7420669294360866816-JIiv">Summit reflections <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </article>
+  <div class="workshop-archive">
+    <details class="lecture-links">
+      <summary>More workshop posts</summary>
+      <ul class="dataset-links reading-list">
+        <li><a href="https://www.linkedin.com/posts/arjunguptadataanalyst_ai-image-generation-workshop-at-dspsr-ipu-activity-7465222996270407681-ObEd"><strong>Teaching AI image creation at DSPSR</strong><span>Workshop · May 2026 ↗</span></a></li>
+        <li><a href="https://www.linkedin.com/posts/delhi-school-of-skill-development_dssd-delhischoolofskilldevelopment-indiannavy-activity-7410522441921257473-_ZLI"><strong>DSSD’s account of the 1 Delhi Naval Unit programme</strong><span>Training · Dec 2025 ↗</span></a></li>
+      </ul>
+    </details>
+    <dialog id="lecture-viewer" aria-labelledby="viewer-heading">
+      <div class="viewer-bar">
+        <span class="viewer-count" aria-live="polite" aria-atomic="true"></span>
+        <button type="button" class="viewer-zoom">Zoom in</button>
+        <button type="button" class="viewer-close" aria-label="Close viewer" autofocus>Close <span aria-hidden="true">×</span></button>
+      </div>
+      <div class="viewer-stage" tabindex="0" role="region" aria-label="Enlarged media"></div>
+      <div class="viewer-info">
+        <div><h4 id="viewer-heading"></h4><a class="viewer-source">LinkedIn post <span aria-hidden="true">↗</span></a></div>
+        <div class="viewer-buttons"><button type="button" aria-label="Previous image">←</button><button type="button" aria-label="Next image">→</button></div>
+      </div>
+    </dialog>
+  </div>
+</section>
+<section class="shell experience" id="csr-training" aria-labelledby="csr-title">
+  <div class="experience-top">
+    <h2 id="csr-title">CSR programmes</h2>
+    <a class="case-link" href="https://www.linkedin.com/in/arjunguptadataanalyst/details/experience/">Experience on LinkedIn</a>
+  </div>
+  <article class="employer" id="fsd-foundation" aria-labelledby="fsd-title">
+    <div class="employer-name">
+      <p class="eyebrow">CSR TRAINING</p>
+      <h3 id="fsd-title"><a href="https://fsdfoundation.org/">Futuristic Skill Development Foundation<span class="employer-site">fsdfoundation.org <span aria-hidden="true">↗</span></span></a></h3>
+    </div>
+    <dl class="experience-list">
+      <div>
+        <dt>Technical Lead · <time datetime="2025-12">December 2025</time> to present</dt>
+        <dd>I train students in data analytics through FSD Foundation’s CSR programmes. I design practical assignments in SQL, Python and Power BI and review the projects students build.</dd>
+        <dd>My focus is helping students check their numbers and explain what the results mean. My <a href="/data-analyst-work.html#retail-margin">sales margin exercise</a> shows how a promotion can lift sales while earning less on each rupee.</dd>
+      </div>
+    </dl>
+    <div class="csr-support">
+      <div>
+        <svg aria-hidden="true" width="0" height="0" style="position:absolute" focusable="false"><defs>
+          <filter id="clear-paper" color-interpolation-filters="sRGB">
+            <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -1.06 0 0 1.06 0"/>
+          </filter>
+          <filter id="dark-surface" color-interpolation-filters="sRGB">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -4 0 0 1.85 0" result="letterMask"/>
+            <feFlood flood-color="#f4f5ed" result="letterInk"/>
+            <feComposite in="letterInk" in2="letterMask" operator="in" result="highContrast"/>
+            <feComposite in="highContrast" in2="SourceGraphic" operator="atop"/>
+          </filter>
+        </defs></svg>
+        <h4 id="csr-partners">CSR programme supporters</h4>
+        <ul class="csr-brands" aria-labelledby="csr-partners">
+          <li><span class="brand-mark"><img class="infosys" src="/infosys-foundation-logo.png" alt="Infosys Foundation" width="350" height="144" loading="lazy" decoding="async"></span><span aria-hidden="true">Infosys Foundation</span></li>
+          <li><span class="brand-mark"><img class="ambit" src="/ambit-foundation-logo.png" alt="Ambit Foundation" width="544" height="160" loading="lazy" decoding="async"></span><span aria-hidden="true">Ambit Foundation</span></li>
+          <li><span class="brand-mark"><img class="hdfc" src="/hdfc-bank-logo.png" alt="HDFC Bank" width="712" height="140" loading="lazy" decoding="async"></span><span aria-hidden="true">HDFC Bank</span></li>
+          <li><span class="brand-mark"><img class="nab" src="/national-australia-bank-logo.png" alt="National Australia Bank" width="500" height="200" loading="lazy" decoding="async"></span><span aria-hidden="true">National Australia Bank</span></li>
+        </ul>
+      </div>
+      <div class="implementation">
+        <h4>Implementation partner</h4>
+        <a class="education-partner" href="https://www.edubridgeindia.com/our-company">
+          <span class="brand-mark"><img class="edu" src="/edubridge-learning-logo.png" alt="EduBridge Learning Private Limited" width="640" height="299" loading="lazy" decoding="async"></span>
+          <span aria-hidden="true">EduBridge Learning Private Limited</span>
+        </a>
+      </div>
+    </div>
+  </article>
+</section>
+<section class="shell about" id="teaching-writing"><div><p class="eyebrow">WRITING</p><h2>On teaching and hiring</h2></div>
+<ul class="dataset-links reading-list">
+    <li><a href="https://www.linkedin.com/pulse/openais-india-first-learning-accelerator-redefining-future-gupta-gqumc"><strong>AI tools in Indian classrooms</strong><span>LinkedIn · Article</span></a></li>
+    <li><a href="https://www.linkedin.com/posts/arjunguptadataanalyst_a-student-spent-40000-on-certifications-activity-7460139283572740096-0azM"><strong>Certifications and portfolios in hiring</strong><span>LinkedIn · Post</span></a></li>
+</ul></section>
+</main>
+<footer class="shell foot">
+  <span>Arjun Gupta · Data Analyst · New Delhi, India · <a href="/teaching.html">Teaching &amp; talks</a></span>
+  <a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+  <div class="social" role="group" aria-label="Professional profiles">
+    <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/">LinkedIn</a>
+    <a rel="me" href="https://github.com/arjunguptadataanalyst">GitHub</a>
+    <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst">Kaggle</a>
+    <a rel="me" href="https://arjunguptadataanalyst.medium.com/">Medium</a>
+    <a rel="me" href="https://about.me/arjunguptadataanalyst">About.me</a>
+  </div>
+</footer>
+</body>
+</html>
