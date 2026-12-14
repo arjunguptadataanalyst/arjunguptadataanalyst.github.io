@@ -634,3 +634,10 @@ html:has(#project-viewer[open]) { overflow: hidden }
 @media screen and (min-width:55rem) and (min-height:43rem) {
   :is(#skills,#education,#credentials,#insights) > div:first-child { position: sticky; top: calc(var(--contact-height) + 5rem) }
 }
+
+/* Recruiter availability line (hero and résumé) */
+.open-to { display: inline-flex; align-items: center; gap: .55rem; margin-top: 1.1rem; padding: .4rem .85rem; border: 1px solid var(--line); border-radius: 1.25rem; color: var(--ink); font-size: .95rem; line-height: 1.35 }
+.open-to::before { content: ""; flex: none; width: .5rem; height: .5rem; border-radius: 50%; background: var(--accent) }
+.hero .open-to + .actions { margin-top: 1.4rem }
+@media print { .open-to { border: 0; padding: 0 } .open-to::before { display: none } }
+.contact .image-use { margin-top: 2.2rem; max-width: 60ch; font-size: .875rem; color: var(--muted) }
