@@ -170,7 +170,25 @@
   <a href="https://www.linkedin.com/in/arjunguptadataanalyst/">LinkedIn</a>
   <a href="https://www.kaggle.com/arjunguptadatanalyst">Kaggle</a>
 </div>
-<div class="actions"><a class="button primary" href="/Arjun-Gupta-Data-Analyst-Resume.pdf" type="application/pdf" download>Download résumé (PDF)</a><button class="button" type="button" onclick="window.print()">Print résumé</button></div>
+<div class="actions"><a class="button primary" href="/Arjun-Gupta-Data-Analyst-Resume.pdf" type="application/pdf" download>Download résumé (PDF)</a><a class="button print-resume" href="/resume-print.html" target="_blank" rel="noopener">Print résumé</a></div>
+<script>
+// Print the same document the PDF is generated from, so Print and Download always match.
+document.querySelector('.print-resume').addEventListener('click', e => {
+  e.preventDefault();
+  let frame = document.getElementById('resume-print-frame');
+  const run = () => { frame.contentWindow.focus(); frame.contentWindow.print(); };
+  if (frame) return run();
+  frame = document.createElement('iframe');
+  frame.id = 'resume-print-frame';
+  frame.title = 'Printable résumé';
+  frame.setAttribute('aria-hidden', 'true');
+  frame.tabIndex = -1;
+  frame.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
+  frame.onload = () => (frame.contentDocument.fonts ? frame.contentDocument.fonts.ready : Promise.resolve()).then(run);
+  frame.src = '/resume-print.html';
+  document.body.appendChild(frame);
+});
+</script>
 <section>
   <h2>Professional experience</h2>
   <h3>Delhi School of Skill Development · New Delhi</h3>
