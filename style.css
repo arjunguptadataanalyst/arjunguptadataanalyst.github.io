@@ -640,3 +640,4 @@ html:has(#project-viewer[open]) { overflow: hidden }
 .open-to::before { content: ""; flex: none; width: .5rem; height: .5rem; border-radius: 50%; background: var(--accent) }
 .hero .open-to + .actions { margin-top: 1.4rem }
 @media print { .open-to { border: 0; padding: 0 } .open-to::before { display: none } }
+.contact .image-use { margin-top: 2.2rem; max-width: 60ch; font-size: .875rem; color: var(--muted) }
