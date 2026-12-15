@@ -8,3 +8,4 @@ https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html
 https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html
 https://arjunguptadataanalyst.github.io/resume.html
 https://arjunguptadataanalyst.github.io/teaching.html
+https://arjunguptadataanalyst.github.io/sql-case-studies.html

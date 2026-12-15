@@ -14,6 +14,7 @@
 - [Home and profile](https://arjunguptadataanalyst.github.io/): who Arjun Analyst is, experience, skills, credentials, datasets and contact
 - [Résumé](https://arjunguptadataanalyst.github.io/resume.html): one-page data analyst résumé
 - [What does a data analyst do? Six examples](https://arjunguptadataanalyst.github.io/data-analyst-work.html)
+- [SQL case studies with solutions](https://arjunguptadataanalyst.github.io/sql-case-studies.html): three SQL Server case studies with questions, queries, results and datasets
 - [Teaching & talks](https://arjunguptadataanalyst.github.io/teaching.html): training, guest lectures, CSR programmes and credited student projects
 
 ## Case studies

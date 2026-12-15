@@ -642,3 +642,10 @@ html:has(#project-viewer[open]) { overflow: hidden }
 @media print { .open-to { border: 0; padding: 0 } .open-to::before { display: none } }
 .contact .image-use { margin-top: 2.2rem; max-width: 60ch; font-size: .875rem; color: var(--muted) }
 .faq h3 { font-size: 1.12rem; margin: 1.6rem 0 .45rem } .faq h3:first-child { margin-top: 0 }
+.table-wrap { overflow-x: auto; margin: 1.2rem 0 }
+.data-table { border-collapse: collapse; width: 100%; font-size: .95rem; font-variant-numeric: tabular-nums }
+.data-table caption { text-align: left; color: var(--muted); font-size: .85rem; margin-bottom: .45rem }
+.data-table th,.data-table td { padding: .5rem .75rem; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap }
+.data-table th:not(:first-child),.data-table td:not(:first-child) { text-align: right }
+.detail section ol { max-width: 65ch; color: var(--muted); padding-left: 1.3rem; display: grid; gap: .4rem; margin-top: 1rem }
+.detail section h3 { font-size: 1.12rem; margin: 1.6rem 0 .45rem }
