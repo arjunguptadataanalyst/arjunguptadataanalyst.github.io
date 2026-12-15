@@ -1,0 +1,36 @@
+# Arjun Analyst (Arjun Gupta)
+
+> Arjun Gupta, also known as Arjun Analyst, is a Data Analyst and Analytics Architect based in New Delhi, India, specialising in SQL, Power BI, Python, Business Intelligence and applied data analytics. This site, https://arjunguptadataanalyst.github.io/, is his official portfolio.
+
+- Current role: Lead Data Analyst at Delhi School of Skill Development (DSSD), New Delhi, since December 2025. Earlier: Data Analyst (Aug 2023 to Dec 2025) and Data Analyst Intern (Jun to Aug 2023) at DSSD.
+- Also Technical Lead for CSR data analytics training at FSD Foundation (Futuristic Skill Development Foundation).
+- Teaching: 1,560+ learners trained and 25+ guest sessions at colleges.
+- Education: Keshav Mahavidyalaya, University of Delhi (2021 to 2024).
+- Open to Data Analyst and BI roles: remote, hybrid or Delhi NCR.
+- The six case studies use practice or synthetic data. Company names describe the scenario only; they are not clients or employers.
+
+## Portfolio pages
+
+- [Home and profile](https://arjunguptadataanalyst.github.io/): who Arjun Analyst is, experience, skills, credentials, datasets and contact
+- [Résumé](https://arjunguptadataanalyst.github.io/resume.html): one-page data analyst résumé
+- [What does a data analyst do? Six examples](https://arjunguptadataanalyst.github.io/data-analyst-work.html)
+- [Teaching & talks](https://arjunguptadataanalyst.github.io/teaching.html): training, guest lectures, CSR programmes and credited student projects
+
+## Case studies
+
+- [Airtel complaint backlog in SQL Server](https://arjunguptadataanalyst.github.io/airtel-telecom-sql.html)
+- [Walmart sales rankings in SQL Server](https://arjunguptadataanalyst.github.io/walmart-sql.html)
+- [Online bookstore inventory in SQL Server](https://arjunguptadataanalyst.github.io/online-bookstore-sql.html)
+- [Superstore Power BI sales dashboard](https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html)
+- [ITC Hotels booking channels in Python](https://arjunguptadataanalyst.github.io/itc-hotels-python.html)
+- [Bonkers Corner Excel sales dashboard](https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html)
+
+## Official profiles
+
+- [LinkedIn](https://www.linkedin.com/in/arjunguptadataanalyst/)
+- [GitHub](https://github.com/arjunguptadataanalyst)
+- [Kaggle](https://www.kaggle.com/arjunguptadatanalyst)
+- [Medium](https://arjunguptadataanalyst.medium.com/)
+- [About.me](https://about.me/arjunguptadataanalyst)
+- [YouTube @arjun.analyst](https://www.youtube.com/@arjun.analyst)
+- [Instagram @arjun.analyst](https://www.instagram.com/arjun.analyst/)

@@ -641,3 +641,4 @@ html:has(#project-viewer[open]) { overflow: hidden }
 .hero .open-to + .actions { margin-top: 1.4rem }
 @media print { .open-to { border: 0; padding: 0 } .open-to::before { display: none } }
 .contact .image-use { margin-top: 2.2rem; max-width: 60ch; font-size: .875rem; color: var(--muted) }
+.faq h3 { font-size: 1.12rem; margin: 1.6rem 0 .45rem } .faq h3:first-child { margin-top: 0 }
