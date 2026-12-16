@@ -13,7 +13,7 @@
     </div>
     <div class="chart-stage" tabindex="0" role="region" aria-label="Project visual"></div>
     <div class="viewer-info">
-      <div><h4 id="project-title"></h4><a class="viewer-source">View project on GitHub ↗</a></div>
+      <div><h4 id="project-title"></h4><a class="viewer-source" href="https://github.com/arjunguptadataanalyst">View project on GitHub ↗</a></div>
       <div class="viewer-buttons">
         <button type="button" aria-label="Previous chart">←</button>
         <button type="button" aria-label="Next chart">→</button>
