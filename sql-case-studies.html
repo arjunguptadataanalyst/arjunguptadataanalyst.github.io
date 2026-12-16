@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SQL Case Studies with Solutions for Data Analysts | Arjun Analyst</title>
+<meta name="description" content="SQL Server case studies with solutions by data analyst Arjun Gupta (Arjun Analyst): telecom complaints, retail sales and inventory, with queries, results and data.">
+<meta name="author" content="Arjun Gupta">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://arjunguptadataanalyst.github.io/sql-case-studies.html">
+<link rel="icon" type="image/png" sizes="192x192" href="/arjun-gupta-data-analyst-favicon.png">
+<link rel="apple-touch-icon" href="/arjun-analyst.png?v=2">
+<link rel="stylesheet" href="/style.css?v=16">
+<script defer src="/nav.js?v=2"></script>
+<script defer src="/motion.js?v=8"></script>
+<meta name="theme-color" content="#101811">
+<meta property="og:site_name" content="Arjun Analyst">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SQL Case Studies with Solutions for Data Analysts | Arjun Analyst">
+<meta property="og:description" content="SQL Server case studies with solutions by data analyst Arjun Gupta (Arjun Analyst): telecom complaints, retail sales and inventory, with queries, results and data.">
+<meta property="og:url" content="https://arjunguptadataanalyst.github.io/sql-case-studies.html">
+<meta property="og:image" content="https://arjunguptadataanalyst.github.io/arjun-gupta-data-analyst.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arjun Gupta, data analyst in New Delhi">
+<meta name="twitter:title" content="SQL Case Studies with Solutions for Data Analysts | Arjun Analyst">
+<meta name="twitter:description" content="SQL Server case studies with solutions by data analyst Arjun Gupta (Arjun Analyst): telecom complaints, retail sales and inventory, with queries, results and data.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://arjunguptadataanalyst.github.io/arjun-gupta-data-analyst.jpg">
+<meta name="twitter:image:alt" content="Arjun Gupta, Data Analyst in New Delhi">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://arjunguptadataanalyst.github.io/sql-case-studies.html#article",
+      "url": "https://arjunguptadataanalyst.github.io/sql-case-studies.html",
+      "mainEntityOfPage": "https://arjunguptadataanalyst.github.io/sql-case-studies.html",
+      "headline": "SQL case studies with solutions",
+      "description": "SQL Server case studies with solutions by data analyst Arjun Gupta (Arjun Analyst): telecom complaints, retail sales and inventory, with queries, results and data.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://arjunguptadataanalyst.github.io/arjun-gupta-data-analyst.jpg",
+        "contentUrl": "https://arjunguptadataanalyst.github.io/arjun-gupta-data-analyst.jpg",
+        "width": 1200,
+        "height": 630,
+        "creditText": "Arjun Gupta",
+        "copyrightNotice": "© Arjun Gupta",
+        "license": "https://arjunguptadataanalyst.github.io/#image-use",
+        "acquireLicensePage": "https://arjunguptadataanalyst.github.io/#image-use",
+        "creator": {
+          "@id": "https://arjunguptadataanalyst.github.io/#arjun"
+        }
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://arjunguptadataanalyst.github.io/#arjun",
+        "name": "Arjun Gupta",
+        "alternateName": "Arjun Analyst",
+        "url": "https://arjunguptadataanalyst.github.io/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://arjunguptadataanalyst.github.io/#website",
+        "name": "Arjun Analyst",
+        "url": "https://arjunguptadataanalyst.github.io/"
+      },
+      "datePublished": "2026-12-15T22:30:00+05:30",
+      "dateModified": "2026-12-15T22:30:00+05:30",
+      "inLanguage": "en",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "SQL"
+        },
+        {
+          "@type": "Thing",
+          "name": "Microsoft SQL Server"
+        },
+        {
+          "@type": "Thing",
+          "name": "Data analysis"
+        }
+      ],
+      "hasPart": [
+        {
+          "@type": "CreativeWork",
+          "name": "Telecom complaints SQL case study",
+          "url": "https://arjunguptadataanalyst.github.io/airtel-telecom-sql.html"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Retail sales SQL case study",
+          "url": "https://arjunguptadataanalyst.github.io/walmart-sql.html"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Online bookstore inventory SQL case study",
+          "url": "https://arjunguptadataanalyst.github.io/online-bookstore-sql.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://arjunguptadataanalyst.github.io/sql-case-studies.html#faq",
+      "url": "https://arjunguptadataanalyst.github.io/sql-case-studies.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a SQL case study?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A SQL case study starts with a business question, such as which complaints to investigate first, and answers it by querying a dataset. It ends with the result, what the result means and what you would check before acting on it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which SQL skills do these case studies use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Joins across related tables, GROUP BY with HAVING, aggregate functions, CASE expressions, window functions such as DENSE_RANK, common table expressions, views and stored procedures in Microsoft SQL Server (T-SQL)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are these real company datasets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All three use practice or synthetic datasets. The company names describe the scenario only, not a client or an employer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I download the data and the full SQL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each case study links to a GitHub repository with the CSV files, the full analysis.sql script and the list of practice questions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who wrote these SQL case studies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Arjun Gupta, also known as Arjun Analyst, a data analyst in New Delhi, India. He is the Lead Data Analyst at Delhi School of Skill Development and has taught SQL to 1,560+ learners."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Arjun Analyst",
+          "item": "https://arjunguptadataanalyst.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SQL case studies",
+          "item": "https://arjunguptadataanalyst.github.io/sql-case-studies.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body id="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="contact-strip">
+  <div class="shell contact-inner">
+    <a class="utility-email" href="mailto:arjunguptain@outlook.com" aria-label="Email Arjun at arjunguptain@outlook.com">
+      <svg aria-hidden="true" focusable="false" width="17" height="17"><use href="/header-icons.svg#mail"></use></svg>
+      <span class="long-label">arjunguptain@outlook.com</span><span class="short-label">Email</span>
+    </a>
+    <div class="profile-icons" role="group" aria-label="Professional profiles">
+      <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#linkedin"></use></svg></a>
+      <a rel="me" href="https://github.com/arjunguptadataanalyst" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#github"></use></svg></a>
+      <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst" aria-label="Kaggle" title="Kaggle"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#kaggle"></use></svg></a>
+      <a rel="me" href="https://arjunguptadataanalyst.medium.com/" aria-label="Medium" title="Medium"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#medium"></use></svg></a>
+      <a rel="me" href="https://about.me/arjunguptadataanalyst" aria-label="About.me" title="About.me"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#about-me"></use></svg></a>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="shell nav-inner">
+    <a class="brand" href="/">Arjun Analyst</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-links">
+      Menu
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path class="menu-open" d="M2 6h16M2 10h16M2 14h16"/><path class="menu-close" d="m4 4 12 12M16 4 4 16"/></svg>
+    </button>
+    <nav class="main-nav" id="primary-links" aria-label="Main navigation">
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="/#experience">Experience</a>
+      <a href="/teaching.html">Teaching</a>
+      <a href="/#profiles">Profiles</a>
+      <a href="/#contact">Contact</a>
+      <a class="resume-link" href="/resume.html">Résumé</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1" class="shell detail">
+  <nav aria-label="Breadcrumb"><a class="case-link" href="/">Arjun Analyst</a><span aria-hidden="true">/</span><span aria-current="page">SQL case studies</span></nav>
+  <article>
+    <header>
+      <p class="eyebrow">By <a rel="author" href="/#about">Arjun Gupta</a> · <time datetime="2026-12-15">15 December 2026</time></p>
+      <h1>SQL case studies with solutions</h1>
+      <p class="intro">Three SQL Server case studies from my data analyst portfolio. Each one starts with a business question, then shows the query, the answer and what I would check before anyone acts on it.</p>
+      <nav class="section-nav" aria-label="SQL case studies">
+        <a href="#telecom-complaints">Telecom complaints</a>
+        <a href="#retail-sales">Retail sales</a>
+        <a href="#bookstore-inventory">Bookstore inventory</a>
+        <a href="#practise">Practise</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+    <section id="how-to-read">
+      <h2>How to use these SQL case studies</h2>
+      <p>The datasets are practice or synthetic data, and the company names describe the scenario only. Every repository has the CSV files, the full <code>analysis.sql</code> script and a list of practice questions, so you can try each question before reading my solution.</p>
+    </section>
+    <section id="telecom-complaints">
+      <h2>1. Telecom complaints: which unresolved issues come first?</h2>
+      <p><strong>Question.</strong> A telecom support team has 700 tickets across five complaint types. Which issues make up the unresolved backlog?</p>
+      <p><strong>Solution.</strong> I counted each ticket once and kept only tickets that were still open or in progress, so closed work would not inflate the backlog.</p>
+      <pre><code>SELECT COMPLAINT_TYPE,
+       SUM(CASE WHEN STATUS = 'Open'
+                THEN 1 ELSE 0 END) AS Open_Tickets,
+       SUM(CASE WHEN STATUS = 'In Progress'
+                THEN 1 ELSE 0 END) AS In_Progress,
+       COUNT(*) AS Unresolved
+FROM COMPLAINTS
+WHERE STATUS IN ('Open', 'In Progress')
+GROUP BY COMPLAINT_TYPE
+ORDER BY Unresolved DESC;</code></pre>
+      <div class="table-wrap"><table class="data-table"><caption>Unresolved tickets by complaint type (473 of 700)</caption><thead><tr><th scope="col">Complaint type</th><th scope="col">Open</th><th scope="col">In progress</th><th scope="col">Unresolved</th></tr></thead><tbody><tr><td>Recharge Failed</td><td>49</td><td>68</td><td>117</td></tr><tr><td>Slow Internet</td><td>45</td><td>48</td><td>93</td></tr><tr><td>SIM Issue</td><td>36</td><td>54</td><td>90</td></tr><tr><td>Billing</td><td>46</td><td>42</td><td>88</td></tr><tr><td>Network Issue</td><td>51</td><td>34</td><td>85</td></tr></tbody></table></div>
+      <p><strong>Answer.</strong> Failed recharges were the largest group, at 117 of 473 unresolved tickets (24.7%). That is a share of complaints, not a failure rate: all 4,000 rows in the recharge log are marked successful, so I would ask for the full attempt log before estimating how often recharges fail.</p>
+      <p><a class="case-link" href="/airtel-telecom-sql.html">Read the full telecom SQL case study</a> · <a href="https://github.com/arjunguptadataanalyst/airtel-telecom-sql">Data and SQL on GitHub</a></p>
+    </section>
+    <section id="retail-sales">
+      <h2>2. Retail sales: does the same product line lead on units and revenue?</h2>
+      <p><strong>Question.</strong> Across 2,000 invoices in a supermarket sales dataset, which product line sells the most, and does the answer depend on the measure?</p>
+      <p><strong>Solution.</strong> I ranked the six product lines twice in one query, once by units sold and once by the tax-inclusive invoice total, using window functions.</p>
+      <pre><code>SELECT ProductLine,
+       SUM(Quantity) AS Units,
+       SUM(Total) AS Sales,
+       DENSE_RANK() OVER
+         (ORDER BY SUM(Quantity) DESC) AS UnitRank,
+       DENSE_RANK() OVER
+         (ORDER BY SUM(Total) DESC) AS SalesRank
+FROM WalmartSales
+GROUP BY ProductLine
+ORDER BY UnitRank;</code></pre>
+      <div class="table-wrap"><table class="data-table"><caption>Six product lines ranked by units and by sales</caption><thead><tr><th scope="col">Product line</th><th scope="col">Units</th><th scope="col">Sales</th><th scope="col">Unit rank</th><th scope="col">Sales rank</th></tr></thead><tbody><tr><td>Sports and travel</td><td>36,099</td><td>2,631,389.72</td><td>1</td><td>2</td></tr><tr><td>Food and beverages</td><td>35,998</td><td>2,653,773.18</td><td>2</td><td>1</td></tr><tr><td>Fashion accessories</td><td>33,878</td><td>2,338,775.94</td><td>3</td><td>4</td></tr><tr><td>Electronic accessories</td><td>33,682</td><td>2,396,533.41</td><td>4</td><td>3</td></tr><tr><td>Home and lifestyle</td><td>31,847</td><td>2,182,345.83</td><td>5</td><td>5</td></tr><tr><td>Health and beauty</td><td>29,883</td><td>2,072,008.59</td><td>6</td><td>6</td></tr></tbody></table></div>
+      <p><strong>Answer.</strong> Sports and travel led on units by 101. Food and beverages led on sales value. Before using the data, I checked the arithmetic: quantity times unit price plus tax matched the invoice total on all 2,000 rows, but the gross income column did not reconcile, so I left it out.</p>
+      <p><a class="case-link" href="/walmart-sql.html">Read the full retail sales SQL case study</a> · <a href="https://github.com/arjunguptadataanalyst/walmart-sales-sql">Data and SQL on GitHub</a></p>
+    </section>
+    <section id="bookstore-inventory">
+      <h2>3. Bookstore inventory: which titles were ordered beyond stock?</h2>
+      <p><strong>Question.</strong> An online bookstore lists stock for 500 books and has 500 orders. Which titles had more copies ordered than the listed stock?</p>
+      <p><strong>Solution.</strong> A join repeats the stock figure on every matching order, so I grouped by book and stock first, then added only the quantities ordered.</p>
+      <pre><code>SELECT b.Book_ID, b.Stock,
+       SUM(o.Quantity) AS Ordered
+FROM Books AS b
+JOIN Orders AS o ON o.Book_ID = b.Book_ID
+GROUP BY b.Book_ID, b.Stock
+HAVING SUM(o.Quantity) &gt; b.Stock
+ORDER BY SUM(o.Quantity) - b.Stock DESC, b.Book_ID;</code></pre>
+      <div class="table-wrap"><table class="data-table"><caption>Top 5 of the 30 titles ordered beyond listed stock</caption><thead><tr><th scope="col">Book ID</th><th scope="col">Listed stock</th><th scope="col">Copies ordered</th><th scope="col">Gap</th></tr></thead><tbody><tr><td>491</td><td>2</td><td>20</td><td>18</td></tr><tr><td>307</td><td>7</td><td>23</td><td>16</td></tr><tr><td>288</td><td>9</td><td>23</td><td>14</td></tr><tr><td>323</td><td>2</td><td>16</td><td>14</td></tr><tr><td>110</td><td>2</td><td>15</td><td>13</td></tr></tbody></table></div>
+      <p><strong>Answer.</strong> 30 titles were ordered beyond their listed stock. Book 491 had the largest gap, with 20 copies ordered against 2 in stock. Before reordering, I would check when the stock was counted and whether deliveries arrived since.</p>
+      <p><a class="case-link" href="/online-bookstore-sql.html">Read the full bookstore SQL case study</a> · <a href="https://github.com/arjunguptadataanalyst/online-bookstore-sql">Data and SQL on GitHub</a></p>
+    </section>
+    <section id="practise">
+      <h2>How to practise these SQL case studies</h2>
+      <ol>
+        <li>Download the CSV files and the question list from the GitHub repository.</li>
+        <li>Create the tables in SQL Server and load the files with <code>BULK INSERT</code>.</li>
+        <li>Answer each question yourself, then compare your result with my <code>analysis.sql</code>.</li>
+        <li>Write one line on what the result means and one check you would run before acting on it.</li>
+      </ol>
+      <p>For more examples in Excel, Python and Power BI, see <a href="/data-analyst-work.html">what a data analyst does, with six examples</a>.</p>
+    </section>
+    <section id="faq">
+      <h2>SQL case study questions</h2>
+      <h3>What is a SQL case study?</h3>
+      <p>A SQL case study starts with a business question, such as which complaints to investigate first, and answers it by querying a dataset. It ends with the result, what the result means and what you would check before acting on it.</p>
+      <h3>Which SQL skills do these case studies use?</h3>
+      <p>Joins across related tables, GROUP BY with HAVING, aggregate functions, CASE expressions, window functions such as DENSE_RANK, common table expressions, views and stored procedures in Microsoft SQL Server (T-SQL).</p>
+      <h3>Are these real company datasets?</h3>
+      <p>No. All three use practice or synthetic datasets. The company names describe the scenario only, not a client or an employer.</p>
+      <h3>Where can I download the data and the full SQL?</h3>
+      <p>Each case study links to a GitHub repository with the CSV files, the full analysis.sql script and the list of practice questions.</p>
+      <h3>Who wrote these SQL case studies?</h3>
+      <p>Arjun Gupta, also known as Arjun Analyst, a data analyst in New Delhi, India. He is the Lead Data Analyst at Delhi School of Skill Development and has taught SQL to 1,560+ learners.</p>
+    </section>
+  </article>
+</main>
+<footer class="shell foot">
+  <span><a href="/">Arjun Gupta (Arjun Analyst)</a> · Data Analyst · New Delhi, India</span>
+  <a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+  <div class="social" role="group" aria-label="Professional profiles">
+    <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/">LinkedIn</a>
+    <a rel="me" href="https://github.com/arjunguptadataanalyst">GitHub</a>
+    <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst">Kaggle</a>
+    <a rel="me" href="https://arjunguptadataanalyst.medium.com/">Medium</a>
+    <a rel="me" href="https://about.me/arjunguptadataanalyst">About.me</a>
+    <a rel="me" href="https://www.youtube.com/@arjun.analyst">YouTube</a>
+    <a rel="me" href="https://www.instagram.com/arjun.analyst/">Instagram</a>
+  </div>
+</footer>
+</body>
+</html>
