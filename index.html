@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script>
+if (matchMedia('(max-width: 41.99rem) and (any-pointer: coarse)').matches) document.documentElement.classList.add('paged');
 if (performance.getEntriesByType?.('navigation')[0]?.type === 'reload' && 'scrollRestoration' in history) {
   history.scrollRestoration = 'manual';
   if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
@@ -28,6 +29,7 @@ if (performance.getEntriesByType?.('navigation')[0]?.type === 'reload' && 'scrol
 <link rel="apple-touch-icon" sizes="180x180" href="/arjun-gupta-data-analyst-apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css?v=17">
 <script defer src="/nav.js?v=2"></script>
+<script defer src="/phone.js?v=1" onerror="document.documentElement.classList.remove('paged')"></script>
 <script defer src="/effects.js?v=1"></script>
 <script defer src="/motion.js?v=9"></script>
 <script defer src="/projects.js?v=3"></script>
@@ -533,7 +535,7 @@ if (performance.getEntriesByType?.('navigation')[0]?.type === 'reload' && 'scrol
 <p class="intro">I’m a data analyst in New Delhi. I use SQL, Python, Excel and Power BI to find what’s driving the numbers, and I check them against the source before anyone acts on them.</p>
 <p class="open-to">Open to Data Analyst and BI roles · Remote, hybrid or Delhi NCR</p>
 <div class="actions"><a class="button primary" href="#work">Explore projects</a><a class="button" href="/resume.html">View résumé</a></div></div>
-<div class="hero-art"><img src="/arjun-gupta.webp?v=2" srcset="/arjun-gupta-data-analyst-portrait-400.webp 400w, /arjun-gupta-data-analyst-portrait-512.webp 512w, /arjun-gupta-data-analyst-portrait-800.webp 800w, /arjun-gupta.webp?v=2 1080w" sizes="(min-width: 75rem) 31rem, (min-width: 42rem) calc(45.72vw - 2.97rem), (min-width: 35rem) 31rem, calc(96vw - 2.4rem)" width="1080" height="1440" fetchpriority="high" alt="Arjun Gupta, data analyst in New Delhi">
+<div class="hero-art"><img src="/arjun-gupta.webp?v=2" srcset="/arjun-gupta-data-analyst-portrait-400.webp 400w, /arjun-gupta-data-analyst-portrait-512.webp 512w, /arjun-gupta-data-analyst-portrait-800.webp 800w, /arjun-gupta.webp?v=2 1080w" sizes="(min-width: 75rem) 31rem, (min-width: 42rem) calc(45.72vw - 2.97rem), min(66vw, 17.5rem)" width="1080" height="1440" fetchpriority="high" alt="Arjun Gupta, data analyst in New Delhi">
 <div class="contours" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i></div></div></section>
 <section class="shell work" id="work">
   <div class="section-title" id="projects">
