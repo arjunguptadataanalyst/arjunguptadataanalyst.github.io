@@ -1,9 +1,11 @@
 // Pointer effects: a faint light trails the mouse, pictures lean towards it, the
-// lines on the portrait bend to it, and a click sends out a small ring of dots. Nothing here changes the layout, and
-// the page reads the same without this file.
+// lines on the portrait bend to it, and a click sends out a small ring of dots.
+// Nothing here changes the layout, and the page reads the same without this file.
+// Phones skip all of it, to stay fast.
 (() => {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const canHover = matchMedia('(hover: hover) and (pointer: fine)');
+  if (!canHover.matches) return;
   const mouse = event => event.pointerType === 'mouse' && canHover.matches && !reduced.matches;
 
   // One loop eases every moving part towards its target, then stops.
@@ -214,7 +216,7 @@
   };
   document.querySelectorAll('.hero-art').forEach(portrait);
 
-  // A click or tap: eight dots ease outwards and fade.
+  // A click: eight dots ease outwards and fade.
   const life = 460;
   let canvas, pen, rings = [], drawing = 0;
   const fit = () => {
@@ -261,21 +263,9 @@
     if (rings.length > 12) rings.shift();
     if (!drawing) drawing = requestAnimationFrame(draw);
   };
-  let touch = null;
   document.addEventListener('pointerdown', event => {
-    touch = null;
-    if (!event.isPrimary || event.button || reduced.matches ||
-        event.target.closest?.('input, select, textarea, dialog')) return;
-    if (event.pointerType === 'mouse') ring(event.clientX, event.clientY);
-    else touch = { x: event.clientX, y: event.clientY, at: event.timeStamp };
+    if (!mouse(event) || event.button || event.target.closest?.('input, select, textarea, dialog')) return;
+    ring(event.clientX, event.clientY);
   }, { passive: true });
-  // On a touch screen only a tap counts. A scroll or a long press sends out nothing.
-  document.addEventListener('pointerup', event => {
-    if (!touch || !event.isPrimary) return;
-    const slid = Math.hypot(event.clientX - touch.x, event.clientY - touch.y);
-    if (slid < 10 && event.timeStamp - touch.at < 450) ring(event.clientX, event.clientY);
-    touch = null;
-  }, { passive: true });
-  document.addEventListener('pointercancel', () => { touch = null; });
   addEventListener('resize', () => { if (canvas?.isConnected) fit(); });
 })();

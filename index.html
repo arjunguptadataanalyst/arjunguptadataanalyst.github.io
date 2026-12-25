@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script>
-if (matchMedia('(max-width: 41.99rem) and (any-pointer: coarse)').matches) document.documentElement.classList.add('paged');
 if (performance.getEntriesByType?.('navigation')[0]?.type === 'reload' && 'scrollRestoration' in history) {
   history.scrollRestoration = 'manual';
   if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
@@ -27,10 +26,9 @@ if (performance.getEntriesByType?.('navigation')[0]?.type === 'reload' && 'scrol
 <link rel="icon" type="image/png" sizes="48x48" href="/arjun-gupta-data-analyst-favicon-48.png">
 <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/arjun-gupta-data-analyst-apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v=17">
+<link rel="stylesheet" href="/style.css?v=18">
 <script defer src="/nav.js?v=2"></script>
-<script defer src="/phone.js?v=1" onerror="document.documentElement.classList.remove('paged')"></script>
-<script defer src="/effects.js?v=1"></script>
+<script defer src="/effects.js?v=2"></script>
 <script defer src="/motion.js?v=9"></script>
 <script defer src="/projects.js?v=3"></script>
 <script defer src="/lectures.js?v=2"></script>
