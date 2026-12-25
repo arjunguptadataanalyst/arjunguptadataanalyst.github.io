@@ -653,10 +653,12 @@ html:has(#project-viewer[open]) { overflow: hidden }
 .pointer-glow,.click-dots { position: fixed; pointer-events: none }
 .pointer-glow {
   z-index: -1; left: -19rem; top: -19rem; width: 38rem; height: 38rem; border-radius: 50%; opacity: 0; transition: opacity .5s;
-  background: radial-gradient(closest-side,rgba(197,255,120,.1),rgba(197,255,120,.055) 35%,rgba(197,255,120,.018) 68%,transparent)
+  background: radial-gradient(closest-side,rgba(197,255,120,.085),rgba(197,255,120,.046) 35%,rgba(197,255,120,.015) 68%,transparent)
 }
 .pointer-glow.on { opacity: 1 }
 .click-dots { z-index: 30; inset: 0; width: 100%; height: 100% }
+.contours canvas { position: absolute; inset: 0; width: 100%; height: 100% }
+.contours.live i { visibility: hidden }
 @media (prefers-reduced-motion: no-preference) {
   .card .project-visual::before {
     content: ""; position: absolute; inset: 0; border-radius: inherit; opacity: 0; transition: opacity .4s var(--glide);
@@ -671,11 +673,21 @@ html:has(#project-viewer[open]) { overflow: hidden }
   }
   :is(.card,.focus-link):hover::before { opacity: 1 }
   /* The chart pops out. The card and its text stay flat, so they stay sharp. */
-  .card:hover { z-index: 2; transform: translateY(-4px) }
-  .card .project-visual { transform: perspective(900px) rotateX(var(--lean-x,0deg)) rotateY(var(--lean-y,0deg)) scale(var(--pop,1)); transition: --pop .4s var(--glide) }
-  .card:is(:hover,:has(:focus-visible)) .project-visual { --pop: 1.065 }
+  .card:hover { z-index: 2; transform: translateY(-3px) }
+  .card .project-visual { transform: perspective(900px) rotateX(var(--lean-x,0deg)) rotateY(var(--lean-y,0deg)) scale(var(--pop,1)); transition: --pop .6s var(--glide) }
+  /* The portrait stands in front of its frame and behind the lines. */
+  .hero-art::after {
+    content: ""; position: absolute; inset: 3% 2% 0; z-index: -1; border-radius: 49% 49% 1.4rem 1.4rem;
+    box-shadow: 0 1.4rem 2.6rem -.4rem #000c; opacity: 0; transition: opacity .6s var(--glide)
+  }
+  .hero-art:hover::after { opacity: 1 }
+  .hero-art > img { transform: perspective(1200px) rotateX(var(--lean-x,0deg)) rotateY(var(--lean-y,0deg)) scale(var(--pop,1)); transition: --pop .7s var(--glide) }
+  .hero-art:hover > img { --pop: 1.025 }
+  .hero-art::before { transform: translate(calc(var(--shift-x,0)*-7px),calc(var(--shift-y,0)*-6px)) }
+  .contours { transform: translate(calc(var(--shift-x,0)*8px),calc(var(--shift-y,0)*5px)) }
+  .card:is(:hover,:has(:focus-visible)) .project-visual { --pop: 1.05 }
   .card:is(:hover,:has(:focus-visible)) .project-visual::before { opacity: 1 }
-  .card:active .project-visual { --pop: 1.02; transition-duration: .14s }
+  .card:active .project-visual { --pop: 1.015; transition-duration: .14s }
 }
 @property --pop { syntax: "<number>"; inherits: false; initial-value: 1 }
 /* Without a mouse, each chart rises as its card reaches the middle of the screen. */

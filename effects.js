@@ -1,5 +1,5 @@
-// Pointer effects: a faint light trails the mouse, a project chart leans towards it,
-// and a click sends out a small ring of dots. Nothing here changes the layout, and
+// Pointer effects: a faint light trails the mouse, pictures lean towards it, the
+// lines on the portrait bend to it, and a click sends out a small ring of dots. Nothing here changes the layout, and
 // the page reads the same without this file.
 (() => {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -63,22 +63,156 @@
   }, { passive: true });
   document.documentElement.addEventListener('pointerleave', hideLight);
 
-  // The chart in a card leans with the mouse. style.css lifts it off the surface.
+  // A picture leans with the mouse. style.css lifts it off the surface.
+  const lean = (area, picture, turnX, turnY) => {
+    const part = { x: 0, y: 0, toX: 0, toY: 0, lag: 150, near: 0.004,
+      draw() {
+        picture.style.setProperty('--lean-x', (this.y * -turnX).toFixed(3) + 'deg');
+        picture.style.setProperty('--lean-y', (this.x * turnY).toFixed(3) + 'deg');
+        picture.style.setProperty('--shift-x', this.x.toFixed(3));
+        picture.style.setProperty('--shift-y', this.y.toFixed(3));
+      } };
+    area.addEventListener('pointermove', event => {
+      if (!mouse(event)) return;
+      const box = area.getBoundingClientRect();
+      move(part, (event.clientX - box.left) / box.width * 2 - 1, (event.clientY - box.top) / box.height * 2 - 1);
+    }, { passive: true });
+    area.addEventListener('pointerleave', () => { if (part.x || part.y || moving.has(part)) move(part, 0, 0); });
+  };
   for (const card of document.querySelectorAll('.card')) {
     const chart = card.querySelector('.project-visual');
-    if (!chart) continue;
-    const lean = { x: 0, y: 0, toX: 0, toY: 0, lag: 110, near: 0.004,
-      draw() {
-        chart.style.setProperty('--lean-x', (this.y * -3).toFixed(3) + 'deg');
-        chart.style.setProperty('--lean-y', (this.x * 4).toFixed(3) + 'deg');
-      } };
-    card.addEventListener('pointermove', event => {
-      if (!mouse(event)) return;
-      const box = card.getBoundingClientRect();
-      move(lean, (event.clientX - box.left) / box.width * 2 - 1, (event.clientY - box.top) / box.height * 2 - 1);
-    }, { passive: true });
-    card.addEventListener('pointerleave', () => { if (lean.x || lean.y || moving.has(lean)) move(lean, 0, 0); });
+    if (chart) lean(card, chart, 2.2, 3);
   }
+
+  // The portrait leans too. The photo is only moved, never redrawn. The lines in front
+  // of it behave like a live chart: they bend to the mouse, one after another, and mark
+  // the point below it. At rest the canvas matches the lines drawn by style.css.
+  const portrait = art => {
+    lean(art.closest('.hero') || art, art, 2, 2.8);
+    const box = art.querySelector('.contours');
+    if (!box) return;
+    const lines = Array.from(box.children, (_, i) => ({ i, x: 0, y: 0, rise: 0 }));
+    const aim = { x: 0, y: 0, on: false };
+    const tilt = -16 * Math.PI / 180, cos = Math.cos(tilt), sin = Math.sin(tilt);
+    const passTime = 1900;
+    let layer, brush, wide = 0, high = 0, playing = 0, before = 0, pass = 0;
+
+    const open = () => {
+      if (layer) return;
+      wide = box.clientWidth;
+      high = box.clientHeight;
+      const scale = Math.min(devicePixelRatio || 1, 2);
+      layer = document.createElement('canvas');
+      layer.setAttribute('aria-hidden', 'true');
+      layer.width = wide * scale;
+      layer.height = high * scale;
+      brush = layer.getContext('2d');
+      brush.scale(scale, scale);
+      box.append(layer);
+      box.classList.add('live');
+    };
+    const close = () => {
+      cancelAnimationFrame(playing);
+      layer?.remove();
+      box.classList.remove('live');
+      layer = null;
+      playing = pass = 0;
+      for (const line of lines) line.rise = 0;
+    };
+    // Each line is the top of a wide tilted ellipse, as in style.css.
+    const curve = line => {
+      const top = (0.57 + line.i * 0.032) * high;
+      const a = wide * 0.785 - 0.5, b = (high * 1.8 - top) / 2 - 0.5;
+      const middleX = wide * 0.535, middleY = (high * 1.8 + top) / 2;
+      const points = [];
+      for (let step = 0; step <= 110; step++) {
+        const turn = Math.PI * (1 + step / 110);
+        const x = a * Math.cos(turn), y = b * Math.sin(turn);
+        points.push([middleX + x * cos - y * sin, middleY + x * sin + y * cos]);
+      }
+      return points;
+    };
+    const paint = now => {
+      const gone = Math.min(now - before, 50);
+      before = now;
+      const passed = pass ? (now - pass) / passTime : 1;
+      if (passed >= 1) pass = 0;
+      const leading = !aim.on && pass;
+      let busy = Boolean(pass);
+      brush.clearRect(0, 0, wide, high);
+      for (const line of lines) {
+        const step = 1 - Math.exp(-gone / (70 + line.i * 26));
+        const goalX = leading ? wide * (1.3 * passed - 0.15) : aim.x;
+        const goalRise = aim.on || leading ? 1 : 0;
+        if (line.rise < 0.01 && goalRise) line.x = goalX;
+        line.x += (goalX - line.x) * step;
+        line.y += ((leading ? high * 0.3 : aim.y) - line.y) * step;
+        line.rise += (goalRise - line.rise) * step;
+        if (Math.abs(goalRise - line.rise) < 0.004) line.rise = goalRise;
+        if (Math.abs(goalX - line.x) + Math.abs(goalRise - line.rise) > 0.3 || (line.rise && !goalRise)) busy = true;
+        const bend = y => Math.max(-26, Math.min(34, (y - line.y) * 0.3)) * line.rise;
+        brush.beginPath();
+        let mark = null, last = null;
+        for (const [x, y] of curve(line)) {
+          const near = Math.exp(-(((x - line.x) / (wide * 0.15)) ** 2));
+          const bent = y - bend(y) * near;
+          brush.lineTo(x, bent);
+          if (last && last[0] <= line.x && x > line.x) {
+            mark = last[1] + (bent - last[1]) * (line.x - last[0]) / (x - last[0]);
+          }
+          last = [x, bent];
+        }
+        brush.strokeStyle = '#c5ff78a0';
+        brush.stroke();
+        if (line.rise > 0.02 && mark !== null) {
+          brush.beginPath();
+          brush.arc(line.x, mark, 2.2 * line.rise, 0, Math.PI * 2);
+          brush.fillStyle = '#e1ffbf';
+          brush.fill();
+        }
+      }
+      playing = busy ? requestAnimationFrame(paint) : 0;
+      if (!busy && !aim.on) close(); // Hand back to the plain lines.
+    };
+    const play = () => {
+      open();
+      if (playing) return;
+      before = performance.now();
+      playing = requestAnimationFrame(paint);
+    };
+    const wave = () => {
+      if (reduced.matches || pass) return;
+      pass = performance.now();
+      play();
+    };
+
+    art.addEventListener('pointermove', event => {
+      if (!mouse(event)) return;
+      const place = box.getBoundingClientRect();
+      aim.x = event.clientX - place.left;
+      aim.y = event.clientY - place.top;
+      aim.on = true;
+      play();
+    }, { passive: true });
+    art.addEventListener('pointerleave', () => { if (aim.on) { aim.on = false; play(); } });
+    art.addEventListener('click', wave);
+    addEventListener('resize', () => { aim.on = false; close(); });
+
+    // One wave runs through the lines once the visitor is here and the portrait is in view.
+    const signs = ['pointermove', 'scroll', 'keydown'];
+    let seen = false, here = false;
+    const first = () => {
+      if (!seen || !here) return;
+      watcher.disconnect();
+      for (const sign of signs) removeEventListener(sign, arrive);
+      setTimeout(wave, 900);
+    };
+    const arrive = () => { here = true; first(); };
+    const watcher = new IntersectionObserver(entries => { seen = entries.at(-1).isIntersecting; first(); }, { threshold: 0.35 });
+    watcher.observe(box);
+    for (const sign of signs) addEventListener(sign, arrive, { passive: true });
+  };
+  document.querySelectorAll('.hero-art').forEach(portrait);
 
   // A click or tap: eight dots ease outwards and fade.
   const life = 460;
@@ -95,8 +229,8 @@
     rings = rings.filter(ring => now - ring.start < life);
     for (const ring of rings) {
       const time = Math.max(0, now - ring.start) / life;
-      const reach = 6 + 24 * (1 - (1 - time) ** 3);
-      pen.globalAlpha = 0.9 * (1 - time) ** 1.4;
+      const reach = 5 + 20 * (1 - (1 - time) ** 3);
+      pen.globalAlpha = 0.8 * (1 - time) ** 1.4;
       pen.beginPath();
       for (let i = 0; i < 8; i++) {
         const angle = ring.turn + i * Math.PI / 4;
