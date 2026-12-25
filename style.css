@@ -649,3 +649,105 @@ html:has(#project-viewer[open]) { overflow: hidden }
 .data-table th:not(:first-child),.data-table td:not(:first-child) { text-align: right }
 .detail section ol { max-width: 65ch; color: var(--muted); padding-left: 1.3rem; display: grid; gap: .4rem; margin-top: 1rem }
 .detail section h3 { font-size: 1.12rem; margin: 1.6rem 0 .45rem }
+/* Pointer effects. effects.js moves the light and dots, which sit outside the layout and never take a click. */
+.pointer-glow,.click-dots { position: fixed; pointer-events: none }
+.pointer-glow {
+  z-index: -1; left: -19rem; top: -19rem; width: 38rem; height: 38rem; border-radius: 50%; opacity: 0; transition: opacity .5s;
+  background: radial-gradient(closest-side,rgba(197,255,120,.085),rgba(197,255,120,.046) 35%,rgba(197,255,120,.015) 68%,transparent)
+}
+.pointer-glow.on { opacity: 1 }
+.click-dots { z-index: 30; inset: 0; width: 100%; height: 100% }
+.contours canvas { position: absolute; inset: 0; width: 100%; height: 100% }
+.contours.live i { visibility: hidden }
+@media (prefers-reduced-motion: no-preference) {
+  .card .project-visual::before {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; opacity: 0; transition: opacity .4s var(--glide);
+    box-shadow: 0 .9rem 1.5rem -.7rem #000b,0 0 1.1rem -.2rem #0007
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .focus-link { position: relative }
+  :is(.card,.focus-link)::before {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .4s;
+    background: radial-gradient(18rem circle at var(--light-x,50%) var(--light-y,50%),rgba(197,255,120,.065),transparent)
+  }
+  :is(.card,.focus-link):hover::before { opacity: 1 }
+  /* The chart pops out. The card and its text stay flat, so they stay sharp. */
+  .card:hover { z-index: 2; transform: translateY(-3px) }
+  .card .project-visual { transform: perspective(900px) rotateX(var(--lean-x,0deg)) rotateY(var(--lean-y,0deg)) scale(var(--pop,1)); transition: --pop .6s var(--glide) }
+  /* The portrait stands in front of its frame and behind the lines. */
+  .hero-art::after {
+    content: ""; position: absolute; inset: 3% 2% 0; z-index: -1; border-radius: 49% 49% 1.4rem 1.4rem;
+    box-shadow: 0 1.4rem 2.6rem -.4rem #000c; opacity: 0; transition: opacity .6s var(--glide)
+  }
+  .hero-art:hover::after { opacity: 1 }
+  .hero-art > img { transform: perspective(1200px) rotateX(var(--lean-x,0deg)) rotateY(var(--lean-y,0deg)) scale(var(--pop,1)); transition: --pop .7s var(--glide) }
+  .hero-art:hover > img { --pop: 1.025 }
+  .hero-art::before { transform: translate(calc(var(--shift-x,0)*-7px),calc(var(--shift-y,0)*-6px)) }
+  .contours { transform: translate(calc(var(--shift-x,0)*8px),calc(var(--shift-y,0)*5px)) }
+  .card:is(:hover,:has(:focus-visible)) .project-visual { --pop: 1.05 }
+  .card:is(:hover,:has(:focus-visible)) .project-visual::before { opacity: 1 }
+  .card:active .project-visual { --pop: 1.015; transition-duration: .14s }
+}
+@property --pop { syntax: "<number>"; inherits: false; initial-value: 1 }
+/* Without a mouse, each chart rises as its card reaches the middle of the screen. */
+@media (hover: none) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .card .project-visual { animation: chart-rise auto linear both; animation-timeline: view() }
+    .card .project-visual::before { animation: chart-shade auto linear both; animation-timeline: view() }
+  }
+  @keyframes chart-rise { from { transform: scale(.95) } 42%,62% { transform: scale(1.04) } to { transform: scale(.98) } }
+  @keyframes chart-shade { from { opacity: 0 } 42%,62% { opacity: 1 } to { opacity: 0 } }
+}
+@media print { .pointer-glow,.click-dots,.card .project-visual::before { display: none } }
+
+/* Phones. The photo and name share the first screen, centred. */
+.phone-bar { display: none }
+@media screen and (max-width: 41.99rem) {
+  .contact-strip { position: static }
+  .site-header { top: 0 }
+  html { scroll-padding-block-start: 5rem }
+  .hero { padding-block: 1.3rem 2.2rem; gap: 1.1rem; text-align: center }
+  .hero > div:first-child { display: flex; flex-direction: column; align-items: center }
+  .hero > .hero-art { order: -1; width: min(66vw,17.5rem,28svh); margin: .3rem auto 0 }
+  .hero .eyebrow { margin-bottom: .6rem; font-size: max(.7rem,min(.8rem,3.15vw)); letter-spacing: .045em; text-wrap: balance }
+  .hero h1,#home .hero h1 { font-size: min(15.4vw,4.6rem); line-height: 1 }
+  .hero h1 br { display: none }
+  .hero .intro { margin: .8rem auto 0; font-size: 1.06rem; text-wrap: pretty }
+  .hero .open-to { order: 1; text-align: start; font-size: .88rem; margin-top: 1.2rem }
+  .hero .actions { justify-content: center; margin-top: 1.1rem }
+}
+@media screen and (max-width: 41.99rem) and (any-pointer: coarse) {
+  body { padding-bottom: 4.4rem }
+  .phone-bar {
+    position: fixed; z-index: 22; inset: auto 0 0; display: grid; grid-template-columns: repeat(5,1fr); gap: 0;
+    padding: 0 .35rem env(safe-area-inset-bottom); background: #0c130e; border-top: 1px solid var(--line)
+  }
+  .phone-bar a {
+    display: grid; justify-items: center; align-content: center; gap: .18rem; min-height: 3.6rem; padding: 0; position: relative;
+    color: var(--muted); font-size: .75rem; line-height: 1.1; font-weight: 600
+  }
+  .phone-bar svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round }
+  .phone-bar a[aria-current] { color: var(--accent) }
+  .phone-bar a[aria-current]::before { content: ""; position: absolute; top: -1px; width: 2.1rem; height: 2px; background: var(--accent) }
+}
+/* The home page as five parts. `paged` is only ever set on a phone, by script. */
+#work,#profiles,#insights { --part: work }
+#about,#skills,#education,#credentials { --part: about }
+#experience,#teaching { --part: experience }
+#contact { --part: contact }
+@media screen and (max-width: 41.99rem) {
+  .paged main > section { display: none }
+  .paged:is(:not([data-part]),[data-part=home]) main > :is(.hero,#faq),
+  .paged[data-part=about] main > :is(#about,#skills,#education,#credentials) { display: grid }
+  .paged[data-part=work] main > :is(#work,#insights),
+  .paged[data-part=experience] main > #experience,
+  .paged[data-part=contact] main > #contact { display: block }
+  .paged[data-part=work] main > :is(#profiles,#insights),.paged[data-part=experience] main > #teaching { display: grid }
+  .paged main > section:not(.hero) { padding-block: 2.2rem }
+  .paged :is(#work,#about,#experience,#contact) { scroll-margin-top: 4rem }
+}
+@media screen and (max-width: 41.99rem) and (prefers-reduced-motion: no-preference) {
+  .paged[data-part] main > section:not(.hero) { animation: part-in .38s var(--glide) backwards }
+  @keyframes part-in { from { opacity: 0; translate: 0 .8rem } to { opacity: 1; translate: 0 } }
+}
