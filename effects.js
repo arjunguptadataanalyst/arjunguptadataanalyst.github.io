@@ -1,32 +1,47 @@
-// Pointer effects: a soft light follows the mouse, cards light up where it rests,
-// and each click scatters a few chart marks. Nothing is added to the page until a
-// visitor moves or clicks, so the content, layout and markup stay as they are.
+// Pointer effects: a faint light trails the mouse, a project chart leans towards it,
+// and a click sends out a small ring of dots. Nothing here changes the layout, and
+// the page reads the same without this file.
 (() => {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const canHover = matchMedia('(hover: hover) and (pointer: fine)');
-  const lit = '.card, .focus-link';
+  const mouse = event => event.pointerType === 'mouse' && canHover.matches && !reduced.matches;
 
-  // Light behind the content, trailing the mouse.
-  let glow, frame = 0, last = 0, x = 0, y = 0, toX = 0, toY = 0;
-  const place = () => { glow.style.transform = `translate3d(${x}px,${y}px,0)`; };
-  const follow = now => {
-    const step = 1 - Math.exp(-Math.min(now - last, 50) / 110);
+  // One loop eases every moving part towards its target, then stops.
+  const moving = new Set();
+  let frame = 0, last = 0;
+  const tick = now => {
+    const gone = Math.min(now - last, 50);
     last = now;
-    x += (toX - x) * step;
-    y += (toY - y) * step;
-    if (Math.abs(toX - x) + Math.abs(toY - y) < 0.5) {
-      x = toX; y = toY; frame = 0;
-    } else {
-      frame = requestAnimationFrame(follow);
+    for (const part of moving) {
+      const step = 1 - Math.exp(-gone / part.lag);
+      part.x += (part.toX - part.x) * step;
+      part.y += (part.toY - part.y) * step;
+      if (Math.abs(part.toX - part.x) + Math.abs(part.toY - part.y) < part.near) {
+        part.x = part.toX;
+        part.y = part.toY;
+        moving.delete(part);
+      }
+      part.draw();
     }
-    place();
+    frame = moving.size ? requestAnimationFrame(tick) : 0;
   };
-  const hideGlow = () => glow?.classList.remove('on');
+  const move = (part, x, y) => {
+    part.toX = x;
+    part.toY = y;
+    moving.add(part);
+    if (frame) return;
+    last = performance.now();
+    frame = requestAnimationFrame(tick);
+  };
 
+  // Light behind the content. A card also carries it across its own surface.
+  let glow;
+  const light = { x: 0, y: 0, toX: 0, toY: 0, lag: 130, near: 0.5,
+    draw() { glow.style.transform = `translate3d(${this.x}px,${this.y}px,0)`; } };
+  const hideLight = () => glow?.classList.remove('on');
   document.addEventListener('pointermove', event => {
-    if (event.pointerType !== 'mouse' || !canHover.matches || reduced.matches) return hideGlow();
-    toX = event.clientX;
-    toY = event.clientY;
+    if (!mouse(event)) return hideLight();
+    const { clientX, clientY } = event;
     if (!glow) {
       glow = document.createElement('div');
       glow.className = 'pointer-glow';
@@ -34,66 +49,72 @@
       document.body.append(glow);
     }
     if (!glow.classList.contains('on')) {
-      x = toX; y = toY;
-      place();
+      light.x = clientX;
+      light.y = clientY;
       glow.classList.add('on');
     }
-    if (!frame) {
-      last = performance.now();
-      frame = requestAnimationFrame(follow);
-    }
-    const card = event.target.closest?.(lit);
-    if (card) {
-      const box = card.getBoundingClientRect();
-      card.style.setProperty('--light-x', toX - box.left + 'px');
-      card.style.setProperty('--light-y', toY - box.top + 'px');
+    move(light, clientX, clientY);
+    const surface = event.target.closest?.('.card, .focus-link');
+    if (surface) {
+      const box = surface.getBoundingClientRect();
+      surface.style.setProperty('--light-x', clientX - box.left + 'px');
+      surface.style.setProperty('--light-y', clientY - box.top + 'px');
     }
   }, { passive: true });
-  document.documentElement.addEventListener('pointerleave', hideGlow);
+  document.documentElement.addEventListener('pointerleave', hideLight);
 
-  // Click marks: the dots and bars of a chart, in the site's own colours.
-  const colours = ['#c5ff78', '#c5ff78', '#98d8d2', '#f4f5ed'];
-  const limit = 220;
-  let canvas, pen, marks = [], drawing = 0, before = 0;
+  // The chart in a card leans with the mouse. style.css lifts it off the surface.
+  for (const card of document.querySelectorAll('.card')) {
+    const chart = card.querySelector('.project-visual');
+    if (!chart) continue;
+    const lean = { x: 0, y: 0, toX: 0, toY: 0, lag: 110, near: 0.004,
+      draw() {
+        chart.style.setProperty('--lean-x', (this.y * -3).toFixed(3) + 'deg');
+        chart.style.setProperty('--lean-y', (this.x * 4).toFixed(3) + 'deg');
+      } };
+    card.addEventListener('pointermove', event => {
+      if (!mouse(event)) return;
+      const box = card.getBoundingClientRect();
+      move(lean, (event.clientX - box.left) / box.width * 2 - 1, (event.clientY - box.top) / box.height * 2 - 1);
+    }, { passive: true });
+    card.addEventListener('pointerleave', () => { if (lean.x || lean.y || moving.has(lean)) move(lean, 0, 0); });
+  }
+
+  // A click or tap: eight dots ease outwards and fade.
+  const life = 460;
+  let canvas, pen, rings = [], drawing = 0;
   const fit = () => {
     const scale = Math.min(devicePixelRatio || 1, 2);
     canvas.width = innerWidth * scale;
     canvas.height = innerHeight * scale;
     pen.setTransform(scale, 0, 0, scale, 0, 0);
+    pen.fillStyle = '#c5ff78';
   };
   const draw = now => {
-    const seconds = Math.min(now - before, 40) / 1000;
-    before = now;
     pen.clearRect(0, 0, innerWidth, innerHeight);
-    marks = marks.filter(mark => (mark.age += seconds) < mark.life);
-    const drag = Math.exp(-3.4 * seconds);
-    for (const mark of marks) {
-      mark.vx *= drag;
-      mark.vy = mark.vy * drag + 150 * seconds;
-      mark.x += mark.vx * seconds;
-      mark.y += mark.vy * seconds;
-      const left = 1 - mark.age / mark.life;
-      pen.globalAlpha = Math.min(1, left * 1.8);
-      pen.fillStyle = mark.colour;
-      if (mark.bar) {
-        pen.fillRect(mark.x - 1.5, mark.y - mark.size * 1.6, 3, mark.size * 3.2);
-      } else {
-        pen.beginPath();
-        pen.arc(mark.x, mark.y, mark.size * (0.5 + left / 2), 0, Math.PI * 2);
-        pen.fill();
+    rings = rings.filter(ring => now - ring.start < life);
+    for (const ring of rings) {
+      const time = Math.max(0, now - ring.start) / life;
+      const reach = 6 + 24 * (1 - (1 - time) ** 3);
+      pen.globalAlpha = 0.9 * (1 - time) ** 1.4;
+      pen.beginPath();
+      for (let i = 0; i < 8; i++) {
+        const angle = ring.turn + i * Math.PI / 4;
+        const far = reach * (i % 2 ? 0.72 : 1);
+        const x = ring.x + Math.cos(angle) * far, y = ring.y + Math.sin(angle) * far;
+        const size = (i % 2 ? 1.4 : 2.1) * (1 - time * 0.5);
+        pen.moveTo(x + size, y);
+        pen.arc(x, y, size, 0, Math.PI * 2);
       }
+      pen.fill();
     }
-    if (marks.length) {
-      drawing = requestAnimationFrame(draw);
-    } else {
-      drawing = 0;
-      canvas.remove(); // Leave no full-screen layer behind between clicks.
-    }
+    drawing = rings.length ? requestAnimationFrame(draw) : 0;
+    if (!drawing) canvas.remove(); // Leave no full-screen layer behind between clicks.
   };
-  const scatter = (left, top) => {
+  const ring = (x, y) => {
     if (!canvas) {
       canvas = document.createElement('canvas');
-      canvas.className = 'click-marks';
+      canvas.className = 'click-dots';
       canvas.setAttribute('aria-hidden', 'true');
       pen = canvas.getContext('2d');
     }
@@ -102,36 +123,23 @@
       fit();
       document.body.append(canvas);
     }
-    const count = 16;
-    const turn = Math.random() * Math.PI;
-    for (let i = 0; i < count && marks.length < limit; i++) {
-      const angle = turn + (i + Math.random() * 0.7) / count * Math.PI * 2;
-      const speed = 90 + Math.random() * 190;
-      marks.push({
-        x: left, y: top, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed - 30,
-        size: 1.6 + Math.random() * 1.7, bar: i % 4 === 0,
-        colour: colours[i % colours.length], age: 0, life: 0.5 + Math.random() * 0.35
-      });
-    }
-    if (!drawing) {
-      before = performance.now();
-      drawing = requestAnimationFrame(draw);
-    }
+    rings.push({ x, y, start: performance.now(), turn: Math.random() * Math.PI / 4 });
+    if (rings.length > 12) rings.shift();
+    if (!drawing) drawing = requestAnimationFrame(draw);
   };
-  const allowed = target => !reduced.matches && !target.closest?.('input, select, textarea, dialog');
-
   let touch = null;
   document.addEventListener('pointerdown', event => {
     touch = null;
-    if (!event.isPrimary || event.button || !allowed(event.target)) return;
-    if (event.pointerType === 'mouse') scatter(event.clientX, event.clientY);
+    if (!event.isPrimary || event.button || reduced.matches ||
+        event.target.closest?.('input, select, textarea, dialog')) return;
+    if (event.pointerType === 'mouse') ring(event.clientX, event.clientY);
     else touch = { x: event.clientX, y: event.clientY, at: event.timeStamp };
   }, { passive: true });
-  // On a touch screen only a tap counts. A scroll or a long press leaves no marks.
+  // On a touch screen only a tap counts. A scroll or a long press sends out nothing.
   document.addEventListener('pointerup', event => {
     if (!touch || !event.isPrimary) return;
-    const moved = Math.hypot(event.clientX - touch.x, event.clientY - touch.y);
-    if (moved < 10 && event.timeStamp - touch.at < 450) scatter(event.clientX, event.clientY);
+    const slid = Math.hypot(event.clientX - touch.x, event.clientY - touch.y);
+    if (slid < 10 && event.timeStamp - touch.at < 450) ring(event.clientX, event.clientY);
     touch = null;
   }, { passive: true });
   document.addEventListener('pointercancel', () => { touch = null; });
