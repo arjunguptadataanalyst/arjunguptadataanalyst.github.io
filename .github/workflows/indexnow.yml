@@ -1,0 +1,52 @@
+# Tells Bing and the other IndexNow search engines which pages changed.
+# Runs after a page changes on main. Run it by hand to send every page in sitemap.txt.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths: ['*.html']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: indexnow
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Send changed pages
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          site=https://arjunguptadataanalyst.github.io
+          key=$(ls | grep -E '^[0-9a-f]{32}\.txt$' | sed 's/\.txt$//')
+
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then
+            git diff --name-only "$BEFORE" HEAD -- '*.html' | sed "s|^index\.html$||; s|^|$site/|" | grep -Fxf - sitemap.txt > urls.txt || true
+          else
+            cp sitemap.txt urls.txt
+          fi
+          if [ ! -s urls.txt ]; then echo "No sitemap pages changed."; exit 0; fi
+          cat urls.txt
+
+          # GitHub Pages publishes a minute or so after the push, so wait for the new version.
+          url=$(head -n 1 urls.txt)
+          file=${url#"$site/"}
+          live=
+          for _ in $(seq 40); do
+            if curl -fsS "$site/$key.txt" | grep -qx "$key" &&
+               curl -fsS "$url?v=$GITHUB_SHA" | cmp -s - "${file:-index.html}"; then live=1; break; fi
+            sleep 15
+          done
+          [ -n "$live" ] || { echo "The new version is not live yet, so nothing was sent."; exit 1; }
+
+          jq -nR --arg host "${site#https://}" --arg key "$key" '{host: $host, key: $key, urlList: [inputs]}' < urls.txt |
+            curl -fsS -w 'IndexNow answered %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data-binary @- https://api.indexnow.org/indexnow

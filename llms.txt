@@ -5,7 +5,8 @@
 - Current role: Lead Data Analyst at Delhi School of Skill Development (DSSD), New Delhi, since December 2025. Earlier: Data Analyst (Aug 2023 to Dec 2025) and Data Analyst Intern (Jun to Aug 2023) at DSSD.
 - Also Technical Lead for CSR data analytics training at FSD Foundation (Futuristic Skill Development Foundation).
 - Teaching: 1,560+ learners trained and 25+ guest sessions at colleges.
-- Education: Keshav Mahavidyalaya, University of Delhi (2021 to 2024).
+- Education: B.Sc. Physical Sciences with Computer Science, Keshav Mahavidyalaya, University of Delhi. Coursework from 2021 to 2024, degree completed in 2025.
+- Credentials: SQL (Advanced) from HackerRank, Data Analytics Essentials from Cisco, Data Analysis with Python from IBM, Python for Everybody Specialization from the University of Michigan.
 - Open to Data Analyst and BI roles: remote, hybrid or Delhi NCR.
 - The six case studies use practice or synthetic data. Company names describe the scenario only; they are not clients or employers.
 
@@ -19,12 +20,12 @@
 
 ## Case studies
 
-- [Airtel complaint backlog in SQL Server](https://arjunguptadataanalyst.github.io/airtel-telecom-sql.html)
-- [Walmart sales rankings in SQL Server](https://arjunguptadataanalyst.github.io/walmart-sql.html)
-- [Online bookstore inventory in SQL Server](https://arjunguptadataanalyst.github.io/online-bookstore-sql.html)
-- [Superstore Power BI sales dashboard](https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html)
-- [ITC Hotels booking channels in Python](https://arjunguptadataanalyst.github.io/itc-hotels-python.html)
-- [Bonkers Corner Excel sales dashboard](https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html)
+- [Airtel complaint backlog in SQL Server](https://arjunguptadataanalyst.github.io/airtel-telecom-sql.html): failed recharges were 117 of 473 unresolved tickets, while all 4,000 logged recharges showed success
+- [Walmart sales rankings in SQL Server](https://arjunguptadataanalyst.github.io/walmart-sql.html): across 2,000 invoices, Sports and travel led on units by 101, but Food and beverages led on sales value
+- [Online bookstore inventory in SQL Server](https://arjunguptadataanalyst.github.io/online-bookstore-sql.html): orders exceeded listed stock for 30 titles, by 233 copies in total
+- [Superstore Power BI sales dashboard](https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html): across 5,901 sample orders, Technology earned 51.6% of profit on 30.1% of sales
+- [ITC Hotels booking channels in Python](https://arjunguptadataanalyst.github.io/itc-hotels-python.html): across 300,000 synthetic bookings the hotel website led on average booking value by ₹96.26, but for checked-out stays MakeMyTrip led by ₹284.43
+- [Bonkers Corner Excel sales dashboard](https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html): across 74,625 simulated transactions, profit per ₹100 of sales fell from ₹47.03 on regular sales to ₹31.04 on Black Friday
 
 ## Official profiles
 
