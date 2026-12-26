@@ -656,7 +656,7 @@ html:has(#project-viewer[open]) { overflow: hidden }
   background: radial-gradient(closest-side,rgba(197,255,120,.085),rgba(197,255,120,.046) 35%,rgba(197,255,120,.015) 68%,transparent)
 }
 .pointer-glow.on { opacity: 1 }
-.click-dots { z-index: 30; inset: 0; width: 100%; height: 100% }
+.click-dots { z-index: 30; inset: 0 auto auto 0; width: 56px; height: 56px }
 .contours canvas { position: absolute; inset: 0; width: 100%; height: 100% }
 .contours.live i { visibility: hidden }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
@@ -686,6 +686,27 @@ html:has(#project-viewer[open]) { overflow: hidden }
   .card:is(:hover,:has(:focus-visible)) .project-visual { --pop: 1.05 }
   .card:is(:hover,:has(:focus-visible)) .project-visual::before { opacity: 1 }
   .card:active .project-visual { --pop: 1.015; transition-duration: .14s }
+}
+/* Touch screens. The light and shadows are painted once and stay still while the page
+   scrolls. A press moves only transform and opacity, which the browser can run on its own. */
+@media not all and (hover: hover) and (pointer: fine) {
+  .hero { background: radial-gradient(closest-side,rgba(197,255,120,.1),rgba(197,255,120,.045) 45%,transparent) 50% 0 / 100% 27rem no-repeat }
+  .hero-art > img { box-shadow: 0 1.2rem 2.2rem -.6rem #000c }
+  #work .card .project-visual { box-shadow: inset 0 0 0 1px #354737,0 .8rem 1.3rem -.7rem #000b }
+  .card .project-visual,.hero-art { touch-action: pan-y pinch-zoom }
+  .card::before {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0;
+    background: radial-gradient(15rem circle at var(--light-x,50%) var(--light-y,50%),rgba(197,255,120,.13),transparent)
+  }
+  .card.held::before { opacity: 1 }
+  @media (prefers-reduced-motion: no-preference) {
+    html { -webkit-tap-highlight-color: transparent } /* The dots answer each tap. */
+    .card::before { transition: opacity .5s var(--glide) }
+    .card.held::before { transition-duration: .15s }
+    .card .project-visual,.hero-art > img { transition: transform .5s var(--glide) }
+    .held .project-visual,.hero-art.held > img { transition-duration: .2s }
+    .button:active { transform: scale(.97); transition-duration: .1s }
+  }
 }
 @property --pop { syntax: "<number>"; inherits: false; initial-value: 1 }
 @media print { .pointer-glow,.click-dots,.card .project-visual::before { display: none } }

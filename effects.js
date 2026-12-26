@@ -1,11 +1,12 @@
 // Pointer effects: a faint light trails the mouse, pictures lean towards it, the
 // lines on the portrait bend to it, and a click sends out a small ring of dots.
-// Nothing here changes the layout, and the page reads the same without this file.
-// Phones skip all of it, to stay fast.
+// On a touch screen the same things answer a finger instead. Nothing runs while a
+// phone scrolls. Nothing here changes the layout, and the page reads the same without it.
 (() => {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const canHover = matchMedia('(hover: hover) and (pointer: fine)');
-  if (!canHover.matches) return;
+  const touch = !canHover.matches;
+  let calm = false; // Set when a phone turns out to be too slow for the lines.
   const mouse = event => event.pointerType === 'mouse' && canHover.matches && !reduced.matches;
 
   // One loop eases every moving part towards its target, then stops.
@@ -81,23 +82,86 @@
     }, { passive: true });
     area.addEventListener('pointerleave', () => { if (part.x || part.y || moving.has(part)) move(part, 0, 0); });
   };
+
+  // A finger lifts a picture and leans it, and it settles back on release. style.css
+  // turns each change into a transition, so there is no work per frame. The short wait
+  // tells a press from the start of a scroll, which leaves the picture alone.
+  const press = (area, picture, turn, lift, follow = () => {}) => {
+    let finger = null, held = false, wait = 0;
+    const hold = () => {
+      const box = area.getBoundingClientRect();
+      const x = finger.clientX - box.left, y = finger.clientY - box.top;
+      const side = (at, span) => turn * Math.max(-1, Math.min(1, at / span * 2 - 1));
+      held = true;
+      area.classList.add('held');
+      area.style.setProperty('--light-x', x + 'px');
+      area.style.setProperty('--light-y', y + 'px');
+      picture.style.transform = 'perspective(700px) rotateX(' + (-side(y, box.height)).toFixed(2) +
+        'deg) rotateY(' + side(x, box.width).toFixed(2) + 'deg) scale(' + lift + ')';
+      follow(finger);
+    };
+    const release = () => {
+      clearTimeout(wait);
+      finger = null;
+      if (!held) return;
+      held = false;
+      area.classList.remove('held');
+      picture.style.transform = '';
+      follow(null);
+    };
+    area.addEventListener('pointerdown', event => {
+      if (event.pointerType === 'mouse' || !event.isPrimary || reduced.matches || calm) return;
+      clearTimeout(wait);
+      finger = event;
+      wait = setTimeout(hold, 80);
+    }, { passive: true });
+    area.addEventListener('pointermove', event => {
+      if (!finger || !event.isPrimary) return;
+      finger = event;
+      if (held) hold();
+    }, { passive: true });
+    area.addEventListener('pointerup', () => {
+      if (!finger) return;
+      if (!held) hold(); // A quick tap still gets its answer.
+      clearTimeout(wait);
+      wait = setTimeout(release, 150);
+    });
+    area.addEventListener('pointercancel', release);
+  };
+  // On a phone each chart also pops up once, as it comes into view.
+  const arrival = touch && 'IntersectionObserver' in window && new IntersectionObserver(entries => {
+    for (const { isIntersecting, target, boundingClientRect } of entries) {
+      if (!isIntersecting) continue;
+      arrival.unobserve(target);
+      if (boundingClientRect.top < 0 || reduced.matches || calm) continue;
+      target.animate([
+        { transform: 'perspective(700px) translateY(18px) rotateX(12deg) scale(.9)' },
+        { transform: 'perspective(700px) translateY(0) rotateX(0deg) scale(1)' }
+      ], { duration: 620, delay: 110, easing: 'cubic-bezier(.2,.8,.17,1)', fill: 'backwards' });
+    }
+  }, { rootMargin: '0px 0px 24px 0px' });
   for (const card of document.querySelectorAll('.card')) {
     const chart = card.querySelector('.project-visual');
-    if (chart) lean(card, chart, 2.2, 3);
+    if (!chart) continue;
+    if (!touch) lean(card, chart, 2.2, 3);
+    else {
+      press(card, chart, 5, 1.04);
+      if (arrival) arrival.observe(chart);
+    }
   }
 
   // The portrait leans too. The photo is only moved, never redrawn. The lines in front
   // of it behave like a live chart: they bend to the mouse, one after another, and mark
   // the point below it. At rest the canvas matches the lines drawn by style.css.
   const portrait = art => {
-    lean(art.closest('.hero') || art, art, 2, 2.8);
+    if (!touch) lean(art.closest('.hero') || art, art, 2, 2.8);
     const box = art.querySelector('.contours');
     if (!box) return;
     const lines = Array.from(box.children, (_, i) => ({ i, x: 0, y: 0, rise: 0 }));
     const aim = { x: 0, y: 0, on: false };
     const tilt = -16 * Math.PI / 180, cos = Math.cos(tilt), sin = Math.sin(tilt);
     const passTime = 1900;
-    let layer, brush, wide = 0, high = 0, playing = 0, before = 0, pass = 0;
+    let layer, brush, wide = 0, high = 0, playing = 0, before = 0, pass = 0, frames = 0, late = 0;
 
     const open = () => {
       if (layer) return;
@@ -110,6 +174,7 @@
       layer.height = high * scale;
       brush = layer.getContext('2d');
       brush.scale(scale, scale);
+      for (const line of lines) line.points = curve(line);
       box.append(layer);
       box.classList.add('live');
     };
@@ -132,10 +197,12 @@
         const x = a * Math.cos(turn), y = b * Math.sin(turn);
         points.push([middleX + x * cos - y * sin, middleY + x * sin + y * cos]);
       }
-      return points;
+      return points.filter(([x]) => x > -20 && x < wide + 20);
     };
     const paint = now => {
       const gone = Math.min(now - before, 50);
+      frames++;
+      if (now - before > 40) late++;
       before = now;
       const passed = pass ? (now - pass) / passTime : 1;
       if (passed >= 1) pass = 0;
@@ -155,7 +222,7 @@
         const bend = y => Math.max(-26, Math.min(34, (y - line.y) * 0.3)) * line.rise;
         brush.beginPath();
         let mark = null, last = null;
-        for (const [x, y] of curve(line)) {
+        for (const [x, y] of line.points) {
           const near = Math.exp(-(((x - line.x) / (wide * 0.15)) ** 2));
           const bent = y - bend(y) * near;
           brush.lineTo(x, bent);
@@ -174,7 +241,10 @@
         }
       }
       playing = busy ? requestAnimationFrame(paint) : 0;
-      if (!busy && !aim.on) close(); // Hand back to the plain lines.
+      if (busy || aim.on) return;
+      close(); // Hand back to the plain lines.
+      if (touch && frames > 30 && late > frames / 3) calm = true;
+      frames = late = 0;
     };
     const play = () => {
       open();
@@ -183,61 +253,82 @@
       playing = requestAnimationFrame(paint);
     };
     const wave = () => {
-      if (reduced.matches || pass) return;
+      if (reduced.matches || calm || pass) return;
       pass = performance.now();
       play();
     };
 
-    art.addEventListener('pointermove', event => {
-      if (!mouse(event)) return;
+    const bendTo = event => {
       const place = box.getBoundingClientRect();
       aim.x = event.clientX - place.left;
       aim.y = event.clientY - place.top;
       aim.on = true;
       play();
-    }, { passive: true });
-    art.addEventListener('pointerleave', () => { if (aim.on) { aim.on = false; play(); } });
+    };
+    const letGo = () => { if (aim.on) { aim.on = false; play(); } };
+    if (touch) {
+      press(art, art.querySelector('img'), 5, 1.03, event => event ? bendTo(event) : letGo());
+      addEventListener('scroll', () => { pass = 0; }, { passive: true }); // The wave gives way to a scroll.
+    } else {
+      art.addEventListener('pointermove', event => { if (mouse(event)) bendTo(event); }, { passive: true });
+      art.addEventListener('pointerleave', letGo);
+    }
     art.addEventListener('click', wave);
     addEventListener('resize', () => { aim.on = false; close(); });
 
     // One wave runs through the lines once the visitor is here and the portrait is in view.
+    // A phone has no pointer to wait for, so there it follows the opening animation.
     const signs = ['pointermove', 'scroll', 'keydown'];
-    let seen = false, here = false;
+    let seen = false, here = false, soon = 0;
     const first = () => {
-      if (!seen || !here) return;
-      watcher.disconnect();
-      for (const sign of signs) removeEventListener(sign, arrive);
-      setTimeout(wave, 900);
+      if (!seen || !here || soon) return;
+      soon = setTimeout(() => {
+        soon = 0;
+        if (!seen) return; // Scrolled past already. It waits for the next time.
+        watcher.disconnect();
+        for (const sign of signs) removeEventListener(sign, arrive);
+        wave();
+      }, touch ? 1500 : 900);
     };
     const arrive = () => { here = true; first(); };
     const watcher = new IntersectionObserver(entries => { seen = entries.at(-1).isIntersecting; first(); }, { threshold: 0.35 });
     watcher.observe(box);
-    for (const sign of signs) addEventListener(sign, arrive, { passive: true });
+    if (!touch) for (const sign of signs) addEventListener(sign, arrive, { passive: true });
+    else if (document.readyState === 'complete') arrive();
+    else addEventListener('load', arrive, { once: true });
   };
   document.querySelectorAll('.hero-art').forEach(portrait);
 
-  // A click: eight dots ease outwards and fade.
-  const life = 460;
-  let canvas, pen, rings = [], drawing = 0;
-  const fit = () => {
+  // A click or tap: eight dots ease outwards and fade. Each ring has its own small
+  // canvas, so the browser never has to redraw the whole screen for it.
+  const life = 460, room = 28;
+  const spare = [];
+  let rings = [], drawing = 0;
+  const makeRing = () => {
+    const canvas = document.createElement('canvas');
+    const pen = canvas.getContext('2d');
+    if (!pen) return null;
     const scale = Math.min(devicePixelRatio || 1, 2);
-    canvas.width = innerWidth * scale;
-    canvas.height = innerHeight * scale;
-    pen.setTransform(scale, 0, 0, scale, 0, 0);
+    canvas.className = 'click-dots';
+    canvas.setAttribute('aria-hidden', 'true');
+    canvas.width = canvas.height = room * 2 * scale;
+    pen.scale(scale, scale);
     pen.fillStyle = '#c5ff78';
+    return { canvas, pen };
   };
+  const drop = ring => { ring.canvas.remove(); spare.push(ring); };
   const draw = now => {
-    pen.clearRect(0, 0, innerWidth, innerHeight);
-    rings = rings.filter(ring => now - ring.start < life);
-    for (const ring of rings) {
-      const time = Math.max(0, now - ring.start) / life;
+    rings = rings.filter(ring => now - ring.start < life || drop(ring));
+    for (const { pen, start, turn } of rings) {
+      const time = Math.max(0, now - start) / life;
       const reach = 5 + 20 * (1 - (1 - time) ** 3);
+      pen.clearRect(0, 0, room * 2, room * 2);
       pen.globalAlpha = 0.8 * (1 - time) ** 1.4;
       pen.beginPath();
       for (let i = 0; i < 8; i++) {
-        const angle = ring.turn + i * Math.PI / 4;
+        const angle = turn + i * Math.PI / 4;
         const far = reach * (i % 2 ? 0.72 : 1);
-        const x = ring.x + Math.cos(angle) * far, y = ring.y + Math.sin(angle) * far;
+        const x = room + Math.cos(angle) * far, y = room + Math.sin(angle) * far;
         const size = (i % 2 ? 1.4 : 2.1) * (1 - time * 0.5);
         pen.moveTo(x + size, y);
         pen.arc(x, y, size, 0, Math.PI * 2);
@@ -245,27 +336,32 @@
       pen.fill();
     }
     drawing = rings.length ? requestAnimationFrame(draw) : 0;
-    if (!drawing) canvas.remove(); // Leave no full-screen layer behind between clicks.
   };
   const ring = (x, y) => {
-    if (!canvas) {
-      canvas = document.createElement('canvas');
-      canvas.className = 'click-dots';
-      canvas.setAttribute('aria-hidden', 'true');
-      pen = canvas.getContext('2d');
-    }
-    if (!pen) return;
-    if (!canvas.isConnected) {
-      fit();
-      document.body.append(canvas);
-    }
-    rings.push({ x, y, start: performance.now(), turn: Math.random() * Math.PI / 4 });
-    if (rings.length > 12) rings.shift();
+    if (rings.length > 11) drop(rings.shift());
+    const next = spare.pop() || makeRing();
+    if (!next) return;
+    next.pen.clearRect(0, 0, room * 2, room * 2);
+    next.canvas.style.transform = `translate(${x - room}px,${y - room}px)`;
+    next.start = performance.now();
+    next.turn = Math.random() * Math.PI / 4;
+    document.body.append(next.canvas);
+    rings.push(next);
     if (!drawing) drawing = requestAnimationFrame(draw);
   };
+  let tap = null;
   document.addEventListener('pointerdown', event => {
-    if (!mouse(event) || event.button || event.target.closest?.('input, select, textarea, dialog')) return;
-    ring(event.clientX, event.clientY);
+    tap = null;
+    if (!event.isPrimary || event.button || reduced.matches || calm ||
+        event.target.closest?.('input, select, textarea, dialog')) return;
+    if (event.pointerType === 'mouse') ring(event.clientX, event.clientY);
+    else tap = event;
   }, { passive: true });
-  addEventListener('resize', () => { if (canvas?.isConnected) fit(); });
+  // A finger sends out dots only on a tap, never on a scroll or a long press.
+  document.addEventListener('pointerup', event => {
+    if (tap && event.isPrimary && event.timeStamp - tap.timeStamp < 450 &&
+        Math.hypot(event.clientX - tap.clientX, event.clientY - tap.clientY) < 10) ring(event.clientX, event.clientY);
+    tap = null;
+  }, { passive: true });
+  document.addEventListener('pointercancel', () => { tap = null; });
 })();
