@@ -132,7 +132,8 @@ dd { margin: 0; color: var(--muted) }
 .about h2,.reading-list strong { overflow-wrap: anywhere }
 .about+.about { border-top: 0 }
 .about h2+p,.about h2+a,.about h2+nav { margin-top: 1rem }
-.experience-list { border-left: 1px solid var(--line); margin: 0 0 0 .3rem; padding-left: 1.35rem }
+.experience-list { position: relative; border-left: 1px solid transparent; margin: 0 0 0 .3rem; padding-left: 1.35rem }
+.experience-list::before { content: ""; position: absolute; inset: 0 auto 0 -1px; width: 1px; background: var(--line); transform-origin: top }
 .experience-list>div { position: relative; padding: .85rem 0 1.3rem; border: 0 }
 .experience-list>div::before { content: ""; position: absolute; left: -1.62rem; top: 1.4rem; width: .46rem; height: .46rem; border-radius: 50%; background: var(--accent) }
 .experience-list dd { margin-top: .35rem }
@@ -263,7 +264,7 @@ html:has(#lecture-viewer[open]) { overflow: hidden }
 @media screen and (prefers-reduced-motion: no-preference) {
   .lecture-photo img { transition: transform .6s var(--glide) }
   @media (hover: hover) and (pointer: fine) { .lecture-photo:hover img { transform: scale(1.035) } }
-  #lecture-viewer[open],.viewer-stage img { animation: menu-in .25s ease-out }
+  .viewer-stage img { animation: menu-in .25s ease-out }
 }
 .credential-group { border-bottom: 1px solid var(--line); padding: 0 .15rem }
 .credential-group:first-child { border-top: 1px solid var(--line) }
@@ -384,7 +385,7 @@ html:has(#lecture-viewer[open]) { overflow: hidden }
       pointer-events: none; transform-origin: left; animation: grow-line auto linear both; animation-timeline: scroll(root block)
     }
   }
-  .credential-group[open] ul { animation: menu-in .35s var(--glide) }
+  @supports not selector(::details-content) { .credential-group[open] ul { animation: menu-in .35s var(--glide) } }
   .button,.card,.profile-icons a,.case-link::after { transition: transform .3s var(--glide),border-color .25s,background-color .25s }
   .card:focus-within .case-link::after { transform: translateX(.28rem) rotate(45deg) }
   @keyframes headline-in {
@@ -407,7 +408,9 @@ html:has(#lecture-viewer[open]) { overflow: hidden }
   .card:hover { transform: translateY(-5px) }
   .button:hover,.profile-icons a:hover { transform: translateY(-2px) }
   .card:hover .case-link::after { transform: translateX(.28em) rotate(45deg) }
-  .button:active { transform: translateY(0) }
+  .button:active { transform: scale(.97); transition-duration: .1s }
+  .student-image img,.summit-photo img { transition: transform .6s var(--glide) }
+  :is(.student-image,.summit-photo):hover img { transform: scale(1.035) }
 }
 /* The chart stays visible with scripting disabled. */
 .detail pre { max-width: 65ch; font: .95rem/1.55 ui-monospace,Consolas,monospace; padding: 1rem; overflow-x: auto; background: var(--panel); border-left: .2rem solid var(--accent); border-radius: .25rem; white-space: pre-wrap; overflow-wrap: anywhere }
@@ -470,7 +473,7 @@ html:has(#project-viewer[open]) { overflow: hidden }
   #project-viewer .viewer-source { font-size: .84rem }
 }
 @media(prefers-reduced-motion: no-preference) {
-  #project-viewer[open],.chart-stage img { animation: menu-in .24s ease-out }
+  .chart-stage img { animation: menu-in .24s ease-out }
 }
 @media print {
   .expand-visual { display: none !important }
@@ -623,7 +626,7 @@ html:has(#project-viewer[open]) { overflow: hidden }
 .focus-link > span:not(.minor) { color: var(--muted) }
 #skills .evidence { display: grid; align-items: center; grid-template-columns: 3rem minmax(0,1fr) 3.5rem; gap: .75rem; font-size: .96rem }
 #skills .bar { height: .53rem; border-radius: 1rem; background: #324432 }
-#skills .bar i { display: block; height: 100%; background: #98d8d2; border-radius: inherit }
+#skills .bar i { display: block; transform-origin: left; height: 100%; background: #98d8d2; border-radius: inherit }
 #skills .evidence:last-child i { background: var(--accent) }
 #skills .evidence b { color: var(--ink); font-weight: 600; text-align: right }
 @media (min-width:55rem) {
@@ -710,6 +713,35 @@ html:has(#project-viewer[open]) { overflow: hidden }
 }
 @property --pop { syntax: "<number>"; inherits: false; initial-value: 1 }
 @media print { .pointer-glow,.click-dots,.card .project-visual::before { display: none } }
+
+/* Movement between states and pages. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  :root { interpolate-size: allow-keywords }
+  .main-nav a[aria-current]:not(.resume-link)::after { transform: scaleX(1) }
+  /* Lists open to their own height, so what follows slides down instead of jumping. */
+  :is(.credential-group,.lecture-links)::details-content {
+    height: 0; opacity: 0; overflow: clip;
+    transition: height .28s var(--glide),opacity .2s,content-visibility .28s allow-discrete
+  }
+  :is(.credential-group,.lecture-links)[open]::details-content { height: auto; opacity: 1 }
+  /* The viewers open from the picture (motion.js) and step back as they close. */
+  :is(#project-viewer,#lecture-viewer) {
+    opacity: 0; scale: .97;
+    transition: opacity .18s,scale .18s var(--glide),overlay .18s allow-discrete,display .18s allow-discrete
+  }
+  :is(#project-viewer,#lecture-viewer)[open] { opacity: 1; scale: 1 }
+  :is(#project-viewer,#lecture-viewer)::backdrop { opacity: 0; transition: opacity .2s,overlay .2s allow-discrete,display .2s allow-discrete }
+  :is(#project-viewer,#lecture-viewer)[open]::backdrop { opacity: 1 }
+  @starting-style { :is(#project-viewer,#lecture-viewer)[open]::backdrop { opacity: 0 } }
+  /* From page to page the header stays put, the page fades and a chart travels to its study. */
+  @view-transition { navigation: auto }
+  .contact-strip { view-transition-name: strip }
+  .site-header { view-transition-name: header }
+  .detail .project-visual:not(.project-visual ~ .project-visual) img { view-transition-name: chart }
+  ::view-transition-group(*) { animation-duration: .38s; animation-timing-function: cubic-bezier(.32,.72,0,1) }
+  ::view-transition-old(root) { animation-duration: .14s }
+  ::view-transition-new(root) { animation-duration: .26s }
+}
 
 /* Phones. The photo and name share the first screen, centred. */
 @media screen and (max-width: 41.99rem) {

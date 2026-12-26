@@ -46,6 +46,7 @@
       e.preventDefault();
       showPhoto(photos.indexOf(link));
       dialog.showModal();
+      window.growFrom?.(dialog, link, e);
     });
   });
   prev.addEventListener('click', () => showPhoto(index - 1));
@@ -68,5 +69,4 @@
     const r = dialog.getBoundingClientRect();
     if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close();
   });
-  dialog.addEventListener('close', () => stage.replaceChildren());
 })();
