@@ -7,6 +7,7 @@
 - Teaching: 1,560+ learners trained and 25+ guest sessions at colleges.
 - Education: B.Sc. Physical Sciences with Computer Science, Keshav Mahavidyalaya, University of Delhi. Coursework from 2021 to 2024, degree completed in 2025.
 - Credentials: SQL (Advanced) from HackerRank, Data Analytics Essentials from Cisco, Data Analysis with Python from IBM, Python for Everybody Specialization from the University of Michigan.
+- Arjun Analyst is not a stock market analyst and does not offer stock market or trading advice.
 - Open to Data Analyst and BI roles: remote, hybrid or Delhi NCR.
 - The six case studies use practice or synthetic data. Company names describe the scenario only; they are not clients or employers.
 
