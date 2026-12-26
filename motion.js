@@ -3,6 +3,8 @@
   if (!('IntersectionObserver' in window) || !Element.prototype.animate) return;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const compact = matchMedia('(max-width: 50rem), (pointer: coarse)');
+  // On a touch screen effects.js pops up the chart in each project card. One movement is enough.
+  const popped = matchMedia('(hover: hover) and (pointer: fine)').matches ? null : '.cards > .card';
   const targets = document.querySelectorAll([
     '.section-title', '.card', '.about h2', '.about > div:nth-child(2) > p', '.about dl > div',
     ':is(#skills, #education, #credentials, #insights) > div:first-child > p:not(.eyebrow)',
@@ -55,7 +57,7 @@
     if (!reduced.matches) {
       for (const el of targets) {
         // A figure within a featured project should move with its parent, never twice.
-        if (!consumed.has(el) && !el.parentElement?.closest('.student-card, .summit-feature')) {
+        if (!consumed.has(el) && !(popped && el.matches(popped)) && !el.parentElement?.closest('.student-card, .summit-feature')) {
           observer.observe(el);
         }
       }
