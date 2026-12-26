@@ -50,7 +50,7 @@
     open.setAttribute('aria-label', 'Enlarge ' + figure.dataset.title);
     open.setAttribute('aria-haspopup', 'dialog');
     open.innerHTML = '<span aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5M20 15v5h-5"/></svg></span> Enlarge';
-    open.addEventListener('click', () => { reveal(i); viewer.showModal(); });
+    open.addEventListener('click', event => { reveal(i); viewer.showModal(); window.growFrom?.(viewer, figure, event); });
     figure.append(open);
   });
   arrows.firstElementChild.onclick = () => reveal(current - 1);
@@ -70,5 +70,4 @@
     const r = viewer.getBoundingClientRect();
     if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) viewer.close();
   });
-  viewer.addEventListener('close', () => stage.replaceChildren());
 })();
