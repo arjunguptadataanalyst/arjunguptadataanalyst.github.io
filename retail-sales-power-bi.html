@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Superstore Power BI Sales Dashboard | Arjun Gupta, Data Analyst</title>
-<meta name="description" content="Superstore Power BI sales dashboard by data analyst Arjun Gupta: 1.57M sales and 175.3K profit across 5,901 orders, regions and ship modes.">
+<meta name="description" content="Superstore Power BI sales dashboard by data analyst Arjun Gupta: DAX profit margin measures, category results, and the dataset and .pbix file.">
 <meta name="author" content="Arjun Gupta">
 <meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html">
@@ -22,7 +22,7 @@
 <meta property="og:site_name" content="Arjun Analyst">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Superstore Power BI Sales Dashboard | Arjun Gupta, Data Analyst">
-<meta property="og:description" content="Superstore Power BI sales dashboard by data analyst Arjun Gupta: 1.57M sales and 175.3K profit across 5,901 orders, regions and ship modes.">
+<meta property="og:description" content="Superstore Power BI sales dashboard by data analyst Arjun Gupta: DAX profit margin measures, category results, and the dataset and .pbix file.">
 <meta property="og:url" content="https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html">
 <meta property="og:image" content="https://arjunguptadataanalyst.github.io/superstore-power-bi-sales-dashboard.png">
 <meta property="og:image:type" content="image/png">
@@ -30,7 +30,7 @@
 <meta property="og:image:height" content="827">
 <meta property="og:image:alt" content="Superstore Power BI dashboard showing 1.57M in sales, 175.3K in profit, regional filters and a map of sales and profit across the United States.">
 <meta name="twitter:title" content="Superstore Power BI Sales Dashboard | Arjun Gupta, Data Analyst">
-<meta name="twitter:description" content="Superstore Power BI sales dashboard by data analyst Arjun Gupta: 1.57M sales and 175.3K profit across 5,901 orders, regions and ship modes.">
+<meta name="twitter:description" content="Superstore Power BI sales dashboard by data analyst Arjun Gupta: DAX profit margin measures, category results, and the dataset and .pbix file.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://arjunguptadataanalyst.github.io/superstore-power-bi-sales-dashboard.png">
 <meta name="twitter:image:alt" content="Superstore Power BI dashboard showing 1.57M in sales, 175.3K in profit, regional filters and a map of sales and profit across the United States.">
@@ -43,7 +43,7 @@
       "headline": "Superstore sales dashboard in Power BI",
       "url": "https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html",
       "mainEntityOfPage": "https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html",
-      "description": "Superstore Power BI sales dashboard by data analyst Arjun Gupta: 1.57M sales and 175.3K profit across 5,901 orders, regions and ship modes.",
+      "description": "Superstore Power BI sales dashboard by data analyst Arjun Gupta: DAX profit margin measures, category results, and the dataset and .pbix file.",
       "author": {
         "@type": "Person",
         "name": "Arjun Gupta",
@@ -59,7 +59,7 @@
       },
       "@id": "https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html#article",
       "datePublished": "2026-12-10T15:37:21+05:30",
-      "dateModified": "2026-12-16T11:35:34+05:30",
+      "dateModified": "2026-12-30T18:45:00+05:30",
       "inLanguage": "en",
       "image": [
         {
@@ -103,7 +103,10 @@
       ],
       "citation": [
         "https://github.com/arjunguptadataanalyst/superstore-power-bi",
-        "https://www.kaggle.com/datasets/arjunguptadatanalyst/superstore-sales-power-bi-dashboard-2019-2020"
+        "https://www.kaggle.com/datasets/arjunguptadatanalyst/superstore-sales-power-bi-dashboard-2019-2020",
+        "https://arjunguptadataanalyst.medium.com/power-bi-case-study-with-solution-superstore-sales-vs-profit-margin-2f1149f62aa4",
+        "https://dev.to/arjunguptadataanalyst/power-bi-case-study-with-solution-superstore-sales-vs-profit-margin-4jok",
+        "https://arjunanalyst.hashnode.dev/power-bi-case-study-with-solution-superstore-sales-vs-profit-margin"
       ],
       "about": {
         "@type": "CreativeWork",
@@ -184,6 +187,15 @@
 <h2>Which categories convert sales into profit?</h2>
 <p>Technology earned 19.2 per 100 in sales, compared with 11.6 for Office Supplies and 2.2 for Furniture. I calculated each margin by dividing total category profit by total category sales.</p>
 <p>Filtering to Central showed why the regional view matters. Furniture recorded a loss of 1,534.79 on sales of 105,505.45 there. It earned a profit in the other three regions.</p>
+<p>Two states caused that loss. Furniture lost 6,564.99 in Texas and 5,448.74 in Illinois. The other ten Central states made a combined profit of 10,478.94.</p>
+</section>
+<section>
+<h2>How do you calculate profit margin in DAX?</h2>
+<p>My <a href="https://github.com/arjunguptadataanalyst/superstore-power-bi">Power BI project on GitHub</a> uses three measures.</p>
+<pre><code>Net sales = SUM ( SuperStore_Sales_Dataset[Sales] )
+Total profit = SUM ( SuperStore_Sales_Dataset[Profit] )
+Profit margin = DIVIDE ( [Total profit], [Net sales] )</code></pre>
+<p>The margin divides total profit by total sales, so it recalculates for any category, region or state you select. Averaging the margin of each order line gives a different answer. For Technology, that average is 16.5% instead of 19.2%.</p>
 </section>
 <section>
 <h2>Building the Power BI report</h2>
@@ -194,6 +206,7 @@
 <section>
 <h2>About the data</h2>
 <p>The saved report uses a 2019–2020 sample of 5,901 orders, as the dashboard’s Orders card shows. The separate Excel comparison workbook has 9,994 lines from 2016–2019 and different fields. I kept those totals separate. For an example of discount analysis, see my <a href="/bonkers-corner-excel.html">Black Friday margin study</a>.</p>
+<p>I also published this study as a short article on <a href="https://arjunguptadataanalyst.medium.com/power-bi-case-study-with-solution-superstore-sales-vs-profit-margin-2f1149f62aa4" aria-label="Medium article on the Superstore Power BI case study">Medium</a>, <a href="https://dev.to/arjunguptadataanalyst/power-bi-case-study-with-solution-superstore-sales-vs-profit-margin-4jok" aria-label="dev.to article on the Superstore Power BI case study">dev.to</a> and <a href="https://arjunanalyst.hashnode.dev/power-bi-case-study-with-solution-superstore-sales-vs-profit-margin" aria-label="Hashnode article on the Superstore Power BI case study">Hashnode</a>.</p>
 </section>
 </article>
 <nav class="next-study" aria-label="Case study navigation"><a href="/#work">All projects</a><a href="/online-bookstore-sql.html">Next study · Online Bookstore</a></nav>
