@@ -1,0 +1,1001 @@
+CustomerKey,RegistrationDate,Gender,Age,CustomerSegment,KYCLevel,State,City,Pincode,WalletEnabled,PostpaidEligible,RiskBucket,LifetimeSpend
+CUSZHEDZTUB,2024-04-26,Female,39,Retail,Minimum,Gujarat,Ahmedabad,498382,Yes,No,Medium,302061.15
+CUST9NT4V5U,2025-07-15,Male,28,Premium,Minimum,Delhi,Dwarka,584714,No,No,High,344236.9
+CUS42HBLJG8,2025-02-27,Male,26,Student,Minimum,Maharashtra,Nagpur,892495,Yes,Yes,Low,313909.3
+CUSCN9S95AZ,2025-12-02,Female,50,Premium,Minimum,Gujarat,Surat,492077,Yes,Yes,High,162415.95
+CUS64KB68CR,2025-04-07,Female,60,Business,Full,Delhi,New Delhi,642717,No,Yes,Low,112736.32
+CUSTUAYBCBL,2025-11-24,Female,64,Retail,Pending,Karnataka,Bengaluru,785197,Yes,Yes,Medium,364242.69
+CUSGQPJH7Q5,2024-10-14,Female,47,Business,Full,Delhi,New Delhi,830429,No,Yes,Low,148705.56
+CUSBLBR7SBS,2025-10-08,Female,63,Business,Minimum,Delhi,Dwarka,378517,No,Yes,High,322927.64
+CUSAVUDTSEM,2024-06-14,Male,24,Premium,Full,Tamil Nadu,Coimbatore,395442,Yes,No,Low,343904.82
+CUS65CPJA2W,2024-12-14,Female,20,Business,Minimum,Karnataka,Mysuru,815198,Yes,Yes,Medium,390168.06
+CUS5936AZL7,2024-11-29,Male,60,Premium,Full,Tamil Nadu,Chennai,444207,No,Yes,Medium,175897.49
+CUS9T8D9F8J,2026-02-25,Male,22,Business,Pending,Uttar Pradesh,Noida,429164,Yes,No,High,154987.69
+CUSYTGXNZFU,2025-05-18,Male,60,Business,Minimum,Tamil Nadu,Coimbatore,958179,Yes,No,Low,403378.17
+CUSHR5CPWGY,2024-05-18,Male,47,Business,Full,Maharashtra,Mumbai,742412,No,No,Low,371955.89
+CUS24J2RHQY,2024-12-22,Female,55,Retail,Pending,Tamil Nadu,Coimbatore,498858,No,Yes,Medium,149657.02
+CUSZTVHHPAL,2025-10-04,Male,38,Premium,Full,Tamil Nadu,Coimbatore,442722,No,No,Medium,376128.91
+CUSRZB8HC8B,2024-06-23,Male,28,Business,Minimum,Tamil Nadu,Coimbatore,706794,Yes,No,High,338834.97
+CUSCYWD25VD,2024-10-21,Male,64,Business,Pending,Tamil Nadu,Coimbatore,947458,No,No,Medium,412954.43
+CUS54C6HQVN,2025-02-25,Female,33,Student,Pending,Uttar Pradesh,Noida,846420,No,No,Low,46980.15
+CUSHXMTM9TM,2026-03-10,Female,30,Business,Minimum,Maharashtra,Pune,478411,Yes,No,Low,354155.23
+CUS9TYE5R5U,2024-05-17,Female,33,Retail,Pending,Maharashtra,Pune,901577,No,Yes,High,190498.82
+CUS9KVVZ8GG,2025-11-24,Female,58,Premium,Full,Tamil Nadu,Coimbatore,220351,Yes,Yes,Medium,413402.26
+CUS3V47QQKN,2024-09-17,Female,29,Student,Pending,Delhi,New Delhi,783157,No,No,Low,498474.26
+CUSRPLDFPRX,2024-07-03,Female,49,Student,Minimum,Tamil Nadu,Coimbatore,313446,No,Yes,Medium,219338.99
+CUSAW3YKAPH,2024-08-03,Male,50,Premium,Minimum,Gujarat,Surat,389666,No,No,High,133952.75
+CUS4UX5QRL2,2025-01-31,Male,20,Premium,Pending,Delhi,Rohini,718849,No,Yes,Medium,50305.99
+CUSPWER9LYW,2024-08-26,Male,24,Retail,Full,Tamil Nadu,Chennai,274446,No,Yes,Low,162525.15
+CUSMESU3FC5,2025-04-03,Female,37,Student,Pending,Delhi,Rohini,362246,No,No,Low,499687.1
+CUSNMKYA4NA,2024-11-29,Male,58,Retail,Full,Tamil Nadu,Chennai,926918,No,Yes,High,182748.19
+CUSLPG36MSJ,2025-01-28,Female,53,Business,Minimum,Maharashtra,Mumbai,929090,No,Yes,Medium,268517.87
+CUSZJNWMXRV,2026-02-18,Male,26,Student,Full,Tamil Nadu,Coimbatore,489033,No,Yes,Medium,327633.49
+CUSBMQ85DXT,2025-01-12,Male,31,Retail,Pending,Tamil Nadu,Coimbatore,317220,Yes,Yes,Medium,387297.1
+CUS5EEJFXAA,2025-01-09,Male,60,Business,Full,Uttar Pradesh,Lucknow,774591,Yes,Yes,Medium,423725.62
+CUSYQ6LEEVU,2025-08-16,Male,47,Student,Full,Tamil Nadu,Chennai,865054,Yes,No,Medium,156605.52
+CUSXRCCPZME,2024-09-04,Male,48,Premium,Minimum,Karnataka,Mysuru,467121,No,Yes,Medium,287262.95
+CUS74JFYKLA,2025-12-15,Male,27,Premium,Pending,Tamil Nadu,Chennai,152179,Yes,No,Medium,331138.38
+CUSJ2DPKXRX,2025-05-30,Male,60,Business,Minimum,Tamil Nadu,Coimbatore,516359,Yes,No,Low,230147.25
+CUSPNWKN8F8,2025-11-11,Male,30,Business,Full,Delhi,Rohini,862712,Yes,Yes,Low,73648.89
+CUSE2C8WQUU,2025-12-08,Male,46,Retail,Minimum,Maharashtra,Mumbai,486649,No,Yes,High,432192.89
+CUSSQT36Q3W,2025-11-30,Male,36,Student,Full,Delhi,Dwarka,912085,No,Yes,High,323829.03
+CUSTNJ58VEC,2024-07-06,Male,45,Business,Minimum,Delhi,Rohini,480211,No,Yes,Low,171195.31
+CUS9EK3STZS,2024-11-18,Female,65,Student,Minimum,Tamil Nadu,Chennai,659951,Yes,No,Medium,452035.18
+CUS89QKNS84,2026-02-24,Male,23,Premium,Full,Maharashtra,Pune,466566,Yes,No,Low,198528.76
+CUS9MA74W3E,2025-05-01,Male,33,Business,Minimum,Karnataka,Bengaluru,150068,Yes,No,High,397052.6
+CUS4RTWUYKA,2024-07-23,Female,34,Retail,Full,Tamil Nadu,Chennai,926823,Yes,No,Low,366604.04
+CUSZLBT4F2Q,2025-11-17,Female,59,Premium,Full,Gujarat,Ahmedabad,474314,Yes,No,Medium,62675.27
+CUSZ6N9RR7S,2025-05-15,Female,64,Business,Pending,Karnataka,Mysuru,556068,No,Yes,Low,335756.35
+CUS3X8EV3BC,2025-09-08,Male,19,Premium,Full,Tamil Nadu,Coimbatore,642895,No,Yes,Medium,387594.76
+CUS9K7RD5Q6,2024-11-06,Female,25,Premium,Minimum,Gujarat,Surat,348235,No,Yes,Medium,277233.71
+CUSE6CNYRPP,2025-10-17,Male,51,Premium,Full,Karnataka,Mysuru,272655,Yes,No,High,113122.41
+CUSJWTEKTSF,2024-06-20,Female,19,Student,Pending,Uttar Pradesh,Noida,672079,No,No,Medium,122816.52
+CUSQYFPQLE5,2025-01-30,Female,28,Business,Pending,Gujarat,Surat,856157,No,Yes,Low,249383.64
+CUS6RCNQHUB,2025-08-24,Male,36,Retail,Full,Uttar Pradesh,Noida,628750,No,No,High,340359.12
+CUSN3L82GSS,2024-07-09,Female,50,Student,Pending,Delhi,New Delhi,690268,No,No,Low,184494.73
+CUSU3ZYAR83,2025-06-01,Male,44,Premium,Full,Gujarat,Ahmedabad,824042,Yes,No,High,387598.66
+CUSEGLXSLF7,2026-03-24,Female,62,Student,Full,Tamil Nadu,Chennai,603110,No,No,Medium,61376.12
+CUS483KKYMQ,2025-05-10,Male,39,Student,Minimum,Gujarat,Surat,814281,Yes,Yes,High,488966.4
+CUS76RG8LW7,2026-01-29,Female,18,Business,Pending,Maharashtra,Pune,732063,Yes,No,Medium,227447.36
+CUS5QGDFQJF,2024-08-16,Female,18,Business,Full,Gujarat,Surat,346961,No,No,Medium,151321.95
+CUSWYBDKNS6,2024-12-24,Female,60,Premium,Minimum,Gujarat,Ahmedabad,813390,Yes,No,High,352031.18
+CUSBTSUELSD,2024-07-24,Male,55,Retail,Minimum,Delhi,Dwarka,544278,No,Yes,High,497064.77
+CUSKFEWZ8M6,2024-05-03,Male,37,Student,Pending,Delhi,Rohini,854024,No,No,Low,124132.26
+CUSG62BXV76,2025-01-08,Female,64,Business,Pending,Karnataka,Bengaluru,726962,No,Yes,Medium,438191.03
+CUSKB867WPR,2025-05-29,Female,53,Student,Full,Gujarat,Ahmedabad,684357,Yes,No,Low,127870.32
+CUS5CZGJXV5,2025-07-05,Female,62,Premium,Full,Karnataka,Bengaluru,350956,No,No,Medium,233392.11
+CUSJSRD9R47,2025-02-10,Female,61,Business,Full,Gujarat,Surat,900441,No,No,Medium,84532.71
+CUSZR7TWBB5,2024-08-22,Female,19,Retail,Pending,Karnataka,Bengaluru,678440,No,Yes,Low,264944.11
+CUSSYP8F7SH,2024-04-18,Male,42,Student,Pending,Karnataka,Mysuru,599127,Yes,Yes,High,86106.1
+CUS3U5DSBG5,2026-01-21,Female,37,Premium,Pending,Tamil Nadu,Coimbatore,352153,No,No,Medium,377926.83
+CUSS9BP4L28,2024-06-20,Male,23,Business,Minimum,Maharashtra,Nagpur,498458,Yes,No,Medium,180669.76
+CUSQ2DCPTSD,2025-02-10,Female,35,Business,Full,Delhi,New Delhi,617077,Yes,Yes,Low,217620.8
+CUS3M8ZRVQE,2025-08-09,Female,43,Business,Full,Tamil Nadu,COIMBATORE,870571,No,Yes,Medium,188339.62
+CUS7G9F2AZ8,2024-07-26,Female,48,Student,Pending,Tamil Nadu,Coimbatore,631221,No,Yes,Medium,350966.33
+CUS2XMWB9XN,2024-07-21,Male,19,Student,Minimum,Uttar Pradesh,Lucknow,409783,No,Yes,Low,415743.21
+CUSKQGRRQYL,2025-03-23,Male,58,Premium,Minimum,Gujarat,Ahmedabad,771590,No,No,Low,368825.49
+CUSPAGJY3U3,2025-11-28,Male,63,Business,Pending,Maharashtra,Pune,718836,Yes,Yes,Medium,59371.9
+CUSMENVUPRT,2024-10-05,Female,49,Student,Pending,Karnataka,Bengaluru,980690,No,No,Low,41793.98
+CUSBHK2U2RS,2025-01-25,Male,40,Retail,Full,Delhi,New Delhi,223088,Yes,Yes,High,294167.99
+CUSV343UTVF,2024-09-17,Male,63,Business,Minimum,Karnataka,Mysuru,898462,No,No,Low,288924.05
+CUSQW6CSJ7M,2025-04-20,Male,38,Business,Full,Karnataka,Mysuru,673896,Yes,No,Medium,447130.25
+CUSW4A7FQ9P,2024-07-11,Male,23,Retail,Minimum,Delhi,New Delhi,323788,No,Yes,Low,297042.91
+CUSALD5YRHC,2024-04-10,Female,58,Premium,Full,Uttar Pradesh,Noida,746002,No,Yes,Low,448348.18
+CUSZMP3HWHV,2025-11-25,Male,25,Premium,Full,Maharashtra,Mumbai,769077,Yes,Yes,Medium,466995.24
+CUSPTFR9CUA,2025-11-04,Male,31,Premium,Pending,Maharashtra,Pune,442622,No,Yes,Medium,349488.6
+CUSH7DVBXXF,2024-05-30,Male,45,Business,Pending,Gujarat,AHMEDABAD,166974,No,Yes,Medium,227871.29
+CUS5FF26XDZ,2025-08-25,Male,64,Business,Full,Karnataka,BENGALURU,966120,Yes,No,Low,251269.45
+CUS398CQK5L,2024-11-15,Male,44,Retail,Minimum, Delhi ,New Delhi,667851,No,Yes,Medium,1230.29
+CUSDSHRB9YC,2025-02-09,Male,34,Business,Full,Gujarat,Surat,834764,No,No,Medium,136341.96
+CUS2UEFQPT8,2024-08-18,Female,21,Business,Full,Delhi,New Delhi,959926,Yes,Yes,Medium,427373.35
+CUSQ3EA49E4,2024-07-06,Female,47,Retail,Minimum,Uttar Pradesh,Lucknow,701761,No,No,Medium,15226.41
+CUSM7JQEVVW,2024-09-24,Female,49,Business,Pending,Gujarat,Surat,626797,No,No,Medium,90318.03
+CUS62B9S299,2024-05-01,Male,38,Business,Pending,Karnataka,Bengaluru,129576,No,Yes,High,474210.07
+CUSRCHHSA7G,2024-09-27,Female,39,Business,Full,Tamil Nadu,Coimbatore,243079,Yes,No,High,480350.72
+CUSYT6VMX4N,2024-09-26,Male,27,Business,Pending,Gujarat,Surat,181586,Yes,No,Medium,84359.76
+CUSW6QJHCJD,2026-02-16,Male,20,Business,Minimum,Delhi,DWARKA,434198,No,Yes,Low,171233.2
+CUST6CVVRA8,2024-06-16,Female,41,Retail,Full,Tamil Nadu,Chennai,191884,No,No,Low,48944.96
+CUSKC5KNRXC,2026-01-14,Female,44,Premium,Pending,Maharashtra,Mumbai,163946,No,No,High,343690.43
+CUSKN5BUSU9,2025-08-01,Female,64,Retail,Minimum,Tamil Nadu,Chennai,506951,No,No,Medium,260084.24
+CUSU3DEUU8D,2025-12-30,Female,39,Premium,Minimum,Delhi,Dwarka,881975,No,No,Medium,10606.33
+CUS45X9HKZ2,2025-01-13,Female,51,Retail,Minimum,Karnataka,Mysuru,302127,Yes,Yes,Low,17018.99
+CUSGMQN7XHR,2026-03-23,Male,59,Premium,Pending,Delhi,Rohini,316773,No,No,High,10516.15
+CUS7WVAJ3K8,2025-07-30,Female,56,Business,Full,Gujarat,Ahmedabad,817659,Yes,No,Low,168473.69
+CUSJY6KE263,2025-01-09,Male,63,Premium,Pending,Karnataka,Mysuru,660605,No,No,High,150447.32
+CUSFDEJ32FX,2025-10-24,Male,30,Retail,Pending,Maharashtra,Nagpur,500209,No,No,Low,435489.15
+CUSL969E5FC,2024-10-23,Female,48,Student,Minimum,Maharashtra,Mumbai,139557,Yes,No,Low,446057.19
+CUSXWHYMENU,2024-04-19,Female,,Premium,Pending,Uttar Pradesh,Lucknow,237579,Yes,Yes,High,252564.46
+CUSWB6JTB9X,2026-03-30,Female,62,Premium,Full, Delhi ,Rohini,971002,Yes,Yes,Medium,57449.27
+CUSV249MPFT,2024-10-21,Female,47,Business,Full,Delhi,Rohini,586830,Yes,Yes,Low,437133.15
+CUSLZD2B5XF,2026-02-23,Male,62,Retail,Minimum,Karnataka,Mysuru,208751,No,No,High,339357.37
+CUS2V56Z6RR,2025-04-24,Male,64,Premium,Full,Maharashtra,Nagpur,462544,No,Yes,High,446084.91
+CUSWF555CRH,2024-04-12,Male,44,Retail,Pending,Uttar Pradesh,Lucknow,675771,Yes,Yes,High,481604.04
+CUSTWQL445L,2025-09-03,Male,28,Student,Minimum,Gujarat,Surat,961760,No,Yes,Medium,305620.46
+CUSG4GL2BWX,2025-05-08,Male,29,Premium,Minimum,Maharashtra,Mumbai,506224,No,No,Medium,489760.63
+CUSNLK3EV6S,2025-01-06,Male,62,Business,Pending,Gujarat,Ahmedabad,221011,No,No,High,285533.78
+CUSZ4K53SAE,2026-02-20,Male,53,Student,Minimum,Gujarat,Surat,635740,No,Yes,Medium,194083.55
+CUSBZG55QHW,2025-10-18,Male,53,Business,Minimum,Gujarat,Surat,268746,No,Yes,Medium,233432.5
+CUS7V2W4K3T,2024-09-05,Female,57,Student,Pending,Maharashtra,Mumbai,963699,Yes,Yes,High,173330.64
+CUS7HB6N3DJ,2025-12-20,Male,31,Premium,Pending,Maharashtra,Nagpur,544815,Yes,Yes,High,414459.96
+CUS4CXAYBCF,2026-01-23,Male,22,Business,Pending,Gujarat,Surat,211291,No,No,High,43709.36
+CUS4AFHZ35K,2025-05-10,Male,65,Business,Minimum,Tamil Nadu,Coimbatore,532699,Yes,Yes,Low,110783.59
+CUSF35579QT,2024-07-27,Female,27,Business,Full,Karnataka,Bengaluru,549112,Yes,Yes,Medium,123464.48
+CUSP4EZ6QMK,2026-01-17,Male,55,Student,Pending,Maharashtra,Nagpur,323095,Yes,No,High,447045.97
+CUS2MH2ZKQS,2026-01-30,Female,20,Premium,Full,Uttar Pradesh,Noida,343007,Yes,No,Medium,117392.33
+CUS7MRQB9LY,2025-09-13,Female,40,Student,Full,Gujarat,Ahmedabad,733561,Yes,Yes,Medium,83220.11
+CUSJEFV4XPL,2026-01-19,Male,29,Student,Pending,Delhi,Dwarka,690982,Yes,No,Low,108688.41
+CUSF4V34FXJ,2025-08-07,Female,56,Retail,Pending,Uttar Pradesh,Noida,627778,Yes,Yes,Medium,329866.61
+CUSWSMBSH33,2026-02-24,Male,,Retail,Pending,Uttar Pradesh,Lucknow,647923,Yes,Yes,Medium,327445.79
+CUSMEWJ5PMJ,2025-05-24,Male,46,Premium,Minimum,Gujarat,Surat,324875,No,No,High,307205.67
+CUSNW34RVCJ,2024-09-12,Female,56,Premium,Pending,Gujarat,Ahmedabad,277715,Yes,No,Low,327682.05
+CUS2MNUSZCC,2025-01-08,Male,39,Retail,Pending,Maharashtra,Mumbai,370211,No,No,Medium,281802.72
+CUSX65RJN3H,2025-07-14,Female,54,Business,Minimum,Maharashtra,Pune,882401,Yes,No,High,100233.44
+CUSGGHVED7X,2024-12-28,Female,54,Premium,Minimum,Gujarat,Ahmedabad,651273,No,No,High,16765.04
+CUS2QDSLAXN,2026-03-04,Female,29,Premium,Pending,Karnataka,Mysuru,819335,Yes,Yes,High,135339.58
+CUS5G3ZRAPE,2025-06-17,Male,39,Business,Full,Maharashtra,Nagpur,477808,No,No,Low,206174.57
+CUSUWF2MXRZ,2025-11-12,Male,59,Business,Pending,Karnataka,Bengaluru,380465,No,No,Medium,390596.53
+CUSF5EHJZZG,2025-05-29,Male,36,Student,Pending,Karnataka,Mysuru,232552,Yes,Yes,Low,18059.91
+CUSQ57TE8TU,2025-08-01,Male,,Premium,Full,Karnataka,Mysuru,400692,No,Yes,High,461083.15
+CUS23V3TG6P,2024-04-10,Female,22,Premium,Minimum,Tamil Nadu,Coimbatore,403662,Yes,No,High,226657.23
+CUSLE9A9KEQ,2024-10-10,Female,22,Student,Minimum,Gujarat,SURAT,301528,No,No,Low,61419.8
+CUS2QZBQ2S9,2025-04-30,Male,33,Student,Full,Gujarat,Ahmedabad,115799,Yes,No,High,60264.97
+CUSUYYE2HRX,2024-05-14,Female,19,Student,Full,Maharashtra,Mumbai,859587,Yes,No,Low,242908.42
+CUSYGFMZJ47,2025-10-08,Male,22,Student,Minimum,Tamil Nadu,Coimbatore,649526,No,Yes,High,141922.98
+CUSDXB8FBDG,2024-07-23,Male,58,Retail,Full,Tamil Nadu,Coimbatore,685126,No,No,High,29620.86
+CUSBCK88DZT,2025-09-24,Male,53,Student,Pending,Uttar Pradesh,Noida,453907,Yes,No,Medium,451291.24
+CUSPW4LHTNT,2025-04-16,Female,62,Business,Pending,Uttar Pradesh,Noida,636107,Yes,Yes,Low,230454.72
+CUSMUH3CN7Z,2024-12-28,Female,45,Student,Minimum,Maharashtra,Mumbai,907812,Yes,Yes,High,388820.6
+CUSSLULYEX9,2025-02-07,Female,26,Premium,Full,Tamil Nadu,Chennai,686464,Yes,No,Medium,326298.1
+CUS9SHJPXUD,2025-12-22,Male,41,Premium,Pending,Maharashtra,Nagpur,994188,Yes,Yes,High,27741.74
+CUSAYDQAGTG,2025-01-20,Female,59,Retail,Minimum,Uttar Pradesh,Lucknow,507523,No,No,Low,10029.62
+CUS9SY6RVCG,2024-11-23,Female,58,Business,Full,Gujarat,Surat,954441,Yes,No,Low,76278.24
+CUSZSX5XPUP,2024-06-29,Male,54,Premium,Full,Tamil Nadu,Chennai,171108,Yes,Yes,Medium,419841.49
+CUS26PPQ767,2024-05-01,Female,56,Student,Pending,Maharashtra,Nagpur,781121,No,Yes,Medium,245977.08
+CUSHP978HXG,2024-10-15,Female,65,Retail,Pending,Maharashtra,Mumbai,214626,No,No,Low,438951.08
+CUSNZTSWBKN,2025-10-03,Male,38,Student,Minimum,Maharashtra,Nagpur,287567,No,Yes,Medium,45544.74
+CUSCYWCYZ9V,2024-08-05,Female,29,Retail,Minimum,Karnataka,Bengaluru,312705,Yes,No,Low,229592.01
+CUS6HURPCVH,2025-12-14,Male,29,Premium,Pending,Tamil Nadu,Chennai,398194,Yes,No,High,289693.66
+CUSL6424CRD,2025-02-01,Female,38,Business,Pending,Delhi,New Delhi,703080,No,Yes,High,281535.85
+CUS36HKGDQ3,2025-08-18,Female,25,Business,Full,Uttar Pradesh,Noida,515287,Yes,Yes,Low,165592.16
+CUS3WRW6TL3,2025-07-30,Female,39,Student,Pending,Karnataka,Mysuru,660226,Yes,No,Low,297798.34
+CUSBPRHQ8GK,2026-03-28,Male,24,Premium,Minimum,Karnataka,Mysuru,859767,Yes,No,Medium,356981.86
+CUSKB55L6D2,2024-04-05,Male,40,Business,Full,Uttar Pradesh,Lucknow,248433,No,Yes,Low,36085.81
+CUSQERXDBPF,2025-10-06,Male,62,Student,Minimum,Uttar Pradesh,Noida,577714,No,No,Medium,116231.26
+CUSJMF7L5LR,2025-12-23,Female,43,Student,Minimum,Maharashtra,Mumbai,751034,Yes,Yes,Medium,192216.32
+CUSU3P3THXC,2026-03-12,Female,59,Retail,Minimum,Karnataka,Bengaluru,328182,Yes,Yes,Low,330610.26
+CUSVQG6K3X7,2025-05-05,Female,36,Retail,Minimum,Tamil Nadu,Coimbatore,552686,No,No,High,191703.41
+CUSGFET4MPK,2025-10-11,Female,47,Student,Pending,Tamil Nadu,Coimbatore,959907,No,No,Medium,113257.59
+CUSRZYJ7UBB,2025-11-13,Male,65,Retail,Pending,Tamil Nadu,Chennai,764469,No,Yes,Medium,267749.11
+CUSSRZP83KB,2025-07-09,Male,35,Business,Minimum,Delhi,Rohini,745710,No,No,Medium,7594.4
+CUS7ZXMF3HF,2024-09-26,Female,34,Retail,Minimum,Delhi,Dwarka,275741,No,No,Medium,151032.88
+CUSXNJSPK3N,2025-04-24,Female,61,Premium,Pending,Gujarat,Ahmedabad,804527,Yes,No,High,345294.03
+CUSAACPSXMZ,2025-10-13,Male,62,Premium,Full,Maharashtra,Pune,408877,No,Yes,High,226995.16
+CUS62LFC2NL,2026-03-10,Female,24,Retail,Minimum,Karnataka,Mysuru,173832,No,No,Low,448307.94
+CUSABNELNAY,2026-01-16,Female,43,Retail,Pending,Maharashtra,Nagpur,778506,Yes,No,High,426744.37
+CUS2KGT8XKN,2025-07-15,Female,46,Retail,Minimum,Karnataka,Bengaluru,455766,Yes,No,High,21885.86
+CUSXQX5EU7B,2026-01-30,Male,24,Retail,Full,Delhi,New Delhi,723879,Yes,Yes,Low,213392.63
+CUSDXTL8GBF,2025-02-27,Female,18,Premium,Minimum,Gujarat,Surat,841071,No,No,High,403802.2
+CUSEJQHFYVY,2024-10-29,Female,60,Premium,Full,Tamil Nadu,Chennai,155646,Yes,Yes,Low,342779.26
+CUSF7BMGJV6,2024-09-28,Female,25,Business,Minimum,Tamil Nadu,Coimbatore,202827,Yes,No,Low,188078.43
+CUSUBPGVFMQ,2025-07-27,Male,58,Premium,Pending,Maharashtra,Mumbai,679606,Yes,Yes,Medium,428558.39
+CUSRQAP5HPH,2025-11-27,Male,33,Retail,Pending,Tamil Nadu,Chennai,889660,Yes,No,Low,66789.64
+CUS9AXFQUU9,2026-01-24,Female,57,Premium,Pending,Karnataka,Bengaluru,184891,No,Yes,High,472688.45
+CUSDMVMFTCY,2024-05-23,Female,22,Business,Full,Gujarat,Surat,574386,No,Yes,Medium,355057.73
+CUSV3838C6Q,2025-07-07,Male,44,Student,Pending,Gujarat,Surat,776000,Yes,No,Low,31943.28
+CUSLUW3RXST,2026-01-21,Male,36,Premium,Minimum,Maharashtra,Nagpur,980103,Yes,Yes,Low,58900.21
+CUSJFTBLMMT,2025-06-26,Female,54,Premium,Pending,Karnataka,Bengaluru,863933,No,No,High,56601.65
+CUSXDAVHMLV,2024-08-21,Male,41,Student,Minimum,Tamil Nadu,Chennai,850742,No,No,Medium,186729.16
+CUSKQTG6ZPQ,2025-03-26,Female,44,Business,Full,Karnataka,Mysuru,283388,No,Yes,Low,93410.21
+CUSR4KURZH3,2025-10-20,Male,41,Student,Pending,Tamil Nadu,Coimbatore,557250,No,No,High,409231.26
+CUSFBL6EFJP,2024-12-22,Female,62,Business,Minimum,Karnataka,Bengaluru,660380,No,Yes,Low,68906.25
+CUSP7FGS43T,2025-08-10,Male,56,Business,Minimum,Karnataka,Mysuru,844378,No,Yes,High,407379.77
+CUSEHEECY3C,2026-03-12,Male,30,Premium,Pending,Maharashtra,Mumbai,468609,Yes,Yes,Low,423007.83
+CUSFSZHUDUA,2025-03-27,Male,40,Student,Full,Karnataka,Mysuru,324682,Yes,No,Low,380824.02
+CUSDE2YTBLD,2025-07-22,Male,,Student,Pending,Karnataka,Bengaluru,210280,No,No,High,329444.86
+CUSNY9Z6FMG,2024-08-25,Female,50,Business,Minimum,Delhi,New Delhi,905305,No,Yes,Low,125719.59
+CUS8AZ4RAFV,2026-01-04,Male,20,Student,Minimum,Tamil Nadu,Chennai,502265,No,No,Medium,221556.8
+CUST5KYREYR,2024-09-29,Female,19,Retail,Minimum,Delhi,New Delhi,977589,No,No,High,292191.51
+CUSDMMMXHWU,2025-04-25,Female,42,Business,Pending,Gujarat,Surat,202472,No,Yes,High,337718.09
+CUS3XFK9GW9,2025-08-28,Female,40,Retail,Pending,Karnataka,Mysuru,963752,No,No,Medium,331896.62
+CUSNVQ2FAY5,2025-05-30,Female,33,Premium,Pending,Karnataka,Bengaluru,818596,No,No,Medium,159667.26
+CUS5JKFXHHE,2024-10-26,Male,49,Retail,Minimum,Delhi,Dwarka,188006,No,No,Low,450337.16
+CUSXC8ZEDZ7,2026-02-17,Male,31,Premium,Minimum,Tamil Nadu,Coimbatore,283662,Yes,No,Medium,204483.59
+CUSTYDTRHJ3,2025-08-16,Female,62,Business,Pending,Uttar Pradesh,Lucknow,227982,Yes,No,Medium,4429.12
+CUSC4HG67W6,2025-02-03,Female,40,Student,Pending,Tamil Nadu,Coimbatore,864654,No,No,High,14161.77
+CUSFQWAGKUD,2026-01-17,Female,30,Retail,Full,Delhi,Dwarka,485456,Yes,No,Medium,472406.2
+CUS87WW79GY,2024-04-22,Male,31,Premium,Full,Uttar Pradesh,Lucknow,401950,No,No,Low,215938.64
+CUS9KXPPEKJ,2024-11-07,Female,53,Retail,Minimum,Maharashtra,Nagpur,449031,Yes,No,Medium,498371.35
+CUSJVKNM8TU,2024-04-06,Female,36,Business,Pending,Gujarat,Ahmedabad,969887,No,No,Medium,446389.57
+CUST7WQGBFR,2024-09-02,Male,29,Premium,Pending,Karnataka,Mysuru,633450,No,Yes,High,499003.28
+CUSF7HRDLK9,2025-11-06,Male,46,Business,Pending,Delhi,Dwarka,869989,Yes,Yes,Low,400878.2
+CUSZTVCJH2N,2024-05-27,Female,41,Premium,Full,Karnataka,Mysuru,567080,No,No,Medium,281747.01
+CUS3VPPBLQH,2025-06-07,Female,21,Retail,Minimum,Tamil Nadu,Chennai,638354,Yes,No,Medium,47694.94
+CUSJCSDXFFN,2025-03-30,Female,24,Student,Pending,Gujarat,Surat,118785,Yes,No,Low,7145.65
+CUSY58VRV9M,2025-07-16,Female,52,Premium,Minimum,Gujarat,Surat,415535,No,Yes,Medium,211228.67
+CUSZQRAQHK4,2024-09-04,Female,21,Retail,Full,Delhi,New Delhi,704402,No,Yes,Medium,446492.16
+CUSR8MYAKGM,2024-07-29,Female,28,Premium,Full,Tamil Nadu,Coimbatore,824248,Yes,No,Low,87058.91
+CUSDP9KGBA6,2025-08-17,Male,53,Business,Minimum,Maharashtra,Nagpur,994863,Yes,Yes,Medium,399593.95
+CUSV5DTSFDG,2025-12-17,Male,48,Business,Full,Delhi,New Delhi,629554,Yes,Yes,Medium,186531.96
+CUSXE2PH3PP,2026-01-05,Male,20,Premium,Pending,Tamil Nadu,Coimbatore,160617,No,No,Medium,442948.53
+CUS7AJS7YQG,2025-02-16,Male,52,Business,Minimum,Gujarat,Surat,197328,No,No,High,80433.66
+CUSJ4KPSZ4J,2025-11-28,Male,36,Premium,Pending,Delhi,Dwarka,496011,Yes,Yes,Medium,258467.69
+CUSDY4CB6RQ,2025-07-10,Male,49,Student,Minimum,Maharashtra,Pune,838747,Yes,Yes,Medium,236941.1
+CUSM8VPDUBE,2025-10-25,Male,22,Retail,Full,Gujarat,Ahmedabad,604550,No,No,Medium,390784.0
+CUSSQQQ5L3X,2024-08-20,Male,23,Premium,Pending,Tamil Nadu,Chennai,668154,Yes,Yes,Medium,251568.08
+CUS7FA3HY6Q,2026-02-04,Male,29,Business,Minimum,Delhi,New Delhi,261719,No,No,High,85010.93
+CUSABNLPLN4,2024-10-03,Male,19,Business,Pending,Uttar Pradesh,Noida,714646,Yes,Yes,High,325949.68
+CUSPCWG8M93,2025-11-03,Female,58,Premium,Pending,Maharashtra,Pune,981521,No,Yes,Low,369721.88
+CUSCY4Z96GS,2025-02-02,Male,18,Student,Minimum,Uttar Pradesh,Lucknow,110043,Yes,No,High,447686.45
+CUST3WCA4XX,2025-05-08,Female,63,Business,Minimum,Gujarat,Surat,194336,No,Yes,Low,490069.5
+CUSRYVA9WDJ,2025-01-13,Female,61,Retail,Pending,Karnataka,Bengaluru,810656,No,No,Low,468976.24
+CUSP9JXQM26,2025-02-25,Male,39,Business,Minimum,Gujarat,Ahmedabad,756403,Yes,Yes,Medium,216258.5
+CUS74HR844S,2026-01-02,Male,46,Retail,Full,Delhi,Dwarka,740405,No,Yes,Low,338943.45
+CUS5NVP53VQ,2025-01-27,Male,26,Business,Full,Uttar Pradesh,Lucknow,541457,No,No,Low,121954.66
+CUSKP82K62E,2024-08-09,Male,39,Premium,Pending,Delhi,New Delhi,598833,No,No,High,283265.41
+CUSLD67R7WY,2025-06-03,Male,30,Business,Minimum,Karnataka,Mysuru,131127,Yes,Yes,Medium,87486.23
+CUS5HGFJD4E,2025-03-14,Male,26,Premium,Minimum,Karnataka,Bengaluru,658424,No,No,Medium,299974.81
+CUS2U5KEHWJ,2024-05-18,Female,63,Business,Pending,Gujarat,Ahmedabad,828246,No,No,Medium,134533.56
+CUSHG5NK6U7,2024-10-30,Female,19,Premium,Full,Tamil Nadu,Chennai,345147,No,Yes,Medium,450787.19
+CUS7DCBGGLK,2025-01-09,Female,55,Retail,Full,Karnataka,Bengaluru,785864,Yes,No,Low,113849.69
+CUSHUTQ4LC5,2025-07-30,Male,61,Student,Pending,Gujarat,Ahmedabad,663718,No,No,High,12108.3
+CUS99U37UNN,2024-09-05,Male,22,Student,Full,Delhi,New Delhi,315893,Yes,No,High,262435.65
+CUSSF5PFDTR,2025-04-13,Female,27,Student,Minimum,Tamil Nadu,Chennai,964637,No,Yes,High,164781.29
+CUSQBCW7M43,2025-07-16,Male,58,Business,Pending,Uttar Pradesh,Noida,169986,Yes,No,Medium,496198.67
+CUSCD2LQJSQ,2025-04-13,Male,60,Premium,Pending,Uttar Pradesh,Lucknow,558986,Yes,No,Medium,420860.49
+CUSDKTNC2XE,2025-12-13,Male,21,Student,Minimum,Maharashtra,Mumbai,361829,No,Yes,Low,46147.52
+CUSLGXH634F,2024-04-15,Female,18,Student,Minimum,Tamil Nadu,Chennai,581061,Yes,Yes,High,407634.9
+CUSCGKV9DT9,2024-05-15,Female,19,Student,Full,Gujarat,Surat,635849,Yes,Yes,Low,11096.08
+CUSZ2VBMKEG,2024-11-29,Male,64,Business,Full,Delhi,Rohini,354016,Yes,Yes,High,494193.95
+CUS5SFWCR8B,2025-12-14,Male,54,Student,Pending,Gujarat,Ahmedabad,311184,No,No,Low,475531.09
+CUSFQSZ243A,2025-04-22,Male,30,Premium,Minimum,Karnataka,Mysuru,104383,Yes,No,Medium,202575.35
+CUSNK9C69D7,2025-04-18,Female,41,Retail,Pending,Tamil Nadu,Coimbatore,798011,Yes,No,High,228007.65
+CUSHUXFDCYN,2024-12-17,Male,54,Business,Minimum,Gujarat,Ahmedabad,382089,Yes,No,High,154396.12
+CUSD2PPKPFF,2024-04-02,Male,28,Retail,Full,Maharashtra,Pune,189870,No,Yes,Medium,32599.09
+CUSRXDB2AU9,2024-11-27,Male,60,Student,Full,Delhi,Dwarka,740479,Yes,No,Medium,403231.97
+CUSN47ADS82,2026-03-17,Female,32,Student,Full,Delhi,Rohini,875112,Yes,No,Medium,469572.83
+CUSKGESU5SE,2025-04-30,Male,63,Retail,Minimum,Tamil Nadu,Chennai,442360,No,No,Low,359727.9
+CUSDETZCY57,2026-02-16,Male,39,Premium,Pending,Gujarat,Surat,221746,No,Yes,Medium,477057.28
+CUSBT59LMX3,2025-02-13,Male,37,Retail,Full,Uttar Pradesh,Lucknow,988845,No,Yes,Medium,146101.8
+CUSEY57HZ72,2025-03-08,Female,30,Student,Minimum,Tamil Nadu,Chennai,237259,No,Yes,High,152384.97
+CUSEYKEGZZA,2025-11-13,Female,27,Student,Minimum,Gujarat,Ahmedabad,135644,Yes,Yes,Medium,244568.63
+CUSZ29XCQ4N,2026-01-29,Male,59,Student,Full,Gujarat,Ahmedabad,699180,Yes,Yes,Medium,32217.4
+CUS4ATT3RSU,2025-05-21,Male,23,Business,Minimum,Uttar Pradesh,Lucknow,188720,Yes,No,Medium,483154.94
+CUSAK8S3XQU,2026-02-03,Male,35,Premium,Pending,Maharashtra,Pune,752542,No,Yes,High,127856.2
+CUSQ8X8EGWJ,2025-05-15,Female,25,Student,Minimum,Tamil Nadu,Chennai,445356,Yes,No,Medium,389146.44
+CUSAN9ND7FZ,2025-01-06,Female,26,Business,Minimum,Maharashtra,Mumbai,820013,Yes,Yes,Low,189710.93
+CUS7WM2XPQQ,2024-05-25,Male,33,Retail,Minimum,Gujarat,Surat,703263,Yes,Yes,High,143282.51
+CUSX7ERXXTD,2025-06-09,Male,28,Premium,Minimum,Tamil Nadu,CHENNAI,178771,No,Yes,High,176969.12
+CUSNMD7HT2D,2025-08-21,Female,18,Student,Full,Delhi,Rohini,412843,No,Yes,Low,175185.99
+CUSMDRCSEDR,2025-05-17,Female,,Premium,Minimum,Gujarat,Ahmedabad,298775,No,Yes,Low,197575.73
+CUSFGRXJPT3,2024-05-03,Male,39,Student,Pending,Gujarat,Surat,873253,Yes,No,Medium,145088.58
+CUSHESH259H,2025-06-14,Male,45,Retail,Pending,Tamil Nadu,Chennai,309341,Yes,Yes,Medium,203944.95
+CUSLRSWKJJM,2024-11-14,Female,60,Retail,Pending,Karnataka,Bengaluru,678570,Yes,No,Medium,370775.41
+CUSWGN6EZDU,2024-11-30,Male,63,Business,Pending,Karnataka,Mysuru,464211,No,No,High,358804.27
+CUSP7SAVYEB,2025-08-08,Female,18,Premium,Pending,Tamil Nadu,Chennai,328387,Yes,No,High,354023.13
+CUS5KJDHTKW,2025-02-05,Female,44,Business,Full,Uttar Pradesh,Noida,160045,Yes,No,Low,365373.1
+CUS9T922DZN,2024-12-19,Female,48,Retail,Full,Karnataka,Bengaluru,290330,No,Yes,Low,94835.53
+CUSKK64XGEP,2026-01-24,Male,23,Business,Minimum,Tamil Nadu,Chennai,757860,Yes,Yes,Low,271413.9
+CUSE264KRHT,2024-10-25,Female,61,Student,Pending,Karnataka,Bengaluru,849575,Yes,No,Low,495388.64
+CUSMVD776VF,2025-01-14,Male,27,Premium,Full,Maharashtra,Mumbai,254958,No,No,High,398526.94
+CUSU8JC9FNL,2024-07-25,Female,63,Student,Pending,Tamil Nadu,Chennai,705947,Yes,Yes,Low,181173.86
+CUST87BM554,2025-04-07,Female,62,Retail,Pending,Maharashtra,Mumbai,709859,Yes,No,High,435303.25
+CUSEHA4P2RE,2025-04-10,Female,61,Student,Pending,Delhi,New Delhi,845964,No,No,High,114043.77
+CUSS9EGVHFZ,2024-07-04,Female,36,Premium,Pending,Maharashtra,Pune,211636,Yes,Yes,High,5983.02
+CUSG7HCUB9R,2025-10-17,Male,27,Retail,Pending,Karnataka,Bengaluru,934739,No,No,High,434471.77
+CUSEQ6CY63W,2024-09-13,Female,57,Retail,Minimum,Delhi,Rohini,694438,No,Yes,Low,71739.95
+CUSDL7FJMCF,2025-08-24,Male,50,Business,Full,Karnataka,Bengaluru,187546,No,No,Medium,438765.61
+CUS9B3YTEDN,2025-12-27,Female,30,Student,Full,Gujarat,Ahmedabad,167603,No,No,High,243404.36
+CUSJBERWLBV,2024-07-27,Female,63,Student,Full,Gujarat,Surat,650269,Yes,No,Low,415359.27
+CUS8KG8RT38,2025-03-17,Female,,Student,Minimum,Delhi,Rohini,623706,No,Yes,High,203490.13
+CUS85WWUBZG,2025-07-06,Male,59,Student,Full,Uttar Pradesh,Lucknow,530321,No,No,High,213211.67
+CUSQMTFPKXX,2024-09-28,Male,50,Retail,Pending,Karnataka,Bengaluru,403986,No,Yes,Low,388551.69
+CUSGRD87P4Y,2024-07-27,Male,41,Business,Full, Uttar Pradesh ,Noida,278688,No,Yes,High,486758.42
+CUSNB7P8NZN,2026-01-20,Male,45,Retail,Pending,Maharashtra,Nagpur,907437,Yes,Yes,High,353934.17
+CUSAZ9W2FWH,2025-04-27,Male,36,Business,Minimum,Delhi,Dwarka,197283,Yes,No,Medium,456403.21
+CUSRAC8CXNL,2024-07-13,Male,34,Retail,Minimum,Maharashtra,Pune,735553,Yes,Yes,High,256116.49
+CUSDGLHZ8JR,2025-04-09,Female,55,Business,Minimum,Maharashtra,Mumbai,932673,Yes,No,Medium,441487.24
+CUSVVPUMWCF,2025-02-21,Male,41,Business,Minimum,Tamil Nadu,Coimbatore,917380,No,Yes,Low,159635.28
+CUSGULHCKGG,2025-03-03,Male,44,Retail,Minimum,Delhi,Dwarka,574779,Yes,No,High,191737.33
+CUSA3UAQE8B,2025-01-17,Male,62,Student,Full,Uttar Pradesh,Lucknow,989897,Yes,No,High,51820.43
+CUSE95ZHCZ3,2024-04-11,Male,55,Student,Minimum,Maharashtra,Mumbai,232423,No,Yes,High,443955.31
+CUSDSUX9LZH,2026-02-14,Female,24,Business,Minimum,Tamil Nadu,Coimbatore,953536,No,No,High,227283.97
+CUS7HM95S2G,2024-07-18,Female,25,Retail,Full,Maharashtra,Nagpur,552432,Yes,Yes,Medium,251344.1
+CUSQMBN7GGF,2024-05-25,Female,24,Premium,Pending,Uttar Pradesh,Noida,964098,No,No,Low,85929.04
+CUSKVZDSYRK,2026-01-13,Male,48,Retail,Full,Maharashtra,Pune,359533,No,Yes,Low,409553.76
+CUSSFEDKZQZ,2024-11-20,Male,44,Premium,Pending,Uttar Pradesh,Noida,248513,No,No,Low,122561.72
+CUSGC7NDJWT,2025-04-04,Male,47,Business,Full,Gujarat,Surat,215543,Yes,No,High,73991.98
+CUS8VXKK3AB,2025-09-18,Male,63,Business,Minimum,Gujarat,Ahmedabad,868661,Yes,No,High,459170.79
+CUSRM3WP8DJ,2024-05-03,Female,42,Student,Minimum,Karnataka,Bengaluru,245342,No,No,High,467472.47
+CUSMQ8Q7A2C,2025-07-24,Female,23,Retail,Full,Gujarat,Surat,970207,Yes,No,High,49150.83
+CUSLBZXZBGE,2026-03-09,Male,33,Premium,Minimum,Karnataka,Mysuru,596754,Yes,No,Medium,28298.75
+CUSRFH5JVQX,2025-05-20,Female,43,Student,Pending,Delhi,Rohini,938708,Yes,No,Medium,406840.06
+CUSQUAKW6VB,2025-01-16,Male,64,Business,Full,Maharashtra,Mumbai,849923,Yes,No,High,151813.48
+CUSR8VFYSXJ,2026-01-21,Male,64,Premium,Minimum,Tamil Nadu,Chennai,282450,No,No,Low,31432.36
+CUS5C2V47LY,2024-05-09,Male,26,Retail,Full,Karnataka,Bengaluru,912002,No,Yes,Medium,93059.53
+CUS4URMVTEC,2024-10-12,Female,40,Retail,Minimum,Gujarat,Surat,402062,Yes,Yes,High,465938.62
+CUSVT6U79WB,2025-05-14,Male,22,Student,Pending,Uttar Pradesh,Noida,875201,Yes,No,Low,135618.95
+CUSRHMR36H7,2024-05-07,Male,57,Business,Full,Delhi,New Delhi,303052,No,No,Low,119466.02
+CUSHZ63U9AZ,2024-04-11,Female,31,Student,Pending,Delhi,Dwarka,870932,No,Yes,Medium,356710.36
+CUSH6LTDMP8,2026-01-30,Female,19,Student,Minimum,Karnataka,Mysuru,383428,No,No,Medium,413675.84
+CUS5NANQHNX,2025-01-11,Female,64,Retail,Minimum,Delhi,New Delhi,680170,No,No,High,232019.52
+CUS8Q9H7JXJ,2024-09-14,Female,46,Student,Minimum,Uttar Pradesh,Noida,561278,Yes,No,Low,482959.8
+CUSB8JVLCF2,2025-05-24,Male,63,Business,Full,Tamil Nadu,Chennai,116901,No,Yes,High,117731.08
+CUSQSHLM4PW,2025-09-02,Male,31,Business,Pending,Delhi,New Delhi,850537,No,Yes,Medium,415448.02
+CUSN9CC7HSU,2024-09-01,Male,41,Premium,Full,Delhi,Dwarka,430108,Yes,Yes,Medium,366532.77
+CUSMS7WVQPU,2024-06-21,Female,30,Premium,Full,Tamil Nadu,Coimbatore,116265,Yes,Yes,Medium,132056.37
+CUSEBPY9E57,2024-07-13,Female,44,Student,Pending,Uttar Pradesh,Noida,975356,No,No,Medium,350206.79
+CUS77C6UMWN,2025-11-25,Female,27,Retail,Pending,Gujarat,Ahmedabad,866493,Yes,No,High,139488.99
+CUSMFKRHF8J,2024-07-11,Female,19,Business,Minimum,Uttar Pradesh,Noida,395528,No,No,High,63526.26
+CUSY7D6RCEJ,2024-07-22,Male,63,Business,Minimum,Tamil Nadu,Coimbatore,982304,Yes,Yes,Low,68868.9
+CUSGRRFREWC,2026-02-19,Male,32,Business,Pending,Tamil Nadu,Chennai,608622,No,No,High,178885.37
+CUSH862PQHP,2024-07-08,Male,44,Retail,Pending,Tamil Nadu,Coimbatore,909289,No,No,High,159150.37
+CUSN7JZL4KP,2025-06-10,Female,53,Retail,Pending,Tamil Nadu,Coimbatore,151605,Yes,No,High,99620.69
+CUS5H37LGZ8,2025-05-11,Female,26,Business,Minimum,Maharashtra,Nagpur,180244,Yes,No,Low,7863.52
+CUSZ3GVKLSA,2024-07-07,Male,64,Student,Full,Uttar Pradesh,Lucknow,899749,Yes,No,Low,289150.8
+CUSQRDKEWCT,2024-11-24,Male,62,Student,Minimum,Delhi,Rohini,381170,Yes,No,High,250157.83
+CUSQRTZZ7PC,2025-02-24,Female,36,Retail,Full, Gujarat ,Ahmedabad,408515,No,No,High,444827.77
+CUSKX38MVRG,2024-08-23,Male,52,Student,Full,Uttar Pradesh,Lucknow,199315,Yes,No,High,78648.28
+CUSW7J45UKV,2025-03-20,Female,55,Business,Pending,Karnataka,Bengaluru,745804,No,Yes,Low,1834.06
+CUS7VERAC9E,2024-07-03,Male,58,Business,Pending,Maharashtra,Mumbai,249824,No,No,Medium,347702.33
+CUS6WF552MP,2025-10-24,Female,18,Business,Minimum,Karnataka,Bengaluru,778657,No,No,Medium,22436.74
+CUSW94579WR,2025-01-06,Male,63,Retail,Full,Gujarat,Surat,202210,No,Yes,High,307194.89
+CUS5LY6U8S8,2026-02-18,Male,53,Business,Minimum,Delhi,Rohini,458038,No,Yes,High,465171.29
+CUSFCLWAFAW,2024-07-02,Female,30,Business,Minimum,Delhi,New Delhi,285715,No,No,High,220079.36
+CUSUMWQW4B4,2025-03-30,Male,47,Business,Minimum,Delhi,Rohini,220898,Yes,No,Low,233889.81
+CUSNUBYW5AP,2025-10-30,Male,41,Business,Full,Karnataka,Mysuru,811517,No,No,Low,485397.45
+CUSP28NAS76,2024-07-20,Male,60,Premium,Minimum,Maharashtra,Nagpur,280426,No,No,Low,92704.53
+CUSZET2AFDT,2024-07-02,Female,52,Retail,Full,Maharashtra,Pune,612029,Yes,Yes,High,89490.94
+CUSL4V27WEG,2025-04-06,Male,23,Business,Pending,Maharashtra,Pune,868260,Yes,No,Low,80861.45
+CUSNQR8N2KJ,2025-09-02,Male,39,Business,Minimum,Maharashtra,Nagpur,639907,No,No,Low,232649.21
+CUSQBVMPX2A,2025-08-15,Male,45,Business,Full,Delhi,New Delhi,580280,Yes,No,Low,38729.8
+CUSVZ3DSZLW,2024-08-29,Male,21,Business,Pending,Karnataka,Bengaluru,595890,Yes,No,Medium,373561.46
+CUSXV7XJPAP,2025-08-27,Female,48,Retail,Full,Maharashtra,Pune,457140,No,No,Medium,76313.42
+CUSTFNNXUCR,2024-11-02,Male,36,Student,Minimum,Gujarat,Surat,493514,Yes,No,High,474435.14
+CUSG9UFF2ZN,2025-05-11,Female,47,Business,Full,Delhi,New Delhi,264592,Yes,No,Medium,2167.02
+CUSF7NW9PWV,2026-02-01,Female,30,Premium,Full,Karnataka,Mysuru,486991,Yes,Yes,Medium,468601.87
+CUSK6GQHV93,2024-08-14,Female,22,Student,Full,Maharashtra,Pune,850755,Yes,Yes,Medium,240663.38
+CUS34ZBN7WQ,2025-01-25,Female,22,Student,Pending,Gujarat,Ahmedabad,615455,Yes,No,Medium,147998.39
+CUSYUV2EKHM,2025-07-06,Male,31,Business,Minimum,Tamil Nadu,Coimbatore,712614,Yes,No,Medium,360709.11
+CUSVFME5LM5,2025-08-02,Male,47,Retail,Pending,Gujarat,Surat,986828,Yes,Yes,Medium,332289.92
+CUSSJ85TC3Q,2025-03-04,Male,26,Business,Minimum,Tamil Nadu,Chennai,317822,Yes,Yes,High,380959.41
+CUST3LWGDCG,2024-07-10,Male,44,Business,Full,Tamil Nadu,Coimbatore,761785,Yes,No,High,241898.19
+CUS5HJTKQ98,2024-12-27,Male,31,Business,Pending,Karnataka,Mysuru,420218,No,No,Low,342530.79
+CUSXLGNFFXL,2025-11-06,Female,45,Student,Full,Uttar Pradesh,Lucknow,105948,No,Yes,Medium,177129.17
+CUSAYGYKML3,2025-01-06,Male,42,Student,Minimum,Maharashtra,Pune,393750,No,Yes,Low,28529.23
+CUSM7DEZL2P,2025-10-03,Male,62,Business,Full,Karnataka,Mysuru,910237,No,Yes,Low,160972.93
+CUSLXYJZADP,2025-04-06,Female,65,Retail,Pending,Maharashtra,Pune,196619,Yes,Yes,High,423226.52
+CUSV922PJQ6,2025-07-24,Male,,Business,Full,Delhi,Dwarka,257805,No,Yes,High,337431.89
+CUSX2UM65E2,2026-01-30,Female,32,Premium,Full,Karnataka,Mysuru,128622,Yes,No,Low,417161.54
+CUS55GBQG2U,2025-06-29,Male,41,Student,Full,Tamil Nadu,Chennai,633447,Yes,No,Low,4124.17
+CUSM84P5K9C,2024-07-12,Male,31,Business,Full,Tamil Nadu,Coimbatore,747553,No,Yes,Medium,86623.78
+CUSF6DFRKW7,2026-02-14,Male,32,Retail,Full,Uttar Pradesh,Lucknow,169547,Yes,No,Medium,491692.71
+CUS53AR6JLT,2024-08-16,Female,24,Premium,Minimum,Uttar Pradesh,Noida,362847,Yes,No,Medium,355375.0
+CUSLMEZ5Z3W,2024-08-13,Female,31,Student,Pending,Tamil Nadu,Coimbatore,375570,No,Yes,High,140012.94
+CUS9FL52QD5,2025-03-12,Female,23,Premium,Full,Uttar Pradesh,Noida,959860,Yes,Yes,High,111317.62
+CUSS2USBTTY,2025-03-29,Male,43,Business,Full,Delhi,New Delhi,647093,No,No,Medium,161299.68
+CUSCYXGZVC2,2024-04-01,Female,43,Retail,Pending,Gujarat,Surat,875584,Yes,Yes,Medium,71633.01
+CUSWSS2VHQ4,2024-04-12,Male,62,Student,Full,Karnataka,Mysuru,335545,Yes,Yes,High,301856.38
+CUS5X48PW5J,2024-12-04,Female,63,Student,Pending,Uttar Pradesh,Noida,736108,No,No,Low,301030.32
+CUSD8HUYV4Y,2025-11-11,Female,44,Retail,Pending,Uttar Pradesh,Lucknow,578804,No,No,High,172352.84
+CUS3LYW2FT5,2025-07-01,Male,38,Student,Pending,Maharashtra,Pune,295236,No,Yes,Medium,428060.01
+CUS3628LDU7,2025-03-12,Female,42,Retail,Pending,Tamil Nadu,Coimbatore,954141,No,Yes,Medium,499719.73
+CUSTXJR49HH,2024-12-08,Female,63,Business,Full,Tamil Nadu,Chennai,552266,No,No,Low,160417.28
+CUSE59HTE93,2026-03-11,Female,45,Retail,Minimum,Karnataka,Bengaluru,123189,No,Yes,Medium,238574.91
+CUSXCZU8ZYR,2024-06-05,Female,57,Retail,Pending,Gujarat,Ahmedabad,891115,No,Yes,Low,307118.3
+CUSZHV2FFWR,2024-09-13,Female,29,Business,Full,Uttar Pradesh,Noida,310351,Yes,No,High,316687.16
+CUSSAV9BMF8,2024-07-06,Male,54,Premium,Full, Karnataka ,Mysuru,840680,Yes,Yes,Medium,15655.66
+CUS3KKMFS6R,2024-08-02,Female,43,Retail,Full,Delhi,Dwarka,161471,No,Yes,High,45931.26
+CUSUYS2WKE2,2025-09-22,Male,20,Premium,Minimum,Gujarat,Surat,422038,Yes,No,High,24454.04
+CUSNMT4XPS5,2025-02-05,Female,62,Retail,Full,Delhi,New Delhi,104968,Yes,No,Low,493549.2
+CUSBEHX6PU5,2025-05-17,Female,46,Premium,Pending,Maharashtra,Pune,822992,Yes,Yes,High,57633.0
+CUSFL8JX7NT,2024-06-08,Male,42,Premium,Minimum,Maharashtra,Pune,899582,Yes,Yes,Medium,307852.75
+CUSVB72GGLU,2025-06-27,Female,46,Retail,Minimum,Tamil Nadu,Chennai,730886,No,Yes,Low,273788.12
+CUSXPTVF7ME,2024-07-24,Female,57,Student,Full,Karnataka,Bengaluru,884407,Yes,No,High,125396.14
+CUS7ETMEWF8,2025-08-04,Female,44,Student,Pending,Gujarat,Surat,574283,No,No,Medium,182098.35
+CUSZGGGG5XV,2024-08-15,Male,39,Premium,Pending,Karnataka,Mysuru,502957,No,Yes,Medium,12405.78
+CUSXJZUEN3G,2025-11-03,Male,21,Business,Minimum,Maharashtra,Pune,428512,No,Yes,High,75726.17
+CUSM7U4RYKD,2024-06-07,Male,24,Retail,Minimum,Maharashtra,Pune,499454,No,No,Medium,85643.75
+CUS9MQUQARX,2026-03-06,Female,23,Business,Pending,Delhi,Dwarka,938145,No,Yes,High,445578.33
+CUS5GJS7R6B,2025-04-09,Male,30,Student,Full,Tamil Nadu,Chennai,507263,Yes,No,High,187883.41
+CUSYEMJGKCQ,2025-05-22,Male,18,Retail,Pending,Karnataka,Mysuru,946186,No,Yes,Low,291586.08
+CUSDDYGZCC8,2026-02-10,Male,50,Retail,Minimum,Tamil Nadu,COIMBATORE,284393,Yes,No,Low,439149.24
+CUSD2G52HN4,2026-03-18,Female,64,Retail,Pending,Uttar Pradesh,Lucknow,892356,No,Yes,High,382334.69
+CUS9XL27YV8,2024-04-13,Female,47,Business,Full,Gujarat,Surat,586144,No,No,Low,71470.4
+CUS53N5EMP4,2024-04-26,Male,64,Student,Full,Tamil Nadu,Coimbatore,556243,Yes,No,High,30350.33
+CUSYVESRGR8,2025-02-26,Male,44,Premium,Minimum,Delhi,New Delhi,442046,Yes,No,High,457911.09
+CUSL3Y683U7,2025-10-21,Female,42,Premium,Full,Tamil Nadu,Coimbatore,846489,Yes,No,Low,237136.59
+CUSL4REJL9V,2024-04-04,Male,31,Premium,Full,Maharashtra,Nagpur,126511,Yes,No,Low,184631.51
+CUSNFQL7QGV,2026-01-01,Male,20,Business,Full,Maharashtra,Pune,693092,Yes,Yes,High,358776.48
+CUS7EDFYCMM,2024-06-05,Female,21,Retail,Minimum,Maharashtra,Pune,774132,Yes,No,Low,21566.85
+CUSSL2XA2RX,2024-08-19,Male,65,Business,Full,Maharashtra,Mumbai,683283,No,No,Low,417493.76
+CUSG6NWQQ8X,2025-03-09,Female,21,Premium,Pending,Uttar Pradesh,Noida,984539,No,Yes,High,12394.36
+CUS5G8NL9VF,2024-10-03,Female,64,Premium,Minimum,Delhi,New Delhi,156138,No,Yes,High,95797.33
+CUSJWKBDEQ7,2024-06-17,Female,62,Student,Minimum,Tamil Nadu,Coimbatore,866964,Yes,Yes,Low,199070.7
+CUSR4P9UBC2,2024-05-09,Female,62,Student,Minimum,Tamil Nadu,Chennai,850328,Yes,No,Medium,44663.79
+CUSTM6ZTLWP,2025-07-28,Female,46,Premium,Minimum,Karnataka,Mysuru,460137,Yes,No,High,316532.37
+CUSE4GYCPDS,2025-11-09,Female,43,Premium,Pending,Gujarat,Ahmedabad,468191,No,Yes,Low,320414.44
+CUS6GA3SDEC,2026-03-12,Female,25,Student,Full,Tamil Nadu,Chennai,793722,No,Yes,High,298981.65
+CUSGPURVBRB,2025-04-19,Male,23,Student,Full,Karnataka,Mysuru,670147,Yes,Yes,Low,362277.18
+CUSNLVRLTYQ,2025-07-10,Male,25,Student,Minimum,Gujarat,Ahmedabad,573668,No,Yes,Low,145498.19
+CUSX8CRHNZW,2024-07-22,Male,41,Student,Minimum,Karnataka,Mysuru,842820,No,Yes,Medium,237092.17
+CUSYCC6XRSH,2025-10-23,Male,32,Premium,Minimum,Karnataka,Mysuru,414932,Yes,No,Low,186243.35
+CUSSJSK3LHR,2024-07-25,Female,22,Premium,Minimum,Uttar Pradesh,Lucknow,757395,No,No,Low,414073.83
+CUSBLNGZMQ4,2025-06-17,Female,23,Premium,Pending,Tamil Nadu,Chennai,141889,No,No,Medium,140776.32
+CUS4V75RR24,2025-02-05,Female,56,Premium,Full,Gujarat,Surat,439910,Yes,Yes,Medium,486184.17
+CUSXJVXGV33,2025-09-13,Female,59,Student,Full,Maharashtra,Pune,357565,No,No,High,135734.88
+CUSLJCDNTNC,2025-10-03,Female,25,Premium,Minimum,Uttar Pradesh,Noida,228887,No,Yes,Low,423663.77
+CUSTEDZPBXB,2025-10-14,Male,42,Premium,Pending,Karnataka,Bengaluru,746233,Yes,Yes,Low,285834.52
+CUSDHPHV67J,2025-08-11,Female,35,Premium,Pending,Uttar Pradesh,NOIDA,615395,No,No,Medium,10847.55
+CUSVMYVYN3G,2025-06-27,Female,41,Student,Minimum,Uttar Pradesh,Noida,614806,No,No,Medium,45185.72
+CUSJ7JFHUSS,2024-11-21,Male,35,Premium,Minimum,Karnataka,Mysuru,529354,No,Yes,High,33856.06
+CUSU355ZKRP,2024-05-24,Male,18,Business,Minimum, Delhi ,Dwarka,903575,No,Yes,High,252502.62
+CUSFR5HVM3Q,2024-08-17,Female,47,Business,Pending,Delhi,Rohini,705523,No,No,High,468466.62
+CUSEBC94D6N,2025-08-25,Male,,Premium,Full,Maharashtra,Nagpur,365205,No,No,Medium,356588.69
+CUSE8HEWDMM,2025-07-19,Male,,Retail,Minimum,Karnataka,Bengaluru,880494,No,Yes,Low,254998.6
+CUSQLVMLM3U,2024-04-25,Female,30,Retail,Pending,Gujarat,Surat,502537,No,No,Low,21424.88
+CUSGUP4ETJ7,2024-08-15,Female,34,Business,Pending,Karnataka,BENGALURU,797241,No,Yes,High,341137.67
+CUS2H4PJ8K9,2025-11-30,Female,43,Student,Pending,Gujarat,Surat,447302,No,Yes,Low,81641.51
+CUS7BNPP9LM,2025-02-16,Male,23,Retail,Minimum,Tamil Nadu,Chennai,666619,No,No,Low,467219.94
+CUSAFE9MX4M,2024-05-23,Male,36,Retail,Pending,Gujarat,Ahmedabad,398262,Yes,Yes,Medium,303280.78
+CUS2SRHKNLF,2026-01-19,Male,21,Retail,Minimum,Karnataka,Bengaluru,212904,No,Yes,Low,361523.48
+CUSLHRP7XXZ,2026-03-06,Female,38,Student,Minimum,Karnataka,Mysuru,955408,No,No,High,157736.8
+CUS5FJC6LBE,2024-04-08,Male,39,Business,Pending,Uttar Pradesh,Lucknow,509668,Yes,No,High,400239.58
+CUS9QKAU8C4,2025-10-04,Female,51,Premium,Minimum,Tamil Nadu,Coimbatore,332575,No,Yes,Medium,1624.08
+CUST68A5Z23,2025-01-06,Male,23,Business,Pending,Delhi,New Delhi,357526,No,Yes,Low,65373.8
+CUSXXP6GFD7,2024-09-21,Male,39,Retail,Pending,Gujarat,Surat,903208,No,Yes,Medium,334165.19
+CUS3MNG8Z7V,2025-03-31,Female,50,Student,Minimum,Karnataka,Bengaluru,275660,Yes,No,High,373993.3
+CUS472TQLM6,2024-11-19,Male,48,Student,Pending,Delhi,Dwarka,678399,No,Yes,High,405509.24
+CUSK4K5BK8E,2024-12-08,Male,51,Retail,Full,Gujarat,Surat,218881,Yes,No,Medium,159496.71
+CUSG3HJ4TT5,2025-11-12,Female,26,Retail,Minimum,Delhi,New Delhi,716881,Yes,Yes,Medium,21741.16
+CUSDF86HLF7,2025-10-07,Male,33,Retail,Full,Karnataka,Mysuru,321257,No,Yes,High,146706.8
+CUSPUJV6YJV,2025-11-26,Male,61,Student,Minimum,Maharashtra,PUNE,328731,No,Yes,High,1907.42
+CUS4ADGEZ35,2024-07-23,Female,34,Retail,Full,Maharashtra,Nagpur,586101,Yes,Yes,Low,374288.0
+CUSP6EJPA3S,2024-10-26,Female,53,Premium,Minimum,Uttar Pradesh,Noida,380678,No,No,High,49867.88
+CUSAU6HK32X,2025-05-19,Female,24,Business,Pending,Gujarat,Surat,901282,No,No,High,402394.3
+CUSN4VUDRGH,2026-01-04,Female,65,Retail,Minimum,Uttar Pradesh,Lucknow,814039,No,Yes,Low,369143.23
+CUSBAUDJUQG,2024-07-09,Male,49,Premium,Full,Maharashtra,Pune,446810,Yes,Yes,High,291648.17
+CUSPMMQYADW,2024-04-01,Male,64,Premium,Full,Uttar Pradesh,Noida,757594,No,No,Low,344114.61
+CUSAMTX6D2G,2025-04-23,Female,56,Premium,Full,Maharashtra,Pune,545525,Yes,No,Medium,158207.24
+CUSGK2QCU3E,2024-04-21,Male,50,Retail,Minimum,Uttar Pradesh,Lucknow,665185,Yes,No,High,269014.45
+CUST4BR4E3Y,2025-03-07,Male,62,Retail,Pending,Karnataka,Mysuru,131821,Yes,No,Low,378900.48
+CUSYR3Q6WBW,2024-06-24,Female,51,Retail,Minimum,Gujarat,Ahmedabad,284260,No,Yes,Medium,190032.91
+CUSQBBX6NWC,2025-06-20,Female,53,Retail,Pending,Delhi,Dwarka,592588,Yes,No,Low,120574.73
+CUSM92285SE,2025-12-24,Female,33,Premium,Full,Uttar Pradesh,Noida,853067,Yes,Yes,Medium,134265.82
+CUSENXZSWXK,2024-06-07,Female,58,Student,Minimum,Maharashtra,Nagpur,471904,No,No,Low,93701.25
+CUSMTFG5ZXR,2026-02-21,Female,26,Student,Pending,Maharashtra,Nagpur,972156,Yes,No,Low,145203.25
+CUSH7G2M4JL,2025-01-24,Male,30,Student,Minimum,Gujarat,Ahmedabad,241250,No,No,Low,20085.97
+CUS87VS2LNQ,2024-06-18,Male,51,Retail,Minimum,Tamil Nadu,Chennai,821836,No,No,Medium,318598.3
+CUS4V8776XN,2025-01-16,Female,55,Premium,Full,Tamil Nadu,Coimbatore,304163,Yes,Yes,Low,303480.88
+CUSHJLCJBZZ,2024-06-15,Male,26,Student,Minimum,Uttar Pradesh,Lucknow,144206,Yes,Yes,High,442526.2
+CUS6C5AEQLZ,2025-05-13,Male,51,Business,Full,Karnataka,Mysuru,886078,Yes,Yes,Low,152351.09
+CUS92LH57ZS,2025-09-23,Male,36,Premium,Minimum,Uttar Pradesh,Lucknow,849367,No,No,High,403758.76
+CUSUN2KTVVZ,2025-12-31,Female,30,Premium,Minimum,Tamil Nadu,Coimbatore,213618,Yes,Yes,Medium,390373.79
+CUST8PY9RND,2025-10-30,Male,51,Premium,Pending,Tamil Nadu,Coimbatore,688411,Yes,No,Low,448676.77
+CUS6UPA33N2,2024-08-24,Male,51,Business,Pending,Tamil Nadu,Chennai,453215,Yes,No,Low,388720.7
+CUSU25J654F,2024-12-03,Male,39,Retail,Minimum, Tamil Nadu ,Chennai,169439,No,Yes,High,324318.46
+CUSV5LQ25S5,2026-01-05,Male,44,Premium,Pending,Delhi,Rohini,243857,No,Yes,High,399434.17
+CUS4779U7C2,2026-01-01,Female,52,Retail,Full,Gujarat,Surat,111158,Yes,Yes,High,51277.45
+CUSNHP49LQT,2024-04-01,Female,24,Student,Full,Uttar Pradesh,Lucknow,398593,Yes,Yes,Medium,102842.71
+CUSRDEQ3XFF,2025-05-13,Female,61,Student,Minimum,Karnataka,BENGALURU,894693,No,Yes,High,121893.18
+CUST9PLUQZR,2024-09-29,Male,18,Student,Pending,Delhi,Dwarka,250606,Yes,Yes,Low,112342.15
+CUSF9XXAL97,2026-02-20,Female,57,Business,Pending,Karnataka,Mysuru,116951,Yes,Yes,Low,425510.79
+CUSZXT9VYSK,2026-03-10,Female,29,Premium,Pending,Delhi,Dwarka,521164,No,No,Medium,98396.38
+CUS7QNCVZXQ,2024-04-27,Male,52,Business,Pending,Gujarat,Ahmedabad,649859,Yes,No,High,93525.47
+CUSBJA6M9NV,2025-04-13,Male,57,Business,Minimum,Gujarat,Ahmedabad,769307,Yes,Yes,High,266585.2
+CUS4H8T6UDN,2025-05-06,Male,32,Business,Pending,Uttar Pradesh,Noida,737468,No,Yes,Low,430294.88
+CUSYMAWS88T,2025-10-26,Male,56,Student,Minimum,Uttar Pradesh,LUCKNOW,149167,Yes,No,High,118391.0
+CUSGKLQLLDZ,2025-04-08,Male,23,Retail,Full,Delhi,New Delhi,285938,No,No,High,264841.45
+CUSSTV42AMH,2025-11-27,Female,46,Student,Full,Delhi,Dwarka,413157,Yes,Yes,Medium,353197.77
+CUSJWZPM534,2026-02-15,Female,32,Premium,Minimum,Uttar Pradesh,Noida,347905,Yes,Yes,Medium,434308.31
+CUSLRSWPZXK,2024-04-06,Female,27,Retail,Minimum,Delhi,New Delhi,484087,Yes,No,Medium,104970.83
+CUS3FT4ZGCG,2024-11-10,Male,48,Student,Pending,Delhi,Dwarka,840469,Yes,No,Low,393568.01
+CUSLZMWRN58,2025-07-20,Male,29,Retail,Full,Karnataka,Mysuru,820878,Yes,Yes,Medium,393712.22
+CUSW887LFUU,2025-10-31,Female,33,Premium,Full,Gujarat,Ahmedabad,682949,No,No,Medium,61517.2
+CUSH3K8UJJ3,2025-08-18,Female,49,Retail,Minimum,Gujarat,Surat,614145,No,Yes,High,475642.37
+CUSE32D3N35,2024-08-12,Female,40,Premium,Minimum,Uttar Pradesh,Lucknow,768390,No,Yes,Low,101396.6
+CUS7W45UDC4,2024-11-28,Female,35,Premium,Minimum,Karnataka,Mysuru,741812,Yes,Yes,High,208084.41
+CUSXRVDNWZD,2024-11-02,Male,57,Retail,Full,Tamil Nadu,Chennai,242592,No,No,Low,99376.69
+CUSKGNGAFWX,2024-05-08,Female,27,Business,Full,Uttar Pradesh,Lucknow,235064,Yes,Yes,High,423513.11
+CUS3ZA7YUM2,2024-06-07,Male,22,Premium,Minimum,Karnataka,Mysuru,247687,No,Yes,Medium,61994.87
+CUSHRBVBZ8P,2025-08-04,Male,36,Retail,Minimum,Uttar Pradesh,Lucknow,161496,Yes,Yes,High,181911.79
+CUS7WM6KCQX,2025-10-30,Male,19,Student,Pending,Tamil Nadu,Coimbatore,341016,Yes,No,Medium,138446.91
+CUSPBADZMDU,2024-09-13,Female,51,Business,Full,Delhi,Rohini,414820,Yes,No,Low,57545.83
+CUSUFTSMPPJ,2024-04-18,Female,27,Retail,Full,Maharashtra,Mumbai,713571,Yes,Yes,Low,349888.89
+CUSBJPD8WAC,2024-05-03,Female,38,Premium,Pending,Tamil Nadu,Chennai,842107,Yes,No,Low,21627.31
+CUSK447NV9W,2025-11-25,Male,54,Business,Minimum,Uttar Pradesh,Lucknow,344631,Yes,No,Medium,91916.16
+CUSUDV3C4J6,2025-11-18,Female,52,Retail,Minimum,Gujarat,Surat,487319,No,Yes,Low,42208.65
+CUSSUKXA4CT,2025-10-03,Male,21,Retail,Full,Tamil Nadu,Chennai,666330,Yes,No,Medium,160438.97
+CUS4NCVCWCF,2024-10-02,Male,55,Business,Minimum,Gujarat,Ahmedabad,848035,Yes,No,Low,395163.24
+CUSPRTHRX3T,2025-03-30,Female,42,Student,Pending,Tamil Nadu,Chennai,360733,No,No,Low,133189.53
+CUSCATDE9M2,2024-09-03,Male,43,Student,Minimum,Uttar Pradesh,Noida,889467,No,Yes,Medium,11516.39
+CUSC9D69HX9,2025-02-02,Male,62,Retail,Minimum,Delhi,New Delhi,477818,No,No,Medium,72749.96
+CUSPW5YJ3P5,2024-07-09,Male,47,Premium,Minimum,Delhi,Dwarka,384686,Yes,No,Medium,207142.89
+CUSV7W8TVT3,2025-03-01,Male,57,Premium,Pending,Delhi,New Delhi,728210,Yes,Yes,High,390632.48
+CUS76BDRPZH,2026-03-15,Male,56,Business,Minimum,Karnataka,Bengaluru,413223,No,Yes,Low,147012.02
+CUS53ZTPRB3,2026-02-28,Male,50,Retail,Full, Tamil Nadu ,Coimbatore,237212,Yes,No,Medium,399565.52
+CUSFPYBNLVH,2026-01-09,Female,38,Retail,Full,Tamil Nadu,Chennai,129096,Yes,Yes,Low,140824.84
+CUS754J3W9A,2025-04-17,Male,35,Student,Minimum,Delhi,New Delhi,853169,No,No,Low,319477.73
+CUSZ7BSH2RH,2024-08-29,Male,34,Business,Full,Tamil Nadu,Chennai,149439,Yes,No,Medium,153098.79
+CUSQZ55CEG7,2026-01-28,Female,61,Premium,Full,Karnataka,Mysuru,277965,Yes,Yes,High,269678.53
+CUS6MAT3C38,2024-06-14,Male,18,Retail,Pending,Gujarat,Ahmedabad,926109,Yes,Yes,High,436357.19
+CUSK64MFJ78,2025-08-31,Female,56,Retail,Minimum,Tamil Nadu,Coimbatore,662698,No,No,High,367802.9
+CUSS262VK9R,2025-11-22,Male,31,Premium,Pending,Uttar Pradesh,Noida,571366,Yes,Yes,Low,284222.58
+CUS9XRN48U9,2024-07-25,Female,42,Retail,Minimum,Delhi,New Delhi,131248,No,No,Low,6096.44
+CUSM3K7HT7W,2024-10-11,Male,30,Retail,Full,Delhi,Rohini,975876,No,Yes,Low,185344.11
+CUSN4L6BP6N,2025-11-24,Female,57,Business,Pending,Karnataka,Mysuru,592236,Yes,Yes,Medium,386616.29
+CUSTKETUVFV,2025-06-04,Female,47,Retail,Pending,Maharashtra,Pune,576547,No,Yes,High,297553.45
+CUSE62M5WU4,2024-06-29,Male,47,Business,Pending, Maharashtra ,Mumbai,194594,Yes,No,Medium,192855.74
+CUST3WECYNE,2024-07-08,Male,40,Business,Full,Maharashtra,Mumbai,609719,Yes,No,Medium,389861.39
+CUSE5M4YAZC,2025-11-13,Female,35,Retail,Minimum,Maharashtra,Mumbai,193280,No,Yes,Low,344579.23
+CUSC9C8T72A,2024-12-03,Male,45,Retail,Pending,Gujarat,Surat,145738,No,Yes,Medium,27093.44
+CUSBQ3UXAR6,2024-10-22,Male,44,Business,Minimum,Uttar Pradesh,Lucknow,724089,No,No,Medium,383112.56
+CUS3SER33C6,2025-12-31,Female,51,Premium,Full,Tamil Nadu,Chennai,258737,No,Yes,Medium,431091.08
+CUSZQUHYJKT,2024-05-10,Female,63,Retail,Full,Uttar Pradesh,Noida,477598,No,No,Medium,40490.78
+CUSUZAB76LB,2024-10-28,Male,36,Student,Pending,Tamil Nadu,Chennai,507964,Yes,Yes,Low,317106.03
+CUSL7J8X96X,2024-11-26,Male,40,Business,Full,Tamil Nadu,Coimbatore,764499,No,Yes,Medium,141618.51
+CUSY5QT7YUM,2025-06-28,Male,26,Retail,Minimum,Tamil Nadu,Chennai,549218,Yes,No,Low,36468.32
+CUS9LV68M2H,2024-11-13,Male,42,Student,Full,Karnataka,Bengaluru,375532,Yes,Yes,Medium,250726.44
+CUSXUKU8MHA,2024-11-10,Male,47,Business,Minimum,Gujarat,Ahmedabad,710389,Yes,Yes,High,473538.96
+CUS3K5CZBB6,2024-11-11,Male,57,Retail,Full,Gujarat,Ahmedabad,811289,No,No,Medium,377241.43
+CUS55CUUPFB,2025-02-26,Male,,Student,Minimum,Uttar Pradesh,Noida,195246,No,Yes,Low,356990.28
+CUSGYFWVXC7,2024-10-03,Female,47,Student,Minimum,Uttar Pradesh,Lucknow,838174,Yes,No,High,258623.63
+CUS7R2Y5C9V,2025-03-14,Male,53,Premium,Pending,Gujarat,Ahmedabad,408853,Yes,Yes,Low,331411.44
+CUSCJ9WZ75Z,2024-12-15,Male,26,Premium,Pending,Maharashtra,Mumbai,560227,No,No,Low,347878.57
+CUSYB2ECLBJ,2025-04-17,Male,59,Premium,Pending,Delhi,New Delhi,194014,No,Yes,Medium,149619.72
+CUSU8G8AH8T,2024-09-10,Female,43,Student,Minimum,Uttar Pradesh,Lucknow,501777,Yes,No,Low,42514.28
+CUSMKK2JWQP,2025-04-06,Male,27,Business,Minimum,Uttar Pradesh,Noida,924002,No,Yes,High,172089.57
+CUSXDSS6BZ8,2024-12-29,Female,26,Business,Full,Gujarat,Surat,295726,No,Yes,Medium,266048.56
+CUS88BYCYMX,2024-12-23,Female,58,Business,Minimum,Maharashtra,Mumbai,478003,Yes,No,Medium,282376.68
+CUS7VS8CGJC,2025-05-01,Female,41,Student,Full,Karnataka,Mysuru,416761,No,Yes,Low,426797.56
+CUS5JH2UDFD,2025-07-09,Male,44,Premium,Pending,Maharashtra,Mumbai,907738,No,Yes,Low,480544.75
+CUSTXD847ED,2024-05-01,Female,61,Student,Minimum,Gujarat,Ahmedabad,217889,No,Yes,High,482454.28
+CUSS364HQQU,2026-03-10,Male,41,Business,Pending,Gujarat,Ahmedabad,644361,Yes,Yes,Low,460427.04
+CUSCFQ5GPVH,2024-08-10,Male,43,Premium,Pending,Tamil Nadu,Chennai,128090,Yes,No,Low,172312.71
+CUSM6XGHFW2,2025-12-22,Male,23,Business,Minimum,Gujarat,Surat,592350,No,Yes,Low,275837.93
+CUSFV3DSF5N,2025-09-06,Female,58,Student,Pending,Tamil Nadu,Chennai,899061,No,No,Medium,239498.95
+CUSEG9GYE87,2024-12-25,Male,40,Student,Minimum,Karnataka,Mysuru,495341,Yes,No,Low,186109.52
+CUS4WZ5H5DB,2024-12-05,Male,42,Premium,Full,Delhi,Rohini,793211,Yes,No,High,199948.59
+CUSMCZ3BLU3,2026-02-02,Female,31,Business,Full,Uttar Pradesh,Noida,673698,No,No,Low,30568.96
+CUSJPFAVWDZ,2024-04-19,Male,45,Student,Full,Delhi,New Delhi,342561,Yes,Yes,Low,219205.63
+CUS8Y8TRTM4,2025-07-16,Female,25,Premium,Minimum,Tamil Nadu,Chennai,266240,Yes,Yes,Medium,421161.37
+CUSJKW3KABE,2025-04-23,Female,20,Business,Full,Karnataka,Mysuru,134630,Yes,No,Low,176825.16
+CUSGUNJPFQC,2025-07-26,Female,31,Student,Full,Gujarat,Ahmedabad,346174,Yes,No,High,145345.45
+CUSN7PPKLJ6,2025-12-18,Female,46,Business,Minimum,Uttar Pradesh,Noida,702847,No,No,Medium,9079.51
+CUSHUSEZZGU,2024-08-28,Female,48,Business,Full,Gujarat,Ahmedabad,992994,No,Yes,Medium,315333.48
+CUSRU5EHBJP,2025-03-11,Female,51,Student,Minimum,Tamil Nadu,Coimbatore,446834,No,No,Low,277910.93
+CUSV8JMKJLN,2025-11-09,Female,34,Student,Minimum,Tamil Nadu,Chennai,787890,Yes,Yes,Medium,116379.35
+CUSZXX3TAT6,2025-08-30,Female,34,Premium,Minimum,Tamil Nadu,Coimbatore,416772,Yes,No,Low,78005.3
+CUSF4VJNF2Z,2024-05-19,Male,30,Business,Full,Uttar Pradesh,Noida,591201,No,Yes,High,346282.88
+CUSM4QP2VM4,2025-07-12,Male,26,Retail,Minimum,Gujarat,Surat,666423,No,No,Low,473300.73
+CUSQFF3K6B4,2024-07-03,Male,21,Student,Full,Uttar Pradesh,Lucknow,770898,Yes,No,Low,394415.59
+CUSS7FLB83L,2025-03-14,Male,21,Retail,Pending,Tamil Nadu,Chennai,580132,Yes,Yes,High,173654.48
+CUSB79C55RY,2025-12-20,Male,49,Student,Pending,Gujarat,Surat,366891,Yes,Yes,High,227474.55
+CUS5EDFXXJ6,2025-04-05,Female,55,Business,Minimum,Maharashtra,Mumbai,384124,No,Yes,Low,5657.04
+CUSXC2L3QJY,2025-09-02,Male,,Retail,Full,Karnataka,Mysuru,466256,Yes,Yes,High,67343.7
+CUSZFUDL57P,2025-11-08,Male,42,Retail,Full,Gujarat,Surat,795463,No,Yes,High,334577.18
+CUSGDW2BJT5,2024-10-17,Male,52,Student,Pending,Karnataka,Bengaluru,623767,No,No,Low,52438.61
+CUSLTBKKE4A,2025-09-26,Female,65,Retail,Pending,Uttar Pradesh,Lucknow,556491,Yes,Yes,Medium,329422.75
+CUSYPECFKCK,2024-08-23,Female,56,Business,Pending,Delhi,Dwarka,824203,Yes,Yes,High,349305.33
+CUSAHPPZZYB,2025-10-15,Male,53,Premium,Full,Delhi,Dwarka,983374,Yes,Yes,Low,225825.38
+CUS4275FT66,2024-09-15,Female,47,Retail,Minimum,Uttar Pradesh,Noida,555138,No,Yes,Low,486587.17
+CUSSF6YEX5Z,2026-02-09,Male,45,Business,Pending,Maharashtra,Mumbai,275162,Yes,Yes,High,406702.72
+CUSEV8D7YMU,2025-12-28,Female,28,Business,Pending,Maharashtra,Mumbai,969723,Yes,Yes,Medium,224384.58
+CUSLVXWAQKE,2025-03-18,Female,61,Student,Full,Karnataka,Bengaluru,686311,No,No,Medium,138261.91
+CUS35DQKQ8L,2025-12-14,Male,28,Retail,Minimum,Uttar Pradesh,Lucknow,271994,No,Yes,Medium,20022.72
+CUSVB4FTJS2,2025-10-19,Male,44,Premium,Minimum,Tamil Nadu,COIMBATORE,256633,No,No,Low,24098.03
+CUSMNXD62MG,2026-02-25,Female,19,Retail,Pending,Maharashtra,Mumbai,595037,Yes,No,High,401921.11
+CUS2P6DH7K9,2026-01-07,Male,40,Student,Full,Delhi,New Delhi,243578,No,No,Low,92526.28
+CUSAH7WK3JK,2025-12-15,Male,36,Business,Pending,Maharashtra,Mumbai,464587,Yes,Yes,Low,350907.63
+CUSZNX87CYR,2024-04-04,Male,60,Business,Minimum,Uttar Pradesh,Lucknow,814361,No,Yes,High,429679.06
+CUS9LMCCLB5,2024-07-28,Female,47,Retail,Full,Delhi,Rohini,708783,No,No,Low,130348.76
+CUSLRTHDGC3,2024-05-08,Female,30,Retail,Full,Uttar Pradesh,Lucknow,967392,No,Yes,Medium,342293.47
+CUSQKLX7ZR3,2024-08-04,Female,22,Business,Minimum,Karnataka,Bengaluru,320096,No,Yes,High,302498.31
+CUS3J6BUUAB,2026-01-05,Female,28,Business,Full,Karnataka,Mysuru,390387,No,No,High,185670.72
+CUS46LYMS8Z,2025-04-15,Female,47,Retail,Full,Maharashtra,Nagpur,887074,No,No,Medium,405537.15
+CUSR5SNSCZW,2025-06-10,Male,57,Premium,Minimum,Karnataka,Bengaluru,566925,No,Yes,Medium,158153.64
+CUSUH3C4LS2,2025-06-08,Male,48,Business,Minimum,Uttar Pradesh,Noida,777713,No,No,Low,122052.98
+CUSBS435YBL,2025-11-09,Female,56,Student,Pending,Tamil Nadu,Chennai,357263,Yes,No,Low,399340.34
+CUSWT994PM8,2024-04-08,Male,50,Premium,Full,Delhi,Dwarka,609774,Yes,No,Low,427702.53
+CUSNA7KSNJC,2026-01-26,Female,41,Retail,Minimum,Uttar Pradesh,Noida,298085,Yes,Yes,Medium,490074.54
+CUSRGE55JJJ,2024-08-25,Male,29,Business,Pending,Delhi,Rohini,633879,No,No,Medium,377322.2
+CUSH4LZQ5DJ,2026-03-25,Male,51,Retail,Pending,Karnataka,Bengaluru,617385,Yes,No,Medium,326123.84
+CUSGKRAJHAA,2024-11-26,Male,28,Premium,Minimum,Karnataka,Bengaluru,740903,Yes,No,Medium,231181.73
+CUSCBYY4JUF,2025-01-12,Female,42,Business,Pending,Delhi,Rohini,526638,Yes,Yes,Low,186910.56
+CUSFA4YXFDT,2024-08-26,Male,39,Premium,Full,Tamil Nadu,Coimbatore,941574,No,Yes,Low,285835.0
+CUSUAQVADHL,2025-10-09,Male,48,Retail,Pending,Maharashtra,Pune,508784,No,Yes,Low,60415.17
+CUS2Z39DF38,2026-03-28,Female,,Business,Minimum, Karnataka ,Mysuru,325101,No,Yes,Low,477197.75
+CUSJZQ46NAX,2025-11-19,Female,40,Business,Minimum,Gujarat,Ahmedabad,500833,Yes,Yes,Low,53597.17
+CUS8T7C3TN2,2025-02-22,Female,34,Retail,Pending,Gujarat,Ahmedabad,885594,Yes,No,High,278966.38
+CUSURVUCKBU,2024-07-22,Female,20,Premium,Minimum,Delhi,Dwarka,334882,No,No,Medium,216130.88
+CUSF9GZXZ5M,2024-04-10,Male,54,Retail,Minimum,Maharashtra,Nagpur,364369,Yes,No,Low,12059.76
+CUS2W4ER7ZU,2025-11-03,Female,34,Student,Minimum,Delhi,Rohini,142604,Yes,Yes,High,408059.86
+CUSHP6ZHQ7S,2026-03-02,Male,31,Business,Minimum,Uttar Pradesh,Noida,391225,No,No,Low,223515.61
+CUSUY5PEBBE,2025-01-16,Male,43,Premium,Minimum,Tamil Nadu,Coimbatore,656666,No,Yes,Medium,131408.94
+CUSH7WGK8H9,2025-07-23,Female,19,Business,Pending,Karnataka,BENGALURU,516895,Yes,Yes,Low,232591.81
+CUSJPBEHECC,2024-05-27,Male,45,Student,Full,Maharashtra,Mumbai,335288,No,No,Medium,362840.34
+CUS9PHWN8DC,2024-08-26,Male,38,Retail,Pending,Karnataka,Bengaluru,812390,Yes,No,High,476380.67
+CUSS5YNMYNE,2024-04-04,Male,58,Premium,Full,Tamil Nadu,Coimbatore,115775,Yes,No,Low,403235.05
+CUS9ELJGBZ6,2025-02-03,Female,35,Business,Pending,Karnataka,Mysuru,958113,Yes,Yes,Low,335455.02
+CUSTCEH5PKL,2024-10-18,Female,24,Retail,Minimum,Uttar Pradesh,Noida,195533,Yes,No,Medium,98438.62
+CUS3F5DNKZS,2024-06-24,Male,35,Retail,Minimum,Gujarat,SURAT,320050,No,No,Low,120730.58
+CUSUQWP2DWN,2024-07-11,Female,18,Retail,Minimum,Gujarat,Surat,316041,No,No,Low,169179.72
+CUSA7TX4SAE,2024-08-01,Female,49,Retail,Pending,Maharashtra,Nagpur,307581,No,No,Low,20639.03
+CUSFKAZT3Q9,2024-04-08,Female,42,Business,Full,Tamil Nadu,Chennai,372191,No,No,Low,194772.31
+CUSPYH57MZ6,2024-06-07,Female,28,Business,Minimum,Tamil Nadu,Coimbatore,836956,Yes,Yes,High,68908.3
+CUSCAKDP3CA,2025-08-29,Female,53,Retail,Minimum,Uttar Pradesh,Noida,103292,No,Yes,Low,440292.0
+CUSJ9R4UP8L,2025-06-05,Female,39,Business,Full,Karnataka,Mysuru,262282,No,Yes,High,406143.04
+CUSZAKK24MJ,2024-11-19,Male,64,Retail,Minimum,Tamil Nadu,Chennai,202448,No,No,Medium,489360.72
+CUS6KCK5YXN,2024-10-08,Male,,Student,Pending,Uttar Pradesh,Lucknow,316923,Yes,No,Low,429903.56
+CUSGT7RYME6,2025-03-13,Female,33,Business,Minimum,Gujarat,Ahmedabad,463701,Yes,Yes,Medium,100407.39
+CUSVQ82LXZP,2025-03-02,Male,43,Premium,Full,Tamil Nadu,Chennai,864037,Yes,Yes,Low,353230.2
+CUSRDCQM6PD,2024-08-29,Female,18,Premium,Pending,Maharashtra,Nagpur,998082,Yes,Yes,Low,449295.14
+CUS3A96FNRC,2025-11-04,Male,36,Premium,Minimum,Gujarat,Surat,293724,No,No,Low,127275.69
+CUSHD3FJQ97,2025-11-13,Male,32,Premium,Full,Karnataka,MYSURU,834752,Yes,No,Low,270688.61
+CUSDNMB9UPE,2025-11-08,Male,18,Student,Full,Delhi,New Delhi,955705,Yes,No,High,247833.27
+CUSFTX7U4FB,2024-04-23,Male,29,Retail,Minimum,Karnataka,Mysuru,356564,No,Yes,Low,77405.14
+CUS5BVZ9K3X,2025-03-19,Male,26,Retail,Pending,Karnataka,Mysuru,127946,No,Yes,Low,63599.64
+CUSFUQLVL5V,2024-07-02,Female,54,Premium,Full,Karnataka,Mysuru,458505,Yes,Yes,Low,198063.85
+CUSDMZEP8RE,2024-11-21,Female,26,Business,Minimum,Delhi,Dwarka,300332,Yes,Yes,Low,177239.52
+CUSADG2DWKX,2025-03-30,Male,34,Business,Pending,Maharashtra,Pune,665917,Yes,Yes,High,463871.63
+CUSRBRNU862,2025-10-08,Female,51,Premium,Pending,Delhi,Rohini,667789,Yes,No,High,218902.94
+CUS3ASNEUFK,2025-05-20,Female,37,Student,Minimum,Tamil Nadu,Chennai,679307,No,Yes,High,380359.28
+CUSC83HJKUV,2024-04-14,Female,29,Retail,Full,Maharashtra,Nagpur,976561,No,Yes,Low,358729.64
+CUSZCHMGVEK,2024-05-22,Female,21,Student,Full,Uttar Pradesh,Lucknow,236104,No,No,Low,354501.41
+CUSALQGPQPE,2024-04-11,Male,35,Business,Minimum,Gujarat,Surat,885242,Yes,No,Low,232229.05
+CUSM862PY3V,2025-09-18,Male,62,Premium,Minimum,Gujarat,Surat,276894,No,Yes,Medium,154172.4
+CUSFJPLG4UQ,2025-08-22,Female,35,Retail,Pending, Karnataka ,Bengaluru,112675,Yes,No,Low,250679.48
+CUSZJCZH2V4,2025-08-07,Female,47,Retail,Full,Karnataka,Mysuru,863092,No,Yes,High,376344.69
+CUSJPQXNHT3,2025-05-31,Male,,Business,Full,Gujarat,Surat,143001,No,No,Low,145382.94
+CUS2PLBYQ7U,2025-05-27,Female,59,Business,Minimum,Maharashtra,Pune,744149,Yes,No,High,323697.84
+CUSSLV4N2UG,2024-11-10,Female,26,Retail,Pending,Tamil Nadu,Coimbatore,577533,Yes,No,High,428295.57
+CUS5XQPG42N,2025-10-11,Male,53,Premium,Full,Tamil Nadu,Chennai,836549,No,Yes,Low,232093.45
+CUSP4VFUFGY,2025-09-29,Female,42,Premium,Minimum,Tamil Nadu,Chennai,746898,No,No,Low,1494.88
+CUSH7ZJ33Y3,2025-01-04,Male,59,Business,Pending,Karnataka,Bengaluru,857819,Yes,Yes,Medium,1235.61
+CUSR79PKQBA,2024-07-27,Female,38,Retail,Pending,Tamil Nadu,Chennai,991980,Yes,No,Low,258411.9
+CUSFWWCPA7X,2025-10-31,Male,44,Premium,Pending,Gujarat,Surat,377413,No,No,Low,163368.75
+CUSWWLS4RAF,2026-01-06,Male,,Business,Pending,Uttar Pradesh,Noida,573273,No,Yes,Low,305217.41
+CUSE2HL56KM,2024-04-01,Male,63,Student,Full,Gujarat,Surat,360853,No,No,High,200332.84
+CUSHBNQ29PU,2024-08-09,Female,26,Retail,Full,Maharashtra,Mumbai,537206,No,Yes,Medium,474339.55
+CUSGMVU6V4U,2024-09-29,Female,,Retail,Minimum,Uttar Pradesh,Noida,367184,Yes,Yes,High,473789.79
+CUSLVZ9VEEA,2024-07-07,Male,36,Retail,Minimum,Karnataka,BENGALURU,415117,Yes,Yes,Low,258534.81
+CUSEWTEUTW4,2025-02-24,Female,45,Retail,Pending,Uttar Pradesh,Noida,373698,No,Yes,High,470112.45
+CUS9MT6CXH7,2026-01-25,Male,37,Student,Full,Uttar Pradesh,Lucknow,226370,Yes,No,Low,482200.39
+CUSXLNARRWC,2025-08-07,Male,30,Premium,Full,Gujarat,Ahmedabad,142273,Yes,No,High,92332.32
+CUS5KV2RAZT,2025-01-07,Female,62,Premium,Pending,Karnataka,Mysuru,274544,No,Yes,Medium,176161.79
+CUSVC3SMTCZ,2024-05-08,Female,,Premium,Minimum,Maharashtra,Pune,851644,No,No,Medium,59056.22
+CUSV3TF3AGN,2024-12-11,Male,38,Premium,Pending,Karnataka,Bengaluru,831711,No,Yes,Medium,141601.04
+CUSZLPG7VQJ,2024-10-26,Male,57,Retail,Pending,Tamil Nadu,Chennai,979855,No,Yes,Low,46391.82
+CUSNDTTTL3H,2025-05-05,Female,35,Business,Full,Gujarat,Ahmedabad,861695,Yes,Yes,High,447752.3
+CUSKZ4UZUP3,2024-06-05,Female,,Business,Full,Delhi,Rohini,952444,No,Yes,Low,453471.34
+CUSL4NBNPAB,2024-05-20,Male,27,Business,Minimum,Uttar Pradesh,Noida,124437,No,No,Low,344435.5
+CUSQVHDWFNB,2025-11-04,Female,53,Business,Pending,Tamil Nadu,Coimbatore,399172,No,Yes,High,45736.19
+CUSTYVMMG65,2026-01-06,Female,44,Premium,Full,Uttar Pradesh,Lucknow,668077,No,Yes,Medium,5737.26
+CUS6NEM9MMC,2025-06-06,Male,22,Premium,Minimum,Tamil Nadu,Chennai,719425,No,No,Medium,283800.23
+CUS8ZMD3Y9Q,2025-04-20,Male,42,Retail,Pending,Delhi,Dwarka,346469,Yes,No,High,303832.97
+CUSTAXBFHZR,2025-05-11,Female,61,Premium,Minimum,Karnataka,Mysuru,692993,No,No,Medium,20439.1
+CUSHFN38N5W,2025-02-24,Male,57,Premium,Minimum,Uttar Pradesh,Lucknow,898118,Yes,No,Medium,69580.9
+CUSCUEV3R45,2026-02-05,Female,33,Premium,Pending,Karnataka,Mysuru,262241,Yes,No,High,362490.82
+CUSQQGC6S88,2025-08-18,Male,23,Retail,Pending,Maharashtra,Mumbai,595889,No,Yes,Low,448954.52
+CUSWP3MFQEU,2026-02-21,Female,64,Retail,Full,Karnataka,BENGALURU,701543,No,No,Medium,297708.8
+CUSSGU2XZ4Y,2024-07-16,Male,44,Student,Full,Gujarat,Ahmedabad,326993,Yes,Yes,High,111604.65
+CUSDDYU7TWX,2025-04-26,Male,51,Business,Full,Uttar Pradesh,Noida,414752,Yes,Yes,Medium,199146.99
+CUS52S7EQWW,2024-06-05,Female,61,Business,Pending,Tamil Nadu,Coimbatore,549190,No,No,High,387634.66
+CUST955QG3B,2026-02-24,Female,40,Student,Full,Tamil Nadu,Chennai,204727,Yes,No,Medium,215761.22
+CUSNQS335KB,2024-05-24,Male,44,Student,Minimum,Delhi,New Delhi,637456,Yes,No,Medium,433697.86
+CUSAHG6K7EG,2025-07-08,Male,45,Retail,Pending,Gujarat,Ahmedabad,598734,No,No,Low,420429.47
+CUSJGNJALBG,2025-10-21,Male,45,Retail,Minimum,Karnataka,Bengaluru,852067,No,No,Low,325511.47
+CUSMS9ESV5Q,2024-07-02,Female,61,Premium,Minimum,Delhi,New Delhi,103872,Yes,No,High,260239.86
+CUSUFWH9PZM,2024-07-18,Male,59,Retail,Full,Tamil Nadu,Coimbatore,196754,Yes,No,High,250576.04
+CUS44UPT477,2025-04-26,Female,35,Student,Minimum,Karnataka,Bengaluru,803698,No,No,Medium,290672.02
+CUSWQRLUC45,2024-06-12,Female,53,Premium,Pending,Gujarat,Surat,376377,No,No,Low,262799.25
+CUSRCHNDDWX,2026-03-03,Male,19,Student,Minimum,Maharashtra,Mumbai,521307,No,Yes,Low,24014.12
+CUSRETNVHJY,2024-11-11,Male,30,Business,Full,Uttar Pradesh,Lucknow,824059,No,Yes,Medium,221408.46
+CUS4X6DLWX2,2024-09-22,Male,22,Business,Minimum,Gujarat,Ahmedabad,423557,No,Yes,High,459913.24
+CUS935GTQL2,2024-11-19,Female,50,Business,Full,Delhi,New Delhi,532027,No,No,Low,457532.23
+CUS84CGELGR,2025-06-12,Male,26,Retail,Full,Maharashtra,Pune,686374,No,No,High,82256.87
+CUSKN9MTWJH,2024-09-27,Female,58,Student,Full,Maharashtra,Mumbai,876705,Yes,No,Low,221255.75
+CUS6CXNTW86,2024-09-13,Male,64,Premium,Pending,Karnataka,Bengaluru,524744,No,Yes,Low,385439.94
+CUS8W9ZUWN4,2025-06-09,Female,20,Premium,Minimum,Delhi,New Delhi,240131,Yes,No,High,294397.36
+CUSZ9T6RVAR,2024-10-31,Female,37,Premium,Full,Delhi,New Delhi,953075,Yes,Yes,High,192173.19
+CUSGU3M6NVL,2025-04-24,Female,,Premium,Pending,Tamil Nadu,Chennai,940519,No,No,Low,364439.38
+CUS7JTRF7HA,2025-01-21,Female,55,Student,Pending,Maharashtra,Pune,642175,No,No,Low,32232.07
+CUSALHRPDGY,2025-01-22,Female,24,Retail,Full,Gujarat,Ahmedabad,937216,Yes,No,Low,23145.99
+CUSSPE24PT4,2026-01-07,Male,45,Business,Pending,Gujarat,Surat,824967,No,Yes,High,163557.24
+CUSZD3APBLJ,2025-01-21,Male,55,Premium,Minimum,Maharashtra,Mumbai,797134,Yes,Yes,Medium,189201.47
+CUS8Z25DGTG,2024-07-07,Female,37,Premium,Pending,Gujarat,Ahmedabad,519144,No,No,High,221637.86
+CUSUPGFB38H,2024-12-27,Male,29,Student,Full,Delhi,New Delhi,488944,No,Yes,Medium,244218.68
+CUS35SVPKJ3,2025-04-14,Female,58,Business,Pending,Tamil Nadu,Chennai,361977,Yes,No,Low,438776.15
+CUS7EDRFQW7,2025-08-19,Female,27,Business,Pending,Gujarat,Surat,593238,Yes,Yes,Medium,48542.66
+CUSCN3WYCHR,2025-08-26,Male,35,Premium,Minimum,Maharashtra,Nagpur,238217,Yes,No,Medium,391985.29
+CUSNLJEU4F4,2025-06-27,Female,60,Retail,Pending,Uttar Pradesh,Noida,215172,Yes,No,High,455566.08
+CUSQVQXP6HL,2025-11-02,Male,32,Business,Full,Gujarat,Surat,325909,No,No,Medium,328567.34
+CUSTDBU3JZ8,2025-01-06,Male,59,Premium,Minimum,Maharashtra,Nagpur,257833,No,No,Low,202397.07
+CUS6VHE82J6,2024-06-14,Male,52,Student,Minimum,Uttar Pradesh,Lucknow,183715,No,No,Low,427678.74
+CUSGEYUK5AE,2024-07-28,Female,22,Premium,Full,Delhi,Rohini,599580,No,No,Medium,147634.73
+CUSCT8BWK9X,2025-12-11,Female,29,Student,Minimum,Tamil Nadu,Chennai,526267,No,No,Medium,84026.74
+CUSRKCEMR37,2026-02-01,Male,58,Business,Full,Karnataka,Bengaluru,573345,No,No,Low,183127.35
+CUS5FWCEN2M,2024-08-28,Female,34,Retail,Pending,Uttar Pradesh,Noida,636819,No,Yes,Low,2213.48
+CUSTBJ92RTA,2025-05-24,Female,51,Premium,Full,Gujarat,Surat,735432,No,Yes,Low,136823.31
+CUSJVDM3Y7M,2025-10-20,Female,62,Business,Full,Delhi,Dwarka,683558,Yes,No,High,120511.91
+CUS5AKV7YLK,2024-04-18,Male,59,Premium,Minimum,Maharashtra,Nagpur,504253,Yes,No,Medium,490678.73
+CUS9QUDEHXZ,2026-02-19,Female,19,Business,Minimum,Uttar Pradesh,Lucknow,703888,Yes,No,High,482392.03
+CUSK6S3PNZN,2026-03-08,Male,32,Retail,Pending,Uttar Pradesh,Lucknow,393971,Yes,No,High,199534.9
+CUSVNJQ45F3,2026-01-16,Female,43,Retail,Full,Uttar Pradesh,Lucknow,660544,No,No,Medium,141253.42
+CUSFR3AJMB9,2025-04-29,Female,26,Student,Full,Uttar Pradesh,Lucknow,292750,Yes,No,Low,50054.78
+CUSEEKPT26M,2025-12-06,Male,37,Business,Minimum,Karnataka,Bengaluru,293930,Yes,Yes,Medium,48062.22
+CUSUWGVRRVA,2024-07-18,Female,,Student,Pending,Uttar Pradesh,Lucknow,751846,Yes,Yes,Low,143184.51
+CUSZCNWQ32K,2024-08-18,Female,45,Student,Pending,Karnataka,Bengaluru,548802,No,Yes,Medium,88809.17
+CUSE3FCYLTP,2024-06-08,Female,27,Premium,Pending,Tamil Nadu,Coimbatore,609916,Yes,No,High,78078.52
+CUSSKSP7CKE,2026-01-12,Male,45,Business,Pending,Maharashtra,Pune,790702,No,No,High,104741.54
+CUSRT3RLC96,2024-07-15,Male,41,Retail,Minimum,Tamil Nadu,Coimbatore,611549,Yes,No,Medium,471562.03
+CUS8MN7NRPS,2025-08-14,Female,52,Business,Minimum,Maharashtra,Mumbai,249940,Yes,No,Low,375471.56
+CUSVHLAQ2J6,2024-10-01,Male,40,Student,Pending,Tamil Nadu,Coimbatore,694791,No,Yes,Medium,58550.59
+CUSWQGWSCQX,2026-03-16,Female,46,Retail,Full,Uttar Pradesh,Noida,306706,No,Yes,High,70742.07
+CUSACE3E446,2024-10-23,Male,50,Premium,Pending,Uttar Pradesh,Noida,666500,No,No,High,370163.05
+CUSN5WJ766V,2024-10-29,Male,18,Retail,Minimum,Delhi,Dwarka,447919,No,No,Low,237859.13
+CUS6GSSWZBJ,2025-10-06,Male,47,Business,Full,Uttar Pradesh,Lucknow,630250,Yes,Yes,Low,312420.47
+CUSSLKD4QJC,2025-05-18,Female,51,Student,Minimum,Delhi,New Delhi,189325,No,No,Medium,178445.8
+CUSGPRBLA9T,2026-02-09,Male,42,Student,Pending,Gujarat,Ahmedabad,248925,Yes,No,High,241247.93
+CUSXTJPTVG4,2024-06-08,Female,63,Retail,Minimum, Uttar Pradesh ,Lucknow,435476,Yes,No,Medium,213521.32
+CUSQG7TUR64,2025-10-10,Male,62,Student,Pending,Maharashtra,Mumbai,628434,No,Yes,Low,390226.26
+CUS7EBE5EKK,2025-06-28,Male,55,Student,Minimum,Delhi,New Delhi,494472,No,No,Medium,386054.43
+CUSKVZN5G2A,2025-05-22,Male,34,Premium,Pending,Tamil Nadu,Coimbatore,837589,Yes,No,Low,181241.96
+CUSHBDRWD7L,2026-02-17,Female,53,Premium,Minimum,Karnataka,Mysuru,434122,No,Yes,Medium,246252.31
+CUSDURCJH6S,2024-10-09,Male,27,Business,Full,Delhi,Dwarka,664895,No,No,High,450870.04
+CUSEA3YZXAN,2026-02-15,Male,62,Premium,Minimum,Gujarat,Surat,435825,No,Yes,Medium,299337.21
+CUS7BBB4UCQ,2024-07-01,Male,21,Premium,Minimum, Maharashtra ,Mumbai,375263,Yes,No,Medium,212636.42
+CUSF7A3C9XP,2025-05-09,Male,40,Premium,Pending,Maharashtra,Pune,917632,Yes,Yes,High,216608.87
+CUSVKET9ZEP,2025-07-03,Male,52,Premium,Full,Maharashtra,Nagpur,347660,No,No,Low,44346.9
+CUSF7FFPPSY,2026-01-16,Male,55,Premium,Full,Gujarat,SURAT,693075,Yes,Yes,Medium,171028.5
+CUSELVRKTGT,2025-07-21,Male,26,Business,Full,Tamil Nadu,Coimbatore,467965,Yes,No,Low,324319.44
+CUSBW2AVJVW,2024-05-11,Female,22,Student,Pending,Karnataka,Mysuru,137883,No,No,Low,286024.52
+CUSWM9F5PGD,2026-02-07,Female,48,Business,Minimum,Delhi,Rohini,831157,No,No,High,46464.84
+CUSNXV6X7JZ,2025-02-07,Female,50,Premium,Pending,Gujarat,Surat,883850,No,Yes,Medium,281001.39
+CUSW8W54G94,2025-03-28,Male,59,Business,Full,Maharashtra,Nagpur,355700,No,No,High,16321.04
+CUSLB9BFJQZ,2025-02-07,Female,40,Retail,Minimum,Delhi,DWARKA,689538,Yes,Yes,Medium,69284.78
+CUSMXYWKLX8,2024-07-22,Female,64,Retail,Minimum,Uttar Pradesh,Noida,249145,Yes,No,High,15081.65
+CUSFQJT4NFX,2025-04-02,Male,38,Retail,Minimum,Maharashtra,Pune,599789,No,No,Medium,156675.91
+CUSQB2EF5PG,2026-03-07,Male,45,Retail,Pending,Gujarat,Ahmedabad,370048,Yes,No,Medium,80311.99
+CUSUC4H3HVL,2025-06-09,Male,24,Premium,Minimum,Uttar Pradesh,Lucknow,394017,Yes,Yes,Medium,251289.87
+CUSWBM4NM5E,2025-01-24,Female,30,Retail,Pending,Delhi,Dwarka,992169,Yes,No,Low,218221.38
+CUS7CBWF9RD,2024-11-17,Male,45,Premium,Pending,Uttar Pradesh,Noida,744228,Yes,Yes,High,251958.16
+CUSFUHUCLGQ,2024-09-07,Male,35,Business,Minimum,Maharashtra,Nagpur,110855,Yes,Yes,Low,388168.81
+CUSRV6ZKMBV,2025-10-26,Male,64,Premium,Minimum,Tamil Nadu,Chennai,927124,No,Yes,Low,38220.73
+CUSEFB2DHND,2026-02-10,Male,58,Student,Minimum,Maharashtra,Nagpur,535511,Yes,Yes,High,282887.47
+CUS8RHNAZUK,2026-01-25,Female,19,Business,Minimum,Gujarat,Ahmedabad,289061,Yes,No,Low,264778.62
+CUS2V3KJMVE,2025-11-20,Male,33,Business,Full,Delhi,New Delhi,211727,Yes,No,Medium,461871.47
+CUSMRQG5SZ4,2024-04-26,Male,,Retail,Minimum,Tamil Nadu,Chennai,944665,No,No,Low,342256.81
+CUSDFSDNTP6,2026-02-17,Male,52,Premium,Full,Maharashtra,Nagpur,816084,Yes,No,High,113893.08
+CUS9ZE89VXF,2025-11-12,Female,51,Premium,Minimum,Delhi,Rohini,191755,Yes,No,High,291902.77
+CUSLQV3ZW4R,2025-08-05,Male,52,Retail,Minimum,Tamil Nadu,Chennai,553685,Yes,No,Low,316105.36
+CUS5DP4FQ84,2025-05-22,Male,28,Retail,Minimum,Gujarat,Surat,900702,Yes,Yes,Medium,38891.44
+CUS3YDH9G73,2024-10-11,Female,39,Premium,Full,Tamil Nadu,Coimbatore,828597,No,Yes,High,299052.12
+CUSRJZVE726,2024-09-04,Female,24,Premium,Pending,Uttar Pradesh,Lucknow,296995,No,Yes,Low,348258.64
+CUSVMDG2JHL,2025-11-07,Female,55,Student,Minimum,Tamil Nadu,Chennai,760223,No,Yes,High,492643.11
+CUSDR2GW2CN,2026-03-21,Male,59,Premium,Pending,Uttar Pradesh,Lucknow,279029,No,Yes,High,308556.32
+CUSP7FHL6DT,2024-06-02,Male,37,Student,Full,Gujarat,Ahmedabad,468089,Yes,Yes,High,368051.39
+CUSPJVUDRGT,2025-03-11,Male,22,Retail,Pending,Tamil Nadu,Chennai,309331,No,No,Medium,308443.2
+CUSUFWFRYPX,2025-11-13,Male,32,Business,Minimum,Maharashtra,Nagpur,394065,Yes,No,Low,189584.08
+CUSZJG3XTHH,2025-09-07,Male,57,Premium,Pending,Gujarat,Ahmedabad,445788,No,Yes,Medium,134859.79
+CUS5F2T6SVM,2025-11-13,Female,20,Business,Full,Karnataka,Bengaluru,230653,Yes,Yes,Low,381130.05
+CUSESQ79ZVN,2025-01-06,Female,23,Business,Pending,Uttar Pradesh,Noida,561703,Yes,Yes,Low,481705.29
+CUS387QLRMP,2024-12-23,Male,41,Student,Pending,Maharashtra,Nagpur,642242,No,Yes,Medium,162440.47
+CUS3PY3HLB4,2025-03-10,Male,61,Premium,Pending,Delhi,Dwarka,439451,No,No,High,86628.62
+CUS9CP2SKHZ,2025-09-09,Female,57,Premium,Minimum,Tamil Nadu,Coimbatore,895965,No,No,Low,453322.34
+CUSMNR6NPBG,2025-07-15,Male,46,Student,Minimum,Gujarat,Surat,599937,Yes,No,Low,419180.14
+CUS5Q6FPEHN,2025-01-12,Male,50,Business,Minimum,Tamil Nadu,Coimbatore,715968,No,Yes,Medium,375077.34
+CUSRQTKJE8R,2024-12-02,Male,35,Retail,Full,Karnataka,Bengaluru,490700,No,No,High,253367.2
+CUSZLS8LXML,2025-01-23,Male,65,Premium,Full,Maharashtra,Nagpur,713327,No,No,Low,39792.88
+CUS9CD6SZQ7,2025-02-16,Female,42,Premium,Pending,Gujarat,Surat,743941,Yes,No,High,67017.03
+CUSUAWCYYYA,2025-12-06,Male,23,Student,Full,Tamil Nadu,Coimbatore,133797,No,No,Medium,225808.08
+CUSUCQZLJKK,2025-10-18,Male,65,Student,Full,Maharashtra,Mumbai,425156,No,No,Medium,48208.26
+CUSCXAMMJ8P,2025-04-11,Male,51,Business,Pending,Delhi,New Delhi,810322,Yes,Yes,High,489613.46
+CUS49DQ2FT8,2025-09-14,Female,56,Premium,Full,Karnataka,Mysuru,264611,Yes,No,High,231923.49
+CUSZDCLRGCC,2025-11-23,Female,60,Retail,Minimum,Maharashtra,Mumbai,746592,No,No,High,274740.27
+CUSQZYH3L6D,2025-02-22,Male,24,Student,Pending,Gujarat,Surat,499020,Yes,Yes,Low,447638.19
+CUSXEZNE47E,2024-09-11,Male,18,Business,Pending,Gujarat,Ahmedabad,341586,Yes,No,Medium,65188.37
+CUSQYFA8X7J,2026-01-03,Male,27,Student,Minimum,Maharashtra,Nagpur,945166,No,Yes,Medium,276432.83
+CUSA356J8N9,2024-12-25,Female,40,Student,Minimum,Maharashtra,Mumbai,331271,No,No,High,440096.7
+CUS99VHGXBW,2026-03-15,Male,57,Retail,Minimum,Karnataka,Mysuru,633661,Yes,Yes,Medium,61065.97
+CUSU9LHFYKC,2025-09-16,Male,39,Premium,Minimum,Gujarat,Surat,789447,No,No,Low,404010.28
+CUSS24LYE6M,2026-01-02,Female,50,Business,Full,Karnataka,Mysuru,661174,No,No,Medium,453370.63
+CUSA8J3H9ZU,2025-08-28,Female,63,Student,Full,Gujarat,Surat,191211,Yes,No,High,193192.97
+CUSLDZDVRJH,2025-06-29,Male,31,Business,Pending,Maharashtra,Pune,628814,Yes,Yes,Low,198303.29
+CUS2LRWFJEJ,2024-06-27,Male,31,Premium,Full,Maharashtra,Mumbai,680437,Yes,Yes,Medium,435298.27
+CUS3SNZDMJP,2025-04-19,Female,43,Business,Pending,Tamil Nadu,CHENNAI,701238,Yes,Yes,High,345591.54
+CUSQWX3MB96,2025-05-24,Male,44,Business,Minimum,Gujarat,Surat,736842,No,No,Medium,320853.19
+CUSAT2ARLX6,2025-05-10,Male,35,Premium,Pending,Karnataka,Mysuru,896220,Yes,No,High,285397.08
+CUSPNL6RMKV,2025-06-30,Female,21,Student,Full,Karnataka,Mysuru,827642,Yes,No,Low,173214.22
+CUSDBBDLJQH,2025-07-22,Male,59,Student,Full,Karnataka,Mysuru,199856,No,No,High,187359.23
+CUSLHEMMT4X,2026-02-11,Female,25,Premium,Full,Maharashtra,Nagpur,275787,Yes,Yes,High,368162.99
+CUSAADNU9WD,2025-06-29,Female,41,Student,Minimum,Gujarat,Surat,228619,No,Yes,Low,304437.32
+CUSCMXXBDZ8,2024-04-20,Female,33,Student,Full,Tamil Nadu,Chennai,521322,Yes,No,Low,395398.06
+CUS63YVBBET,2025-04-12,Female,32,Student,Full,Tamil Nadu,Chennai,992407,Yes,No,Medium,356277.61
+CUS268J8G29,2025-06-27,Female,60,Student,Minimum,Gujarat,Surat,864893,No,No,High,389312.68
+CUS5SPUCEEG,2025-09-01,Female,38,Student,Full,Delhi,New Delhi,759739,No,No,Medium,350183.2
+CUS4J7DD2T5,2026-03-04,Female,64,Student,Pending,Maharashtra,Pune,415525,Yes,No,Medium,469580.26
+CUSEACXHHJB,2026-02-16,Female,48,Student,Minimum,Karnataka,Mysuru,669862,Yes,No,Medium,72618.42
+CUSRWYCP8RB,2024-04-03,Female,45,Student,Full,Uttar Pradesh,Noida,214492,Yes,No,Low,161789.19
+CUSXN73U8Z2,2025-12-15,Female,27,Student,Full,Gujarat,Ahmedabad,111298,No,No,Low,59373.92
+CUSVWNE58NA,2024-06-08,Female,50,Business,Minimum,Karnataka,Bengaluru,815593,Yes,Yes,Medium,181362.84
+CUSRLJU2YD6,2024-06-26,Male,56,Student,Minimum,Maharashtra,Pune,616719,No,Yes,Medium,349779.8
+CUSPQBUCJ7N,2025-03-20,Female,60,Student,Minimum,Maharashtra,Mumbai,109846,No,No,Low,155426.92
+CUSW44WRHHF,2026-02-22,Male,62,Student,Pending,Gujarat,Surat,940950,Yes,Yes,High,46818.46
+CUS55FBV56M,2024-04-21,Female,27,Student,Minimum,Karnataka,Mysuru,274503,No,Yes,Medium,253701.51
+CUSUVJXSMP4,2024-10-26,Female,47,Student,Pending,Karnataka,Bengaluru,492781,No,Yes,High,102957.74
+CUSNRU637C3,2024-08-26,Male,61,Premium,Minimum,Uttar Pradesh,Noida,926061,Yes,Yes,High,294898.62
+CUSN34648N9,2025-01-12,Male,21,Retail,Full,Maharashtra,Pune,377768,No,No,Medium,266088.17
+CUSDU233JM8,2024-07-19,Female,19,Premium,Minimum,Karnataka,Bengaluru,339793,Yes,Yes,Low,124928.66
+CUS6C96T878,2024-05-06,Female,29,Retail,Full,Delhi,Rohini,798910,No,No,Medium,57870.2
+CUS2TSRACBS,2024-10-17,Female,57,Premium,Pending,Delhi,New Delhi,829993,Yes,Yes,Medium,203192.48
+CUSWADFXUJF,2025-02-22,Male,62,Premium,Full,Maharashtra,Pune,660892,Yes,No,Low,397912.67
+CUS9EERJXLY,2025-07-01,Male,53,Premium,Pending,Karnataka,Mysuru,858982,No,Yes,Low,113808.93
+CUS44U52USU,2025-07-05,Female,47,Business,Pending,Maharashtra,Nagpur,216076,No,Yes,Medium,280863.56
+CUSPNMC7HCK,2025-11-18,Male,39,Business,Pending,Tamil Nadu,Chennai,584903,No,Yes,High,487255.88
+CUSD625HSXB,2025-08-01,Male,18,Retail,Full,Tamil Nadu,Coimbatore,832956,No,No,Low,239202.19
+CUSNY94EJEB,2024-09-19,Male,29,Premium,Full,Maharashtra,Pune,425833,Yes,No,Medium,480020.8
+CUS9AACJ73G,2025-11-07,Female,23,Business,Minimum,Karnataka,Mysuru,724037,Yes,Yes,Low,215922.47
+CUSQ2NAZEUU,2025-02-03,Male,36,Premium,Pending,Maharashtra,Nagpur,360659,Yes,No,High,246608.3
+CUSZZQM58HG,2026-03-24,Male,30,Premium,Pending,Maharashtra,Nagpur,203397,Yes,Yes,Low,467159.75
+CUSH6XB9PDF,2025-03-15,Male,38,Retail,Minimum,Maharashtra,Pune,611153,Yes,No,Medium,162470.96
+CUS8J9BE64X,2025-11-23,Male,64,Business,Minimum,Tamil Nadu,Chennai,466263,Yes,No,High,480518.5
+CUS5DY5LRD7,2026-04-01,Female,63,Student,Minimum,Delhi,Dwarka,431289,Yes,Yes,Low,229371.62
+CUSKBVXSMWV,2024-05-13,Female,21,Premium,Pending,Delhi,Rohini,256027,No,Yes,High,297151.46
+CUSXNHSPSYZ,2025-05-06,Female,20,Retail,Full,Delhi,Rohini,263664,No,Yes,Low,362139.22
+CUSX5QWQMKQ,2026-02-19,Female,36,Premium,Full,Uttar Pradesh,Lucknow,583866,Yes,No,Medium,240662.58
+CUSNSPM5LRD,2025-06-20,Male,,Retail,Minimum,Uttar Pradesh,Lucknow,466466,No,No,Medium,379331.66
+CUSYRHXDRTD,2025-07-25,Male,39,Business,Pending,Maharashtra,Mumbai,132873,Yes,Yes,High,423394.63
+CUSSRKDGG3K,2024-11-29,Female,54,Student,Full,Tamil Nadu,Coimbatore,384656,No,No,Low,256236.33
+CUSDVNEE2WB,2025-04-03,Male,24,Premium,Pending,Tamil Nadu,Chennai,112553,No,Yes,Medium,201572.2
+CUS35GESKJW,2025-10-08,Male,34,Premium,Full,Delhi,Dwarka,662761,No,Yes,High,35713.05
+CUSCMHC4DTY,2025-07-18,Male,54,Retail,Minimum,Tamil Nadu,Chennai,954151,Yes,No,Medium,478228.33
+CUSZPT2K9HC,2025-02-06,Male,55,Retail,Full,Gujarat,Ahmedabad,426966,No,Yes,High,180898.66
+CUS336QK4QG,2025-01-07,Female,19,Premium,Minimum,Delhi,Dwarka,999522,No,No,Medium,309309.32
+CUSVHVYN9VC,2024-04-04,Female,61,Retail,Minimum,Uttar Pradesh,Noida,128062,No,No,Medium,203798.35
+CUSHB7AJKSQ,2025-02-24,Male,47,Student,Minimum,Delhi,New Delhi,890095,Yes,No,Medium,474867.25
+CUSL7V347QD,2025-08-06,Female,55,Student,Full,Maharashtra,Nagpur,392884,Yes,Yes,Low,332958.87
+CUSUPYL8H9R,2026-02-09,Male,63,Retail,Pending,Uttar Pradesh,Noida,743221,No,No,Low,52330.95
+CUS52YESYE7,2025-11-03,Female,33,Business,Pending,Tamil Nadu,Chennai,310510,Yes,No,High,195563.2
+CUSMTD54QE6,2024-04-07,Female,,Business,Pending,Delhi,Rohini,758916,No,No,Medium,2948.84
+CUSJEY9Z9NZ,2024-11-30,Male,65,Retail,Minimum,Maharashtra,Nagpur,957710,No,No,Low,207931.44
+CUST38ZWC85,2024-10-15,Female,30,Premium,Minimum,Uttar Pradesh,NOIDA,164342,No,No,High,62872.03
+CUSH9589ZCE,2026-01-04,Male,27,Premium,Full,Gujarat,Surat,374515,Yes,No,High,119748.55
+CUS7VC5PAHH,2025-02-19,Female,33,Student,Pending,Uttar Pradesh,Lucknow,372668,No,Yes,Low,156854.15
+CUSJXJ83ZPY,2024-12-20,Male,38,Business,Pending,Uttar Pradesh,Noida,807594,Yes,No,High,444444.57
+CUSB7UYAZ88,2025-12-16,Female,32,Student,Pending,Tamil Nadu,Coimbatore,305065,No,No,High,158265.65
+CUS84JQXCRG,2025-10-30,Male,19,Retail,Pending,Karnataka,Bengaluru,145048,No,No,Low,16520.65
+CUS8W9TSH75,2025-11-13,Male,18,Retail,Pending,Uttar Pradesh,Lucknow,571008,Yes,No,Low,272612.61
+CUSXFVP6WLF,2025-06-22,Female,31,Retail,Minimum,Karnataka,Bengaluru,319995,No,Yes,Medium,67752.87
+CUSEWHYGJE4,2024-05-10,Male,45,Student,Pending,Maharashtra,Pune,594136,No,Yes,Low,103567.48
+CUSJJ8NPJQA,2025-04-18,Male,25,Business,Minimum,Delhi,Rohini,433291,Yes,No,High,286786.29
+CUSZ2D4YMYY,2024-07-11,Female,43,Premium,Full,Gujarat,Surat,882397,Yes,No,Low,385908.35
+CUS24LX4QYT,2025-03-04,Female,52,Student,Minimum,Delhi,New Delhi,938098,No,Yes,Low,304771.53
+CUSLYKZVFL3,2026-03-21,Female,27,Student,Full,Maharashtra,Pune,440932,Yes,Yes,Medium,780.89
+CUSU7B26X8F,2025-09-26,Male,,Student,Full,Uttar Pradesh,Noida,509380,Yes,Yes,High,123585.18
+CUS65ED7LNB,2025-11-13,Female,24,Business,Minimum,Uttar Pradesh,Noida,703330,No,No,High,121735.01
+CUSAHUV958W,2026-01-21,Male,39,Business,Pending,Gujarat,Ahmedabad,343541,No,No,Medium,496760.46
+CUSA3JLWS7S,2025-05-06,Female,60,Retail,Full,Delhi,Dwarka,600119,No,Yes,Medium,338756.65
+CUS9WDXQ8D7,2024-05-29,Male,55,Business,Minimum,Tamil Nadu,Chennai,681252,No,Yes,High,94049.88
+CUS3LFHYY3K,2026-03-01,Female,62,Student,Minimum,Delhi,New Delhi,256024,Yes,Yes,Medium,57216.3
+CUSPK73U33D,2024-10-17,Male,27,Premium,Pending,Karnataka,Bengaluru,844577,Yes,No,Medium,148371.79
+CUSX7ML8UB9,2024-12-11,Male,44,Retail,Minimum,Tamil Nadu,Coimbatore,644786,Yes,Yes,Medium,282999.78
+CUS6UFXEUML,2025-06-09,Male,57,Retail,Full,Gujarat,Ahmedabad,557623,No,Yes,Low,191505.08
+CUSWX24UW4Z,2025-10-17,Male,59,Student,Full,Gujarat,Ahmedabad,884961,No,Yes,Medium,389812.2
+CUSTRT6367B,2025-12-27,Female,55,Business,Minimum,Karnataka,Mysuru,876629,No,No,Medium,7063.9
+CUS4W68QYJ4,2026-03-11,Female,21,Student,Minimum,Uttar Pradesh,Noida,249190,No,Yes,High,153504.3
+CUSE3ENZY2J,2025-12-05,Female,48,Business,Pending, Tamil Nadu ,Chennai,167217,Yes,No,High,262086.51
+CUSEXHMXCNA,2024-12-25,Male,20,Student,Full,Delhi,New Delhi,780383,Yes,Yes,Medium,413591.61
+CUSH9UZVQE7,2024-11-18,Male,,Retail,Minimum,Delhi,Rohini,464920,No,No,Low,343195.74
+CUSXFC9F6R6,2026-03-22,Female,28,Business,Minimum,Gujarat,Ahmedabad,502210,No,Yes,Low,140999.69
+CUSMZQB3XM6,2024-07-25,Male,42,Retail,Pending,Tamil Nadu,Coimbatore,435786,No,No,Low,404263.08
+CUSX3SVNSJU,2025-12-05,Male,41,Premium,Full,Tamil Nadu,Coimbatore,252417,No,Yes,Low,450730.42
+CUS7S358JX6,2024-05-29,Male,62,Retail,Minimum,Delhi,Dwarka,263784,Yes,No,Medium,77854.21
+CUS7A5K44S6,2026-02-08,Male,55,Premium,Full,Uttar Pradesh,Noida,208730,No,No,High,237482.63
+CUSPQRT3ME4,2024-12-25,Female,36,Retail,Minimum,Maharashtra,Mumbai,391121,Yes,Yes,High,463139.09
+CUS99P6ALVF,2025-11-17,Female,45,Business,Full,Maharashtra,Nagpur,224600,Yes,No,Medium,277415.01
+CUSE75B8QXL,2026-03-24,Female,44,Premium,Full,Tamil Nadu,Chennai,412739,No,No,Medium,94432.48
+CUSWGYR5TR2,2024-08-12,Male,53,Premium,Full,Delhi,New Delhi,246286,Yes,Yes,High,261894.13
+CUSU7L8JUYS,2025-06-18,Female,64,Premium,Minimum,Uttar Pradesh,Noida,882019,Yes,Yes,Low,433796.65
+CUSEQ5RNPTX,2025-01-26,Male,60,Premium,Minimum,Tamil Nadu,Coimbatore,378879,No,No,Medium,121737.58
+CUS8E34RYBJ,2024-10-15,Male,28,Business,Minimum,Tamil Nadu,Chennai,900380,Yes,No,Medium,169206.7
+CUS369WKDRT,2025-11-14,Female,35,Business,Pending,Tamil Nadu,Chennai,803729,No,No,High,114517.92
+CUSVCYKVMQY,2024-09-30,Male,56,Business,Minimum,Maharashtra,Nagpur,162030,Yes,Yes,High,24075.64
+CUSADZSC2EH,2025-09-06,Male,47,Retail,Minimum,Maharashtra,Nagpur,766776,No,No,Low,255991.14
+CUS7MPVQ7XK,2025-02-21,Male,41,Business,Minimum,Tamil Nadu,Chennai,686312,Yes,No,Low,344994.56
+CUS6E7862WS,2026-02-08,Male,60,Premium,Full,Maharashtra,Nagpur,761310,No,No,Medium,101639.35
+CUS8GZXHZCF,2025-02-02,Male,20,Business,Pending,Uttar Pradesh,Lucknow,970793,Yes,No,Medium,286051.23
+CUSA7R7C3W6,2026-03-26,Female,31,Student,Pending,Uttar Pradesh,Lucknow,284445,No,No,High,208297.36
+CUSKE2E2V6Y,2024-12-01,Female,41,Premium,Minimum,Maharashtra,Pune,222701,Yes,Yes,High,77462.85
+CUSL8ZYD8HP,2024-10-14,Male,48,Business,Minimum,Gujarat,Ahmedabad,436655,Yes,Yes,Low,361227.39
+CUSJ3UP8C6R,2024-12-11,Male,60,Student,Pending,Maharashtra,Mumbai,628302,Yes,Yes,High,486223.7
+CUS2YQ5AG5V,2025-02-18,Male,33,Premium,Pending,Gujarat,Ahmedabad,583616,Yes,Yes,Medium,54493.43
+CUS43U5CWTG,2025-09-18,Male,39,Retail,Pending,Gujarat,Surat,616830,Yes,Yes,High,425533.55
+CUSM8ZM9DVD,2026-03-04,Male,33,Retail,Minimum,Karnataka,Bengaluru,370634,Yes,No,Medium,219768.37
+CUSP3SZ8JNR,2025-05-29,Female,23,Business,Full,Uttar Pradesh,Noida,286921,Yes,No,High,107480.85
+CUSPNDNAGNC,2024-06-14,Female,32,Student,Full,Tamil Nadu,Chennai,193852,No,Yes,Low,145388.87
+CUSXJLUX3AH,2026-01-08,Male,64,Student,Pending,Gujarat,SURAT,941924,Yes,No,High,116261.15
+CUSLXQ9UJ2V,2025-11-16,Female,30,Student,Full,Karnataka,Bengaluru,135574,Yes,No,Low,405330.22
+CUSXLYKF8JV,2026-03-31,Male,65,Retail,Pending,Uttar Pradesh,Noida,568534,Yes,No,Medium,230748.16
+CUS2UHX4YT4,2026-03-15,Female,39,Student,Full,Gujarat,Surat,178530,Yes,Yes,Medium,437041.41
+CUSKY5FYW6H,2025-10-25,Male,21,Premium,Full,Uttar Pradesh,Noida,441533,No,No,High,228444.17
+CUS4LT6ZCS9,2024-07-08,Female,63,Retail,Minimum,Gujarat,Surat,710820,Yes,Yes,High,229009.53
+CUS5R84X752,2025-02-04,Male,29,Business,Minimum,Karnataka,Bengaluru,264442,Yes,Yes,High,484471.65
+CUSUUVXPATM,2025-08-08,Male,65,Student,Minimum,Maharashtra,Pune,972380,Yes,No,Low,405465.93
+CUSW2PY228H,2025-09-23,Female,61,Premium,Pending,Tamil Nadu,Chennai,529754,No,Yes,Medium,399322.46
+CUSNQPNXCVF,2025-03-15,Female,32,Retail,Minimum,Gujarat,Surat,231079,No,No,Medium,86329.33
+CUSHVYB9242,2024-11-15,Male,40,Premium,Full,Karnataka,Mysuru,858466,No,Yes,Low,68433.5
+CUS9ETMN22H,2024-11-09,Male,,Business,Minimum,Tamil Nadu,Chennai,786796,Yes,No,Low,102604.77
+CUSGH2XWT3G,2024-12-30,Female,61,Retail,Full,Tamil Nadu,Chennai,541415,No,Yes,High,314102.88
+CUSMK4EMXTH,2026-03-24,Male,53,Premium,Pending,Karnataka,Mysuru,941785,Yes,Yes,High,228678.7
+CUSX5XCMHDS,2026-02-23,Female,20,Student,Pending,Uttar Pradesh,Noida,579977,Yes,No,Medium,209066.78
+CUSUTHTMV6A,2025-11-03,Male,34,Business,Pending,Delhi,Rohini,403070,Yes,Yes,High,281659.66
+CUSM2WGRSGB,2025-05-30,Male,29,Premium,Pending,Karnataka,Mysuru,314439,No,No,Medium,282357.99
+CUSXADDVKSN,2025-06-11,Female,58,Business,Minimum,Uttar Pradesh,Lucknow,607871,No,Yes,High,335612.2
+CUSDP72XM8D,2025-08-21,Male,63,Business,Minimum,Uttar Pradesh,Lucknow,625518,Yes,No,Medium,218653.21
+CUSQ3KQCS2S,2024-10-13,Female,56,Premium,Full,Delhi,Dwarka,333089,No,Yes,Medium,125942.09
+CUS9FDMBHQA,2024-09-29,Male,23,Student,Minimum,Tamil Nadu,Coimbatore,295310,Yes,Yes,Medium,22617.73
+CUS4NLM3YYY,2025-11-10,Male,50,Business,Full,Maharashtra,Nagpur,885601,Yes,Yes,Low,293267.41
+CUSA96C535D,2025-09-14,Male,39,Retail,Pending,Tamil Nadu,Chennai,199498,Yes,No,High,219292.08
+CUSRRTWVE5Y,2026-02-06,Male,26,Retail,Minimum,Uttar Pradesh,Noida,393023,No,Yes,Low,21524.58
+CUSB9G5C7RS,2026-02-11,Male,42,Business,Minimum,Karnataka,Bengaluru,550181,No,No,High,47104.55
+CUSP4CCDZ5Y,2025-10-20,Male,36,Business,Pending,Delhi,New Delhi,551385,Yes,Yes,High,352094.41
+CUS25BKAFC2,2025-11-06,Male,49,Retail,Full,Gujarat,Ahmedabad,139993,Yes,No,Medium,282179.53
+CUS6ANU3Z47,2025-11-01,Male,35,Retail,Full,Karnataka,Mysuru,250025,Yes,No,High,179863.81
+CUSF5XWKNNC,2025-06-16,Female,18,Premium,Pending,Gujarat,Surat,506239,Yes,No,Medium,42858.78
+CUS2TP2KSJ8,2024-08-19,Male,49,Premium,Minimum,Tamil Nadu,Coimbatore,190950,Yes,No,Low,137121.45
+CUSLZ4AL44K,2024-09-03,Male,41,Student,Minimum,Maharashtra,Pune,445387,Yes,No,High,75132.12
+CUSDV67U76H,2026-03-30,Female,48,Premium,Pending,Maharashtra,Mumbai,418491,Yes,Yes,Low,464021.15
+CUSCR856SSW,2024-11-20,Female,36,Business,Minimum,Tamil Nadu,Chennai,537268,Yes,No,High,261577.89
+CUSZ94EKZEL,2024-10-18,Female,34,Student,Full,Uttar Pradesh,Lucknow,595782,No,No,Medium,354441.36
+CUSTRLYSCXB,2025-10-06,Male,36,Retail,Full,Uttar Pradesh,Lucknow,928744,No,Yes,Low,317967.39
+CUSC7MU5NKY,2025-05-02,Female,45,Student,Minimum,Delhi,New Delhi,196715,Yes,Yes,High,103407.9
+CUSKVRZTMTP,2024-11-18,Female,45,Premium,Pending,Gujarat,Surat,233760,No,No,High,433808.98
+CUSFF5LT7QK,2024-07-30,Male,42,Student,Full,Maharashtra,Mumbai,521754,Yes,Yes,High,483506.08
+CUS5TE5FXTD,2024-09-13,Male,64,Business,Pending,Tamil Nadu,Chennai,714706,No,Yes,High,380364.83
+CUS8BJMHFJ7,2026-02-05,Male,42,Premium,Full,Tamil Nadu,Coimbatore,684403,Yes,No,High,9979.05
+CUSJ8DYZU7Z,2025-04-21,Female,49,Premium,Full,Uttar Pradesh,Lucknow,519167,No,No,High,246439.26
+CUSG3PG2CJV,2025-11-03,Female,25,Business,Minimum,Tamil Nadu,Coimbatore,134768,Yes,Yes,Low,112359.95
+CUSSAKZPJV2,2025-02-10,Female,60,Retail,Full,Delhi,Rohini,604582,Yes,Yes,Medium,227367.59
+CUSXNFBXD32,2025-07-17,Female,61,Student,Pending,Uttar Pradesh,Noida,304964,Yes,No,Medium,4052.95
+CUSKV4QRWF4,2025-03-10,Female,40,Student,Full,Delhi,Dwarka,970269,No,Yes,High,457944.96
+CUS6BNENRP3,2025-01-04,Female,58,Premium,Full,Tamil Nadu,Coimbatore,995136,No,No,Medium,324063.35
+CUSAMQFWTJ4,2024-12-16,Male,52,Premium,Minimum,Gujarat,Ahmedabad,864828,No,No,High,94650.22
+CUSPN9SYJ2R,2024-12-10,Male,51,Premium,Pending,Gujarat,Ahmedabad,573909,No,Yes,Low,445480.9
+CUSWJ9365ZH,2025-01-13,Male,23,Retail,Minimum,Tamil Nadu,Coimbatore,758804,No,No,Low,241727.89
+CUS5LN9J6RW,2026-02-28,Female,40,Premium,Full,Uttar Pradesh,Lucknow,133244,Yes,No,Low,363236.48
+CUSPRRW7T88,2025-03-09,Male,31,Premium,Full,Uttar Pradesh,Noida,531201,No,Yes,Medium,458374.87
+CUSU2W25M64,2025-08-15,Female,45,Business,Pending,Uttar Pradesh,Lucknow,398580,Yes,No,Medium,310285.44
+CUSBADQ5S33,2025-09-09,Female,55,Premium,Minimum,Tamil Nadu,Chennai,309613,Yes,Yes,Medium,313353.49
+CUS54EV2DMG,2024-04-06,Female,18,Premium,Minimum,Karnataka,Mysuru,561548,Yes,No,Medium,402644.57
+CUSQ7AE9VGT,2026-03-01,Male,20,Premium,Minimum, Delhi ,New Delhi,463426,No,No,High,224419.59
+CUS2RQG38E4,2025-06-29,Male,24,Business,Minimum,Uttar Pradesh,Noida,479937,No,No,High,209691.96
+CUS6UH7DPZ4,2025-03-11,Female,50,Premium,Pending,Uttar Pradesh,Lucknow,367709,No,No,High,145595.17
+CUSQ5VM3V37,2024-04-28,Female,54,Premium,Full,Maharashtra,Pune,397661,Yes,Yes,Low,257400.04
+CUS3HVVABKL,2025-11-22,Female,49,Retail,Minimum,Maharashtra,Pune,445916,No,Yes,Medium,450868.12
+CUSQV3NDE2E,2025-06-16,Female,41,Business,Pending,Maharashtra,Pune,352349,No,No,Medium,311432.28
+CUS38PT9GM9,2025-06-20,Male,23,Student,Minimum,Karnataka,Mysuru,488556,No,No,High,160869.47
+CUSYQHNNB8X,2026-01-01,Male,23,Retail,Full,Maharashtra,Mumbai,982082,Yes,Yes,Low,81300.82
+CUSVGXHGUHU,2024-05-04,Female,44,Student,Full, Karnataka ,Bengaluru,523814,Yes,No,Low,369704.54
+CUSSCKZNKJZ,2025-02-01,Male,53,Student,Full,Uttar Pradesh,Lucknow,964853,No,No,High,283455.92
+CUSQC7J4G3V,2025-09-22,Female,55,Student,Full,Karnataka,Mysuru,538618,Yes,Yes,High,493183.37
+CUS3EXW9WJT,2025-11-12,Female,33,Retail,Full,Maharashtra,Mumbai,925463,No,No,High,192828.56
+CUSN4794QNX,2026-02-08,Male,41,Student,Minimum,Karnataka,Mysuru,367764,No,No,Low,441463.76
+CUSBE9SQQDM,2024-05-14,Female,23,Business,Minimum,Karnataka,Bengaluru,294646,Yes,No,Medium,205672.92
+CUSXYBJGTAB,2025-08-15,Female,44,Business,Pending,Maharashtra,Mumbai,727675,Yes,No,Low,236804.23
+CUSVP83G6SG,2025-03-26,Female,47,Business,Full,Gujarat,Ahmedabad,942610,Yes,No,Low,141616.86
+CUSBHVQHCPP,2024-09-06,Male,61,Premium,Full,Tamil Nadu,Chennai,759613,No,Yes,Low,227619.96
+CUSA86577TB,2024-04-08,Male,32,Premium,Minimum,Karnataka,Bengaluru,760229,No,No,High,141297.11
+CUS5PRBQKED,2024-06-23,Male,59,Retail,Full,Uttar Pradesh,Noida,844588,No,Yes,Medium,49713.86
+CUSK2ZHP2AR,2024-10-12,Male,47,Retail,Pending,Uttar Pradesh,Lucknow,382648,No,Yes,Low,409548.09
+CUS64HG74ZC,2025-10-18,Male,22,Retail,Pending,Karnataka,Bengaluru,464024,No,Yes,Medium,303484.52
+CUSYCU9NWAV,2024-12-10,Female,49,Student,Full,Uttar Pradesh,Lucknow,107032,No,No,Low,434739.56
+CUSE8FDXFAE,2025-06-10,Female,55,Retail,Pending,Tamil Nadu,Coimbatore,391858,Yes,Yes,High,233943.01
+CUSRNFA73XS,2024-08-18,Female,19,Student,Full,Delhi,New Delhi,312106,No,No,Medium,347834.34
+CUS4EM459MH,2025-11-29,Female,30,Business,Pending,Uttar Pradesh,Lucknow,226508,Yes,Yes,Medium,363605.7
+CUSRVM97X8W,2025-01-14,Female,25,Premium,Full,Karnataka,Mysuru,949195,No,Yes,High,44978.83
+CUSMXGC2RGL,2024-11-02,Female,50,Retail,Minimum,Tamil Nadu,Chennai,295346,Yes,No,High,427319.57
+CUSZDH93EHQ,2025-01-23,Female,49,Student,Pending,Uttar Pradesh,Lucknow,182709,No,No,Low,37544.97
+CUSGWGH7CYR,2025-02-03,Male,34,Premium,Minimum,Maharashtra,Nagpur,704627,Yes,No,High,189094.93
+CUSTLN2H7WJ,2025-09-16,Male,51,Retail,Pending,Tamil Nadu,Chennai,672205,No,Yes,Low,479712.91
+CUSQ8GKSWDL,2025-04-14,Female,36,Student,Minimum,Gujarat,Ahmedabad,103404,Yes,Yes,Low,171170.46
+CUSYFXUA4CQ,2025-12-29,Male,51,Retail,Minimum,Karnataka,Mysuru,562943,No,Yes,Medium,95347.96

@@ -1,0 +1,501 @@
+DeviceKey,DeviceBrand,DeviceModel,OperatingSystem,OSVersion,AppVersion,NetworkType,NFCSupported,BiometricSupported,RootedOrJailbroken,DeviceTrustScore,AverageSessionDurationMin
+DEVU5HSU8BC,Samsung,Galaxy A54,Android,12,10_5_2,WiFi,No,No,Yes,63.88,27.6
+DEVQCZTDHS2,OnePlus,11R,Android,15,10_5_2,WiFi,No,No,No,51.02,12.7
+DEVHVYXCKDT,Apple,iPhone 13,iOS,18,10_5_2,4G,Yes,Yes,No,46.04,33.3
+DEVX65NX8SZ,Apple,iPhone 15,iOS,16,10.5.2,5G,No,Yes,Yes,85.62,21.6
+DEVN93XNNDG,OnePlus,Nord CE4,Android,15,10.5.1,WiFi,No,Yes,No,54.84,15.9
+DEVH6L67XJB,OnePlus,12,Android,12,11.0.1,5G,No,Yes,Yes,48.68,31.6
+DEVA7FAXZYC,Realme,GT 6,Android,13,10.5.2,WiFi,Yes,No,Yes,52.84,14.1
+DEV9NF7FH2L,Apple,iPhone 15,iOS,17,10_5_2,4G,No,No,No,75.49,24.6
+DEV7SFY37PE,Xiaomi,Xiaomi 14,Android,15,10.5.1,WiFi,Yes,Yes,No,46.38,20.7
+DEVJRV3QELP,Apple,iPhone 15,iOS,16,10_5_2,WiFi,Yes,Yes,No,77.9,7.2
+DEVCQA74F59,Samsung,Galaxy S23,Android,14,10_5_2,4G,No,No,No,75.17,15.1
+DEVC7FC5FB5,Samsung,Galaxy A54,Android,14,10_5_2,WiFi,No,Yes,Yes,84.95,14.0
+DEVZNTJNY64,Xiaomi,Redmi Note 13,Android,12,11.0.1,5G,No,Yes,No,55.85,5.4
+DEVFKVMGYLL,Apple,iPhone 14,iOS,16,11.0.1,5G,No,Yes,No,96.66,20.5
+DEV8XD3SFY6,Apple,iPhone 15,iOS,16,11.0.1,5G,No,No,No,51.68,20.0
+DEVUZR9MN9D,Motorola,Edge 50,Android,13,10_5_2,WiFi,No,Yes,No,86.61,35.2
+DEV93RS8BWR,Realme,12 Pro,Android,13,10.5.2,4G,No,Yes,No,49.63,36.9
+DEVYNFPGY6L,Realme,GT 6,Android,15,10.5.1,4G,Yes,Yes,No,69.2,9.0
+DEVLXMLGB37,Xiaomi,Redmi Note 13,Android,15,10.5.2,4G,No,No,No,44.65,12.6
+DEV5D822347,Apple,iPhone 13,iOS,16,11.0.1,5G,No,No,No,43.6,29.7
+DEVH69ZYVPS,Xiaomi,Xiaomi 14,Android,13,10.5.1,WiFi,No,Yes,Yes,79.64,4.3
+DEVWS9VWPW8,Samsung,Galaxy M35,Android,12,10.5.1,4G,Yes,Yes,No,94.44,10.4
+DEVT6VGYZ5G,Samsung,Galaxy S23,Android,12,10.5.2,4G,No,Yes,No,49.32,20.9
+DEVJLPZRM8P,Apple,iPhone 14,iOS,18,10_5_2,5G,Yes,Yes,No,87.5,6.6
+DEV75CXPTBG,Samsung,Galaxy A54,Android,14,10.5.1,WiFi,No,Yes,Yes,51.43,11.4
+DEVYRSL8UBW,Xiaomi,Redmi Note 13,Android,14,10.5.2,5G,Yes,No,No,82.04,20.0
+DEVH4RXEWZL,Apple,iPhone 14,iOS,17,10.5.1,4G,No,Yes,Yes,51.56,11.2
+DEV65T5VH2E,Xiaomi,Xiaomi 14,Android,13,10_5_2,WiFi,No,Yes,No,50.88,33.8
+DEVNETAH2W6,Apple,iPhone 14,iOS,16,10_5_2,5G,Yes,No,Yes,51.53,28.8
+DEVM7TXH93G,Samsung,Galaxy A54,Android,13,10.5.1,4G,Yes,No,Yes,46.26,34.5
+DEVW8SKTCA4,Xiaomi,Poco X6,Android,13,v10.6.0,4G,Yes,Yes,Yes,46.53,25.2
+DEVJ32LTYMA,Apple,iPhone 14,iOS,16,10.5.2,5G,No,Yes,No,40.28,37.1
+DEVXJAXVS3N,Realme,Narzo 70,Android,12,v10.6.0,4G,No,No,Yes,43.46,18.8
+DEVNP65NPPV,Motorola,G84,Android,15,v10.6.0,5G,Yes,Yes,No,67.43,9.9
+DEVD23ENWPF,Xiaomi,Redmi Note 13,Android,12,10.5.1,4G,No,No,Yes,76.05,26.9
+DEVCHSJFMZC,Apple,iPhone 15,iOS,16,10.5.1,4G,No,No,Yes,98.35,35.1
+DEV65V64VQN,OnePlus,12,Android,12,10.5.1,5G,Yes,Yes,No,48.01,10.2
+DEVPQ2MSNYV,OnePlus,11R,Android,15,10.5.1,4G,Yes,Yes,Yes,50.95,7.0
+DEVKG96VHES,Motorola,Moto G64,Android,13,10_5_2,WiFi,No,Yes,No,64.08,15.8
+DEVBEYARH6F,Motorola,Edge 50,Android,15,v10.6.0,4G,No,No,Yes,84.47,14.2
+DEVH29RYH63,Realme,12 Pro,Android,13,v10.6.0,5G,Yes,No,No,50.04,30.6
+DEVKSRXNYKW,OnePlus,Nord CE4,Android,12,v10.6.0,WiFi,No,No,No,49.86,6.8
+DEV39HXE6NA,Xiaomi,Xiaomi 14,Android,14,v10.6.0,4G,No,No,No,67.68,37.2
+DEVALV9C9YS,Apple,iPhone 15,iOS,16,10.5.2,WiFi,Yes,No,No,81.26,18.3
+DEVG2EYBG5T,Motorola,Moto G64,Android,13,10.5.2,WiFi,Yes,Yes,Yes,86.49,13.7
+DEV6ZWH6C3B,Samsung,Galaxy A54,Android,14,10.5.1,4G,No,No,No,61.75,16.8
+DEVRFMXHK47,Realme,GT 6,Android,12,10.5.2,WiFi,Yes,No,No,80.89,23.9
+DEVX3RLDCUV,Samsung,Galaxy M35,Android,13,11.0.1,WiFi,Yes,Yes,No,58.49,36.0
+DEVGZFGDW3X,Apple,iPhone 15,iOS,17,10_5_2,4G,No,Yes,Yes,51.32,21.0
+DEVTT6V3AVS,Apple,iPhone 14,iOS,16,v10.6.0,5G,Yes,No,No,68.09,8.0
+DEVP88AG9AH,Apple,iPhone 15,iOS,17,v10.6.0,5G,No,Yes,No,43.27,9.9
+DEVQ7YC3NVR,Apple,iPhone 13,iOS,18,10.5.1,5G,No,No,Yes,64.58,35.2
+DEVPFNBTHXU,Xiaomi,Redmi Note 13,Android,14,11.0.1,4G,Yes,Yes,Yes,86.82,23.3
+DEVFV6URTN6,Apple,iPhone 14,iOS,18,10.5.2,WiFi,No,No,Yes,67.06,22.9
+DEVW2QZW3CK,Motorola,Moto G64,Android,12,10.5.2,WiFi,Yes,Yes,No,48.2,20.3
+DEV6FMWUA2A,OnePlus,12,Android,14,10.5.2,5G,Yes,Yes,No,62.68,36.7
+DEV6EPAD6F5,Apple,iPhone 14,iOS,17,10_5_2,4G,Yes,Yes,No,78.01,11.7
+DEVXAWTAYNL,OnePlus,12,Android,13,10.5.2,4G,No,Yes,No,78.71,38.2
+DEVC6B4NWDR,OnePlus,Nord CE4,Android,14,10_5_2,4G,Yes,No,No,78.41,6.5
+DEVDB6FAJJ7,OnePlus,11R,Android,13,10.5.2,WiFi,Yes,No,No,81.77,16.9
+DEVUB8HCK9P,Samsung,Galaxy M35,Android,13,10_5_2,WiFi,No,Yes,No,63.88,11.0
+DEVKJ6AYQPS,Xiaomi,Poco X6,Android,14,10.5.2,4G,Yes,Yes,No,90.98,36.5
+DEV72CULUZB,Apple,iPhone 13,iOS,16,v10.6.0,4G,Yes,No,No,70.99,3.2
+DEVZGV6JDEB,OnePlus,Nord CE4,Android,15,10_5_2,4G,Yes,Yes,Yes,83.68,19.6
+DEVCXHTZJKX,Motorola,Moto G64,Android,15,10.5.2,4G,No,Yes,No,62.77,32.6
+DEVMV37KF3R,Realme,Narzo 70,Android,13,10.5.1,4G,No,No,No,98.77,8.6
+DEV963ZF3SE,Realme,12 Pro,Android,14,v10.6.0,4G,No,No,No,41.09,30.4
+DEVXMVF3KVF,Motorola,Edge 50,Android,13,10.5.1,5G,Yes,Yes,Yes,48.66,35.9
+DEVY8D2NXHH,Realme,12 Pro,Android,12,10.5.2,4G,No,Yes,No,60.71,25.3
+DEVK7MQD5FK,REALME,12 Pro,Android,15,11.0.1,5G,Yes,Yes,Yes,67.2,13.6
+DEV7NBHQDEA,Motorola,Edge 50,Android,15,v10.6.0,4G,Yes,Yes,Yes,58.31,13.8
+DEVHDK6ADV8,Samsung,Galaxy M35,Android,14,v10.6.0,5G,No,Yes,No,43.01,2.5
+DEVUJ47EU8J,OnePlus,11R,Android,12,10_5_2,WiFi,No,No,No,57.44,2.2
+DEVB4TT26BQ,Motorola,G84,Android,14,10_5_2,5G,No,Yes,Yes,53.55,23.6
+DEVYUVUP96K,Apple,iPhone 13,iOS,,v10.6.0,5G,Yes,No,Yes,72.97,3.2
+DEV9ARET2QQ,OnePlus,12,Android,12,v10.6.0,WiFi,No,Yes,No,63.32,5.0
+DEVZKSH8VV6,Samsung,Galaxy M35,Android,14,10.5.1,WiFi,Yes,No,No,40.09,14.7
+DEVHPPZWMAJ,APPLE,iPhone 14,iOS,17,11.0.1,WiFi,Yes,Yes,Yes,61.82,32.1
+DEVM7YNZSL4,Realme,Narzo 70,Android,13,11.0.1,5G,Yes,No,Yes,98.96,12.5
+DEVC5YTDZZE,Motorola,G84,Android,15,10.5.2,5G,Yes,Yes,Yes,43.39,29.3
+DEVY7WFB7PC,REALME,GT 6,Android,12,10.5.1,4G,Yes,No,Yes,67.21,29.3
+DEV75Q5GWCZ,OnePlus,11R,Android,13,10_5_2,4G,Yes,No,Yes,58.85,5.5
+DEVR485TUPH,ONEPLUS,Nord CE4,Android,14,10.5.1,4G,No,Yes,Yes,73.11,32.5
+DEVG2RUXP4N,Motorola,Moto G64,Android,14,10.5.2,WiFi,No,No,No,96.14,26.2
+DEVDSR4KDH8,Realme,Narzo 70,Android,13,10_5_2,WiFi,No,Yes,Yes,81.37,19.3
+DEVMVLFZ8E5,Motorola,Moto G64,Android,12,v10.6.0,5G,Yes,Yes,No,55.15,2.4
+DEVAZU67PMK,Apple,iPhone 14,iOS,17,11.0.1,4G,Yes,Yes,No,65.83,5.7
+DEVY9KYZHPQ,Motorola,Moto G64,Android,12,10.5.1,5G,No,Yes,Yes,68.68,34.8
+DEVEBXN9A8S,Realme,Narzo 70,Android,12,10.5.2,5G,No,Yes,No,98.08,16.4
+DEV5DVZSQY7,Motorola,G84,Android,15,10_5_2,WiFi,No,No,Yes,96.63,19.7
+DEVUL3BG6E2,Motorola,Edge 50,Android,14,10_5_2,WiFi,Yes,No,Yes,85.13,24.9
+DEV3SAPTJEZ,Motorola,Edge 50,Android,14,10.5.1,4G,No,Yes,Yes,85.45,16.6
+DEV46NLMLNS,Realme,12 Pro,Android,13,10_5_2,4G,No,Yes,Yes,95.25,7.0
+DEVC56NKS7Z,REALME,GT 6,Android,,10.5.1,4G,Yes,No,Yes,98.32,17.9
+DEVZVLH7CEE,Xiaomi,Redmi Note 13,Android,15,v10.6.0,WiFi,Yes,No,No,96.51,34.5
+DEVGBJSE977,Motorola,Edge 50,Android,15,10.5.2,4G,No,No,No,65.91,4.0
+DEVBD2ALVRU,Xiaomi,Poco X6,Android,12,10.5.2,WiFi,Yes,No,Yes,93.06,22.1
+DEV9HPGBLYW,Xiaomi,Poco X6,Android,12,11.0.1,5G,Yes,No,No,62.72,14.9
+DEVYV8N9USJ,Xiaomi,Redmi Note 13,Android,15,11.0.1,WiFi,Yes,No,Yes,44.73,9.7
+DEV4WAKJG7T,Realme,Narzo 70,Android,12,11.0.1,WiFi,No,Yes,No,48.52,33.2
+DEV97M8FE55,OnePlus,12,Android,14,10.5.1,4G,Yes,No,Yes,44.47,30.1
+DEVAP3FYQD9,Apple,iPhone 13,iOS,17,11.0.1,5G,Yes,No,No,80.43,15.5
+DEV2V6GMGUD,Xiaomi,Redmi Note 13,Android,13,10.5.2,4G,Yes,No,Yes,59.28,9.6
+DEVZN8SK4J4,Xiaomi,Poco X6,Android,12,10_5_2,4G,Yes,No,No,80.18,16.0
+DEV74V8HJ9L,OnePlus,11R,Android,14,v10.6.0,WiFi,No,Yes,No,79.45,22.3
+DEV99ZP6GHE,Apple,iPhone 13,iOS,16,11.0.1,WiFi,No,No,Yes,47.15,7.0
+DEVALQVKHKY,Samsung,Galaxy A54,Android,,10.5.1,5G,No,No,No,79.63,2.0
+DEVTXJ5YGDV,Samsung,Galaxy S23,Android,12,11.0.1,4G,Yes,Yes,Yes,91.05,1.8
+DEVVMPVXLHQ,Realme,GT 6,Android,13,10_5_2,WiFi,Yes,Yes,Yes,91.82,12.5
+DEVD7K5JN8G,Samsung,Galaxy S23,Android,15,10.5.2,4G,Yes,No,No,67.33,28.2
+DEVXEHYTCRZ,Apple,iPhone 13,iOS,16,11.0.1,5G,Yes,No,No,65.25,33.3
+DEVC4A98VBE,OnePlus,11R,Android,15,10.5.2,4G,No,No,Yes,72.15,18.5
+DEVP3DHSJ7Q,MOTOROLA,G84,Android,12,v10.6.0,5G,No,No,No,94.19,2.2
+DEVCBA7L6WV,Apple,iPhone 13,iOS,17,v10.6.0,WiFi,No,Yes,No,88.05,13.6
+DEV78VK6BDF,Motorola,G84,Android,13,11.0.1,4G,Yes,Yes,No,47.57,35.7
+DEVB4XVPHF8,Samsung,Galaxy A54,Android,15,10.5.2,WiFi,Yes,No,No,84.49,30.7
+DEVEEVXETH6,Xiaomi,Poco X6,Android,14,11.0.1,4G,No,No,No,43.02,19.1
+DEVNJDNZU3E,Realme,12 Pro,Android,12,v10.6.0,WiFi,Yes,No,No,82.55,27.1
+DEVRN84JBE5,Realme,Narzo 70,Android,14,11.0.1,4G,Yes,No,Yes,84.75,31.5
+DEV3AZDEEJT,Motorola,Moto G64,Android,15,10.5.1,4G,No,No,No,52.31,21.5
+DEVWW5F4JLY,Xiaomi,Poco X6,Android,14,11.0.1,5G,Yes,Yes,Yes,74.03,35.5
+DEVPXWLZU6M,OnePlus,11R,Android,12,10.5.1,WiFi,No,No,No,91.92,37.8
+DEVMB3UHUAE,Apple,iPhone 13,iOS,18,v10.6.0,4G,No,No,Yes,91.26,3.9
+DEVL89CVP5T,Apple,iPhone 13,iOS,18,10.5.2,WiFi,Yes,No,No,62.95,29.6
+DEVDJDJ3XCX,Apple,iPhone 15,iOS,17,10.5.1,WiFi,No,Yes,Yes,75.97,29.3
+DEVLT5E35L2,Xiaomi,Redmi Note 13,Android,13,10.5.2,4G,No,No,No,62.5,1.6
+DEV7483CP2V,Apple,iPhone 13,iOS,18,v10.6.0,WiFi,No,No,No,62.27,13.5
+DEVRVCPWU8J,Realme,GT 6,Android,15,10.5.2,4G,Yes,Yes,Yes,80.81,5.4
+DEV7C9LZF44,Samsung,Galaxy A54,Android,14,v10.6.0,WiFi,Yes,Yes,Yes,96.6,30.1
+DEVKCDEK5J5,Xiaomi,Xiaomi 14,Android,12,11.0.1,4G,Yes,No,Yes,93.2,14.8
+DEVSJVCBH4J,Realme,GT 6,Android,15,10_5_2,4G,Yes,No,Yes,40.94,31.5
+DEVF4NZUPYR,Samsung,Galaxy A54,Android,14,10.5.1,WiFi,Yes,No,No,72.87,31.0
+DEVBUJZFQGA,Apple,iPhone 13,iOS,17,11.0.1,4G,No,No,Yes,80.86,2.1
+DEVWDK5W3XM,Samsung,Galaxy S23,Android,12,10_5_2,WiFi,Yes,No,No,66.69,33.5
+DEV82543RJ2,Apple,iPhone 14,iOS,17,10.5.1,5G,Yes,No,No,76.89,5.2
+DEVMHFA9RC8,Xiaomi,Redmi Note 13,Android,13,11.0.1,4G,Yes,No,No,89.62,8.4
+DEVEV4DPP9C,OnePlus,Nord CE4,Android,15,v10.6.0,WiFi,Yes,No,Yes,43.0,17.3
+DEVEP4R37WP,Realme,GT 6,Android,15,10.5.1,5G,No,No,Yes,42.37,24.8
+DEVAY7Y2KUC,Realme,GT 6,Android,15,10_5_2,4G,Yes,No,Yes,59.07,8.0
+DEVXYK2PL55,Samsung,Galaxy S23,Android,12,10.5.1,4G,Yes,Yes,No,93.46,19.4
+DEVR7DTQS9F,Realme,GT 6,Android,15,v10.6.0,WiFi,Yes,Yes,No,44.22,30.3
+DEVTCZCF2JJ,OnePlus,11R,Android,13,10_5_2,4G,Yes,No,No,96.45,22.9
+DEVQGD8Y7FJ,Xiaomi,Redmi Note 13,Android,14,10.5.1,5G,No,No,Yes,44.35,2.9
+DEVLGCMRWXH,Samsung,Galaxy M35,Android,15,10.5.1,5G,Yes,Yes,No,85.91,22.1
+DEVYBJ6TQ3H,Apple,iPhone 13,iOS,16,11.0.1,5G,No,Yes,No,93.76,4.7
+DEV7KB9UYGC,Xiaomi,Poco X6,Android,14,11.0.1,5G,Yes,No,No,81.78,10.9
+DEV32V8ANDH,Motorola,Edge 50,Android,15,v10.6.0,WiFi,No,Yes,Yes,97.99,6.1
+DEVTCBST34N,Apple,iPhone 14,iOS,17,11.0.1,4G,Yes,No,No,92.19,12.8
+DEV4A8JW89K,Apple,iPhone 15,iOS,18,v10.6.0,5G,Yes,No,Yes,47.82,2.2
+DEVH8TCCX5H,Realme,12 Pro,Android,13,10.5.1,4G,No,No,Yes,59.04,29.4
+DEVP9TBQLEE,OnePlus,Nord CE4,Android,14,10.5.1,5G,No,Yes,Yes,65.72,12.4
+DEVSPNCF575,Realme,GT 6,Android,14,11.0.1,WiFi,No,No,Yes,85.44,18.6
+DEVP8DMTL7H,OnePlus,11R,Android,14,10.5.2,4G,Yes,No,Yes,91.73,20.8
+DEVGD2E7WXV,Xiaomi,Xiaomi 14,Android,15,10.5.1,5G,No,No,Yes,61.6,13.3
+DEVV6UZBWT6,Xiaomi,Xiaomi 14,Android,15,10.5.2,WiFi,No,No,No,43.56,2.7
+DEVGEQ67EFP,XIAOMI,Xiaomi 14,Android,13,10_5_2,5G,Yes,No,Yes,86.04,1.8
+DEV6HS2CZV6,Xiaomi,Redmi Note 13,Android,12,10.5.1,4G,Yes,Yes,Yes,98.01,23.6
+DEVG7EFZG3X,OnePlus,Nord CE4,Android,12,10.5.2,4G,No,Yes,No,50.79,4.4
+DEVSUCUQPW2,Realme,GT 6,Android,13,11.0.1,5G,No,Yes,Yes,80.18,12.4
+DEVQK25A5NY,Xiaomi,Poco X6,Android,15,10.5.2,WiFi,Yes,No,No,62.33,14.8
+DEV47PJ5VLW,Apple,iPhone 13,iOS,17,10_5_2,WiFi,Yes,No,No,66.42,4.8
+DEV7VGX8JLV,Xiaomi,Xiaomi 14,Android,13,11.0.1,4G,Yes,No,No,88.91,30.6
+DEVZDDREAKA,Samsung,Galaxy A54,Android,15,10.5.2,5G,No,No,No,60.43,23.3
+DEV2EKE53AD,Samsung,Galaxy M35,Android,15,10.5.2,5G,No,Yes,No,45.6,33.4
+DEVWRFMGEKJ,Xiaomi,Xiaomi 14,Android,14,10.5.1,5G,No,Yes,No,48.7,7.9
+DEVFSVQY2PN,Apple,iPhone 15,iOS,17,v10.6.0,5G,Yes,Yes,No,45.75,14.1
+DEV9GQMBGWZ,Samsung,Galaxy M35,Android,15,11.0.1,4G,Yes,Yes,Yes,80.0,19.4
+DEV592VVEWT,Samsung,Galaxy M35,Android,12,v10.6.0,5G,No,No,Yes,93.37,20.6
+DEV22KV3UJ5,Samsung,Galaxy S23,Android,13,10.5.2,4G,Yes,No,No,46.16,34.1
+DEVYG63K22R,OnePlus,Nord CE4,Android,12,10_5_2,5G,Yes,Yes,Yes,70.75,11.9
+DEVBAURYX7E,Realme,Narzo 70,Android,13,10.5.2,WiFi,Yes,Yes,Yes,47.77,2.3
+DEV7PNB7TER,OnePlus,Nord CE4,Android,14,v10.6.0,5G,Yes,No,Yes,89.56,13.9
+DEV27K2LUCM,Realme,Narzo 70,Android,15,11.0.1,WiFi,Yes,Yes,No,59.59,35.9
+DEVWXXSCCW5,Samsung,Galaxy S23,Android,13,10_5_2,5G,Yes,No,No,83.49,33.7
+DEVW5HTTXH5,Realme,GT 6,Android,15,11.0.1,4G,Yes,Yes,No,76.51,34.3
+DEVYAYNF8PK,Xiaomi,Redmi Note 13,Android,12,v10.6.0,4G,No,Yes,Yes,69.51,25.6
+DEVWVW7APG3,OnePlus,Nord CE4,Android,13,10_5_2,4G,Yes,Yes,No,64.28,32.0
+DEVFQJ3KD6R,Xiaomi,Poco X6,Android,15,v10.6.0,WiFi,No,Yes,No,56.55,4.1
+DEVUXWZ5272,Motorola,Moto G64,Android,12,11.0.1,5G,Yes,No,Yes,57.68,29.3
+DEVJTY8BWDK,Samsung,Galaxy S23,Android,13,v10.6.0,5G,Yes,No,Yes,47.3,37.1
+DEVTN5U2J5Z,OnePlus,11R,Android,12,10.5.1,WiFi,Yes,Yes,Yes,88.44,23.5
+DEVFNPR6DJT,Xiaomi,Xiaomi 14,Android,14,10_5_2,5G,No,Yes,Yes,62.35,12.7
+DEVYLPPVQ3M,Motorola,Moto G64,Android,15,10.5.2,4G,Yes,Yes,No,95.39,31.5
+DEV277SBJ3N,Motorola,Moto G64,Android,15,v10.6.0,4G,Yes,No,Yes,41.22,24.9
+DEV28GK3GFK,OnePlus,Nord CE4,Android,15,11.0.1,WiFi,Yes,No,No,52.76,10.9
+DEV73EN4WES,Apple,iPhone 14,iOS,18,10_5_2,4G,No,No,No,86.38,32.5
+DEVR9PRMCCQ,Apple,iPhone 13,iOS,17,10.5.2,4G,No,Yes,Yes,54.41,38.4
+DEV7W4GTAZC,Samsung,Galaxy M35,Android,13,10_5_2,4G,Yes,No,Yes,55.91,36.8
+DEVNQ7UP6XE,Motorola,Edge 50,Android,15,11.0.1,5G,Yes,No,Yes,58.16,23.3
+DEV5MQDZ5XQ,Samsung,Galaxy S23,Android,12,10.5.1,WiFi,No,No,Yes,46.81,9.6
+DEVR8AL7JLM,Realme,Narzo 70,Android,14,10_5_2,4G,No,Yes,Yes,65.6,36.7
+DEVQLEM8VU7,Samsung,Galaxy A54,Android,15,10.5.2,4G,Yes,Yes,No,85.79,23.0
+DEVS83ZWNZX,Motorola,Moto G64,Android,12,10.5.1,5G,No,Yes,Yes,53.83,16.7
+DEVLFABQUX7,OnePlus,Nord CE4,Android,13,11.0.1,4G,Yes,Yes,No,46.5,34.0
+DEVDCCF5MJ5,Xiaomi,Redmi Note 13,Android,13,v10.6.0,5G,Yes,Yes,Yes,48.77,9.7
+DEVZYNAUE7R,Xiaomi,Xiaomi 14,Android,13,10_5_2,WiFi,No,No,No,77.8,10.2
+DEV2U8JDXPX,OnePlus,12,Android,14,v10.6.0,WiFi,Yes,No,No,61.8,29.3
+DEV692T6K8U,OnePlus,12,Android,,v10.6.0,4G,Yes,Yes,No,55.81,5.4
+DEV7XRGMR6S,Apple,iPhone 15,iOS,16,11.0.1,5G,Yes,Yes,No,43.39,11.0
+DEVYF9BQYTU,APPLE,iPhone 13,iOS,17,10.5.2,4G,No,Yes,No,98.54,19.9
+DEVG8DZUV2Y,Samsung,Galaxy A54,Android,14,10.5.2,WiFi,No,Yes,Yes,44.99,10.9
+DEV8GDCWYYM,Realme,GT 6,Android,14,10.5.1,5G,No,No,Yes,92.01,35.1
+DEV6ZUX938B,Xiaomi,Redmi Note 13,Android,15,10_5_2,WiFi,Yes,No,No,74.17,26.1
+DEVBYNGDEWG,Realme,GT 6,Android,13,10_5_2,WiFi,Yes,No,No,63.03,37.9
+DEVK7RRT2P5,Samsung,Galaxy A54,Android,12,11.0.1,5G,Yes,Yes,Yes,93.06,2.1
+DEV2JD9BTFJ,Realme,Narzo 70,Android,14,10.5.2,5G,No,Yes,No,65.26,29.1
+DEVLCU68EZV,OnePlus,11R,Android,15,10.5.2,4G,No,Yes,Yes,80.41,23.3
+DEVCGB4JQRK,Samsung,Galaxy S23,Android,12,10.5.2,WiFi,Yes,Yes,Yes,55.7,11.9
+DEVVYT3VFD9,Apple,iPhone 13,iOS,18,10_5_2,5G,No,Yes,No,40.86,30.2
+DEVP6LBBWS9,Realme,12 Pro,Android,14,v10.6.0,5G,Yes,Yes,Yes,60.76,33.0
+DEVWZVGCVKY,Samsung,Galaxy S23,Android,13,v10.6.0,5G,Yes,No,Yes,49.24,16.2
+DEVD5CVZLA4,Apple,iPhone 13,iOS,17,10_5_2,WiFi,No,No,No,82.77,14.2
+DEVCJWS53G8,Apple,iPhone 13,iOS,16,10.5.1,4G,No,Yes,No,81.09,24.4
+DEV95Q8Y3T3,Xiaomi,Redmi Note 13,Android,15,10.5.1,WiFi,Yes,Yes,No,51.37,37.6
+DEVZ5HW4LEC,OnePlus,12,Android,13,11.0.1,4G,Yes,No,Yes,63.8,27.4
+DEVNSKDYM9F,Samsung,Galaxy M35,Android,15,11.0.1,WiFi,No,No,Yes,57.52,13.6
+DEVMJZ47EFL,Xiaomi,Xiaomi 14,Android,14,10.5.2,5G,Yes,No,No,98.18,13.0
+DEVG6XNXD7N,Xiaomi,Xiaomi 14,Android,14,v10.6.0,5G,Yes,No,Yes,93.81,21.7
+DEVLP33L9LF,OnePlus,Nord CE4,Android,14,10.5.1,WiFi,Yes,No,No,88.09,13.2
+DEVS4PFDAF5,Realme,12 Pro,Android,14,11.0.1,5G,Yes,Yes,Yes,61.17,36.7
+DEVVV53GQLN,Samsung,Galaxy M35,Android,14,10.5.1,WiFi,Yes,No,No,88.3,15.8
+DEVM6C3RWGB,OnePlus,Nord CE4,Android,14,10.5.2,WiFi,No,No,No,58.11,12.5
+DEVDQPJU3XQ,Apple,iPhone 15,iOS,18,10.5.2,4G,Yes,No,Yes,78.7,22.4
+DEVZM6X2TCU,Samsung,Galaxy S23,Android,15,10.5.1,WiFi,Yes,No,Yes,41.59,28.4
+DEVSRGLL73R,Realme,Narzo 70,Android,15,11.0.1,4G,Yes,No,Yes,73.48,8.8
+DEVZRJTKDPH,Realme,Narzo 70,Android,13,10_5_2,5G,No,Yes,Yes,84.94,10.4
+DEV9KT2UXJ8,Realme,Narzo 70,Android,15,v10.6.0,5G,No,No,No,64.81,37.5
+DEVNNZR3ZAU,OnePlus,Nord CE4,Android,12,10_5_2,4G,Yes,Yes,Yes,46.37,37.9
+DEVQKKQQ9SC,Motorola,Moto G64,Android,14,10_5_2,5G,No,Yes,Yes,98.68,19.6
+DEV57MHB82E,Motorola,Edge 50,Android,13,10.5.2,4G,Yes,No,Yes,61.02,11.6
+DEVZL336AKZ,Apple,iPhone 13,iOS,16,10_5_2,5G,Yes,Yes,Yes,84.81,5.9
+DEVUSCEA8XR,OnePlus,Nord CE4,Android,15,10.5.2,4G,No,Yes,Yes,80.05,7.3
+DEVQH6QBJP3,OnePlus,12,Android,13,10.5.1,5G,Yes,Yes,Yes,75.38,4.6
+DEVC3223RMH,MOTOROLA,Moto G64,Android,15,v10.6.0,4G,No,No,Yes,50.17,23.8
+DEV3P792PPN,Motorola,Moto G64,Android,13,10.5.1,WiFi,Yes,No,Yes,63.64,19.2
+DEV5N3ZNXGV,OnePlus,12,Android,14,10.5.2,WiFi,Yes,Yes,Yes,93.57,31.5
+DEVYVG25WVA,Apple,iPhone 13,iOS,,11.0.1,5G,Yes,Yes,No,88.66,33.7
+DEVZ5W6QTLR,Samsung,Galaxy A54,Android,13,v10.6.0,5G,No,Yes,Yes,85.64,30.1
+DEVKE7REAHV,OnePlus,Nord CE4,Android,15,v10.6.0,WiFi,Yes,Yes,Yes,78.5,25.7
+DEVCJTF7CZQ,Samsung,Galaxy A54,Android,14,11.0.1,4G,Yes,No,Yes,72.95,24.5
+DEVX4EBC8LF,Xiaomi,Poco X6,Android,13,10_5_2,5G,Yes,Yes,No,97.62,3.4
+DEV9HPV9VNY,Samsung,Galaxy M35,Android,15,11.0.1,4G,Yes,No,Yes,95.3,13.6
+DEVPA5L6GHS,OnePlus,Nord CE4,Android,12,10.5.1,5G,Yes,Yes,Yes,66.46,14.4
+DEVVVDNBVLZ,Realme,12 Pro,Android,15,10.5.2,4G,No,No,Yes,75.94,7.7
+DEVLQWAY22D,Apple,iPhone 15,iOS,17,11.0.1,5G,Yes,Yes,No,91.14,28.0
+DEVWNUE5YKU,Xiaomi,Redmi Note 13,Android,15,10.5.2,5G,No,Yes,Yes,51.09,5.7
+DEV6UXWPA33,OnePlus,12,Android,14,11.0.1,5G,Yes,No,Yes,74.6,18.6
+DEVMCCFNTU3,Realme,GT 6,Android,14,11.0.1,WiFi,No,Yes,Yes,51.91,37.1
+DEVF68DDEWV,Motorola,Edge 50,Android,14,10.5.1,4G,No,Yes,No,41.2,12.5
+DEV3ZMDNLD6,OnePlus,Nord CE4,Android,13,10_5_2,WiFi,Yes,Yes,No,92.28,24.8
+DEVWVXG7UQM,Realme,GT 6,Android,13,10.5.2,WiFi,Yes,Yes,No,60.94,12.2
+DEVKVA2XEQJ,Xiaomi,Xiaomi 14,Android,14,v10.6.0,WiFi,Yes,Yes,No,87.56,34.0
+DEVM4TKWQ7V,Samsung,Galaxy M35,Android,14,v10.6.0,WiFi,No,No,No,72.24,14.4
+DEVCMEXKCX8,Realme,Narzo 70,Android,12,10.5.1,4G,No,No,Yes,50.44,10.2
+DEVUUY8QQXV,Samsung,Galaxy S23,Android,14,10.5.2,WiFi,No,No,No,44.69,5.7
+DEVEBC6N5MF,Motorola,Edge 50,Android,15,10.5.2,5G,No,No,Yes,94.45,5.7
+DEVS7QYMMGJ,OnePlus,11R,Android,13,10_5_2,5G,Yes,No,No,92.94,7.5
+DEVQKRQZCZK,Xiaomi,Xiaomi 14,Android,15,v10.6.0,4G,Yes,Yes,No,47.88,17.3
+DEVRLVUTMX5,OnePlus,12,Android,13,10.5.2,5G,Yes,Yes,Yes,56.51,10.2
+DEVU4BYQNYC,Realme,12 Pro,Android,13,11.0.1,WiFi,No,No,No,41.95,12.4
+DEVE2MMQHM7,Realme,12 Pro,Android,12,10.5.2,4G,No,No,Yes,77.09,24.6
+DEVL86NP5W7,OnePlus,Nord CE4,Android,14,10.5.1,WiFi,Yes,Yes,No,73.43,24.1
+DEV5KJVR8MV,Motorola,Moto G64,Android,14,10.5.2,5G,No,No,Yes,78.29,6.6
+DEVW6VFPAJW,Samsung,Galaxy S23,Android,13,10_5_2,5G,Yes,Yes,Yes,76.11,31.8
+DEVS8YXYKZF,Motorola,Edge 50,Android,13,10.5.2,4G,Yes,No,Yes,44.15,17.8
+DEVF3REEPAK,Xiaomi,Xiaomi 14,Android,13,10_5_2,WiFi,No,Yes,Yes,64.45,32.3
+DEVMYSQWD4Z,OnePlus,11R,Android,15,10_5_2,4G,Yes,Yes,No,93.24,17.6
+DEVFJEWVDY2,Motorola,Moto G64,Android,12,11.0.1,4G,No,No,Yes,82.99,14.9
+DEVAGUFV5YH,Xiaomi,Xiaomi 14,Android,12,10.5.2,5G,Yes,Yes,Yes,80.93,8.6
+DEVSK9R4DHW,SAMSUNG,Galaxy M35,Android,13,11.0.1,5G,No,Yes,No,60.82,15.4
+DEV4T9DB6L7,APPLE,iPhone 15,iOS,18,10.5.1,4G,No,Yes,No,93.48,24.8
+DEVFLVBK5Q5,OnePlus,12,Android,14,11.0.1,5G,Yes,No,Yes,89.14,7.7
+DEVSDSLNSMC,Realme,12 Pro,Android,15,10.5.2,5G,No,Yes,Yes,79.57,19.5
+DEVLD6M784E,OnePlus,Nord CE4,Android,14,11.0.1,5G,No,Yes,No,53.33,13.2
+DEVR32JPG4K,Realme,12 Pro,Android,15,v10.6.0,4G,No,No,Yes,81.78,23.5
+DEVVL3CMS5H,Apple,iPhone 15,iOS,16,10.5.1,WiFi,Yes,Yes,Yes,58.71,21.1
+DEVKEYEWZDB,Motorola,Edge 50,Android,13,11.0.1,WiFi,No,Yes,Yes,53.49,32.2
+DEVFSMG4CGY,Apple,iPhone 13,iOS,17,10.5.2,5G,No,No,Yes,58.4,14.7
+DEVN3ZT7SZG,Motorola,Edge 50,Android,14,v10.6.0,5G,No,Yes,No,48.64,17.9
+DEV2VG9PWUP,Samsung,Galaxy S23,Android,13,v10.6.0,4G,No,No,Yes,44.52,33.0
+DEV3TP7KATK,Motorola,Moto G64,Android,12,10_5_2,WiFi,Yes,No,No,96.74,24.8
+DEV5YUAK7N2,Motorola,Edge 50,Android,13,11.0.1,5G,Yes,Yes,No,59.02,6.7
+DEV5MALWJVA,Samsung,Galaxy S23,Android,15,10.5.1,4G,Yes,No,No,73.62,12.1
+DEVT4GMMEEF,Realme,Narzo 70,Android,15,10.5.2,5G,Yes,No,Yes,95.38,33.1
+DEVNZ7QH87Z,Samsung,Galaxy A54,Android,12,v10.6.0,WiFi,No,Yes,Yes,67.14,28.4
+DEVMZXCFEKB,Samsung,Galaxy A54,Android,12,v10.6.0,WiFi,No,Yes,Yes,45.2,12.1
+DEV8962F6AC,Apple,iPhone 13,iOS,18,10.5.1,4G,No,Yes,Yes,60.54,7.6
+DEV9X6VU7KR,Xiaomi,Xiaomi 14,Android,12,10_5_2,WiFi,Yes,No,No,96.01,36.1
+DEVN26YQ4DR,Apple,iPhone 15,iOS,16,10.5.2,5G,No,Yes,Yes,65.55,19.7
+DEVAXFXCAWZ,Realme,Narzo 70,Android,14,10.5.2,4G,Yes,No,No,46.04,21.7
+DEVVVCSMLRQ,Xiaomi,Poco X6,Android,15,10.5.1,5G,Yes,No,No,42.16,8.6
+DEVBLG5NJCM,SAMSUNG,Galaxy M35,Android,13,10.5.2,WiFi,Yes,Yes,Yes,86.48,13.9
+DEV5ERE7KDT,Realme,GT 6,Android,15,11.0.1,4G,Yes,No,Yes,74.66,23.4
+DEVK8KQ88QJ,OnePlus,12,Android,15,10.5.1,WiFi,No,Yes,No,98.42,28.4
+DEVRWJJXUM3,Realme,Narzo 70,Android,15,10.5.2,WiFi,No,Yes,No,91.08,5.3
+DEVLPKVEFEL,OnePlus,11R,Android,13,10.5.2,WiFi,No,No,No,89.88,16.7
+DEVQUBKGGDK,Xiaomi,Poco X6,Android,12,10_5_2,4G,No,No,No,53.4,34.9
+DEVQTQMWCDM,OnePlus,12,Android,12,11.0.1,WiFi,No,Yes,Yes,81.16,10.4
+DEVTC4WATEE,Apple,iPhone 14,iOS,16,10.5.1,4G,No,Yes,Yes,64.96,33.2
+DEVQRECWDDB,Realme,12 Pro,Android,12,10.5.2,WiFi,No,No,No,73.98,18.8
+DEV9LD4JTKR,Apple,iPhone 13,iOS,18,10.5.2,5G,Yes,No,Yes,69.81,11.1
+DEV9NNX42UK,Samsung,Galaxy S23,Android,12,10.5.2,4G,No,No,No,74.42,37.1
+DEVHQVBJWCR,Realme,GT 6,Android,15,10.5.2,5G,No,No,No,63.33,28.7
+DEVZ89UE8T3,Realme,Narzo 70,Android,15,10_5_2,4G,No,No,Yes,40.07,20.9
+DEVU7A6ZS2L,Xiaomi,Xiaomi 14,Android,15,10.5.2,5G,No,Yes,Yes,75.25,23.6
+DEVCLSG4XSR,Samsung,Galaxy A54,Android,13,10_5_2,4G,Yes,Yes,No,47.98,21.2
+DEVVJKE6AFQ,Samsung,Galaxy M35,Android,12,10.5.2,4G,Yes,Yes,Yes,70.7,4.4
+DEVLM5NCHPA,Apple,iPhone 14,iOS,16,v10.6.0,WiFi,No,No,No,67.14,36.5
+DEVPV49UWAG,Xiaomi,Poco X6,Android,15,11.0.1,5G,Yes,No,Yes,46.48,17.3
+DEVKWLDQVZ2,Motorola,G84,Android,13,10.5.1,WiFi,No,Yes,No,41.89,17.8
+DEV66KRULYP,Samsung,Galaxy S23,Android,15,11.0.1,4G,No,Yes,No,87.8,32.9
+DEVYKBSV55F,OnePlus,12,Android,,10.5.1,WiFi,Yes,Yes,Yes,54.37,12.9
+DEV9ZS3ZLSC,Apple,iPhone 14,iOS,18,v10.6.0,4G,Yes,No,No,63.49,12.7
+DEV6DMDJC4T,Xiaomi,Xiaomi 14,Android,13,10.5.1,WiFi,No,Yes,No,58.88,3.5
+DEVJB3MSFCG,Xiaomi,Poco X6,Android,12,10.5.2,WiFi,Yes,Yes,Yes,86.75,26.5
+DEVUNNHY94E,Realme,GT 6,Android,12,10.5.1,WiFi,No,No,No,46.43,14.3
+DEVUYTWNDBB,Xiaomi,Poco X6,Android,14,11.0.1,4G,No,No,No,90.06,12.4
+DEVMZPL7GM9,SAMSUNG,Galaxy M35,Android,12,10.5.1,5G,Yes,Yes,Yes,51.48,31.5
+DEV7BNUJPMR,OnePlus,Nord CE4,Android,,10.5.1,WiFi,No,No,No,95.57,21.2
+DEVP6PVE4Y5,Apple,iPhone 15,iOS,17,10.5.1,5G,Yes,Yes,Yes,77.51,33.4
+DEVTV4CTFHP,OnePlus,Nord CE4,Android,12,10.5.2,WiFi,Yes,Yes,No,71.93,33.4
+DEVKJYNBD8G,Realme,Narzo 70,Android,12,v10.6.0,5G,Yes,Yes,Yes,50.56,5.3
+DEV7G9HBBRL,Apple,iPhone 13,iOS,18,10.5.2,5G,No,No,Yes,46.45,20.9
+DEVDCHS3TQB,Xiaomi,Poco X6,Android,12,10.5.2,5G,No,No,Yes,79.27,36.9
+DEVQT85UGWY,Realme,GT 6,Android,15,10.5.2,5G,Yes,Yes,No,72.77,3.0
+DEVXSDZB9AL,Apple,iPhone 14,iOS,18,10.5.2,5G,No,No,No,83.46,30.1
+DEVV7QQ9B9N,Xiaomi,Poco X6,Android,14,10.5.1,4G,No,Yes,Yes,55.24,6.5
+DEVYSVRNT46,OnePlus,12,Android,12,10.5.2,5G,No,No,Yes,74.91,7.0
+DEVT2QWHJ6P,Apple,iPhone 13,iOS,17,10.5.2,4G,No,No,Yes,50.4,10.8
+DEVGGV5RE8F,Realme,GT 6,Android,15,11.0.1,4G,No,Yes,Yes,58.56,35.6
+DEVHEYNEKRX,OnePlus,12,Android,15,11.0.1,WiFi,Yes,No,Yes,91.55,18.3
+DEVSJEYYNUB,OnePlus,Nord CE4,Android,14,11.0.1,4G,Yes,No,No,46.99,22.0
+DEVKZFUHHTM,Apple,iPhone 15,iOS,17,10.5.2,4G,Yes,Yes,No,49.82,33.9
+DEVCSFFT6PH,Motorola,G84,Android,12,10.5.2,4G,Yes,No,Yes,49.56,8.3
+DEV979HK9SS,OnePlus,Nord CE4,Android,12,10_5_2,5G,No,Yes,No,94.52,14.2
+DEVS355Y3N5,Apple,iPhone 13,iOS,16,11.0.1,WiFi,No,No,Yes,96.19,3.5
+DEVVNCMS9VH,Realme,12 Pro,Android,12,10.5.2,4G,No,Yes,Yes,88.64,31.3
+DEVSMZYZ349,Apple,iPhone 13,iOS,17,v10.6.0,5G,Yes,No,Yes,85.04,27.1
+DEVDFWU9DAV,Motorola,Moto G64,Android,12,v10.6.0,5G,Yes,Yes,No,56.48,22.9
+DEVBGFDHRPH,Samsung,Galaxy A54,Android,12,10_5_2,WiFi,Yes,Yes,No,77.59,2.3
+DEV8ZCHURT6,Realme,GT 6,Android,12,10_5_2,4G,Yes,No,Yes,64.21,2.1
+DEVEZCLPH8A,Xiaomi,Xiaomi 14,Android,14,10_5_2,5G,No,Yes,Yes,68.65,22.5
+DEV6LKXQZGL,Apple,iPhone 15,iOS,17,10_5_2,WiFi,Yes,Yes,No,73.2,11.5
+DEV8VXV785U,Samsung,Galaxy A54,Android,14,11.0.1,WiFi,No,No,Yes,71.26,34.0
+DEV82L2ZER7,Xiaomi,Redmi Note 13,Android,15,10_5_2,4G,Yes,Yes,Yes,44.26,36.0
+DEV2WQTVFN8,Motorola,Edge 50,Android,14,10.5.2,4G,No,Yes,No,46.34,1.8
+DEVCQNVXHUU,OnePlus,12,Android,14,v10.6.0,4G,Yes,No,Yes,67.68,15.5
+DEVDRK6QWC2,Samsung,Galaxy S23,Android,14,11.0.1,4G,No,No,Yes,69.51,31.5
+DEVWTGBWRJU,Motorola,Edge 50,Android,13,11.0.1,5G,Yes,No,Yes,89.37,3.6
+DEV3B4TVNVK,Apple,iPhone 14,iOS,16,10.5.1,5G,No,Yes,No,55.49,6.6
+DEV3F3Q73RS,OnePlus,Nord CE4,Android,15,v10.6.0,WiFi,No,No,Yes,45.77,4.4
+DEVGRXPGQRE,Motorola,Moto G64,Android,15,11.0.1,5G,Yes,No,Yes,46.44,3.2
+DEVUN3DL98N,Samsung,Galaxy S23,Android,14,v10.6.0,WiFi,No,Yes,Yes,90.72,29.4
+DEVL78EPKKP,Apple,iPhone 14,iOS,17,v10.6.0,4G,Yes,Yes,No,57.59,16.7
+DEVHK86XEGV,Realme,GT 6,Android,12,10.5.2,4G,No,No,Yes,82.44,34.9
+DEVWPAD8PRC,Xiaomi,Poco X6,Android,15,10.5.1,5G,Yes,No,No,93.49,7.4
+DEVUS46AXSF,OnePlus,11R,Android,15,10_5_2,4G,No,No,Yes,97.89,14.3
+DEVYRK5UR5V,Apple,iPhone 14,iOS,18,11.0.1,4G,No,No,No,97.67,22.1
+DEVBNG74FWL,Xiaomi,Redmi Note 13,Android,15,11.0.1,5G,No,Yes,No,92.87,2.7
+DEVXTVV38EQ,Samsung,Galaxy S23,Android,15,11.0.1,5G,No,Yes,No,90.05,19.6
+DEVNFAWX8CY,Realme,GT 6,Android,14,10.5.2,5G,No,Yes,No,99.71,25.7
+DEVHD4L6CWS,OnePlus,12,Android,13,v10.6.0,5G,No,Yes,No,74.27,33.2
+DEVC94V5Q9G,Realme,12 Pro,Android,13,v10.6.0,5G,No,Yes,Yes,68.23,2.0
+DEVEB72TNKG,Apple,iPhone 13,iOS,16,10.5.2,WiFi,Yes,Yes,Yes,58.49,9.2
+DEVBB3C8WZ6,Apple,iPhone 14,iOS,17,10.5.2,4G,Yes,Yes,Yes,61.0,6.6
+DEV5ZQDEUH5,Motorola,G84,Android,14,11.0.1,5G,No,No,Yes,74.25,5.9
+DEV5QC34HDW,Realme,12 Pro,Android,12,10.5.1,5G,Yes,Yes,Yes,42.29,1.7
+DEVA3QD2YFV,Apple,iPhone 13,iOS,,10.5.2,4G,No,Yes,Yes,64.66,7.1
+DEV7U6BPP7R,Realme,GT 6,Android,13,10.5.2,5G,No,Yes,Yes,96.63,12.1
+DEVQ2TLTJFB,Apple,iPhone 13,iOS,17,10.5.1,4G,Yes,No,No,75.92,8.9
+DEVKA22FG4A,Realme,GT 6,Android,12,10.5.1,5G,Yes,Yes,Yes,97.38,3.0
+DEVY4WPGUBH,Xiaomi,Redmi Note 13,Android,14,10.5.1,WiFi,Yes,Yes,No,53.29,24.1
+DEVSNC6BKVJ,Xiaomi,Redmi Note 13,Android,15,10_5_2,WiFi,Yes,No,Yes,92.64,36.5
+DEV27RUC7XU,Realme,GT 6,Android,12,v10.6.0,WiFi,Yes,Yes,No,94.41,19.9
+DEVZ2LB55B4,Samsung,Galaxy M35,Android,15,10_5_2,5G,Yes,No,No,75.27,33.6
+DEVH8Z5DRTN,Motorola,Moto G64,Android,15,10.5.2,5G,No,Yes,No,93.37,17.2
+DEVSKJGLT95,Realme,GT 6,Android,13,10.5.2,5G,Yes,No,Yes,86.86,32.8
+DEV6GUSKTLE,Apple,iPhone 15,iOS,18,10.5.1,WiFi,Yes,Yes,Yes,70.23,31.2
+DEV7NJMMKHL,Samsung,Galaxy A54,Android,14,10.5.2,WiFi,No,No,No,81.57,5.0
+DEVSGXEQ5WC,Realme,12 Pro,Android,12,10_5_2,WiFi,No,Yes,Yes,71.02,9.9
+DEVNZZDA9PL,Motorola,Moto G64,Android,14,10.5.2,WiFi,No,Yes,Yes,91.2,24.0
+DEVF2A53C5Z,Apple,iPhone 14,iOS,18,10.5.2,5G,Yes,No,Yes,88.63,24.7
+DEVMY36DREV,OnePlus,11R,Android,14,11.0.1,4G,Yes,No,No,55.89,3.4
+DEVLNG4DET3,Realme,12 Pro,Android,12,10.5.1,5G,Yes,Yes,Yes,74.07,25.4
+DEVHBBZ4GT3,Samsung,Galaxy A54,Android,15,v10.6.0,4G,No,No,Yes,53.07,14.6
+DEV3EB6U2RY,OnePlus,11R,Android,14,10.5.1,4G,No,No,Yes,96.82,9.4
+DEV4SGY4UHB,Realme,Narzo 70,Android,14,10.5.1,WiFi,Yes,No,Yes,90.48,4.7
+DEVTY4BTBUM,Apple,iPhone 13,iOS,17,10.5.1,WiFi,No,Yes,No,44.52,5.5
+DEV9UJGEXLB,Samsung,Galaxy A54,Android,12,10.5.1,WiFi,Yes,Yes,Yes,80.81,20.0
+DEV79QNS2PM,Apple,iPhone 14,iOS,18,v10.6.0,5G,No,No,Yes,43.8,24.9
+DEV4Q7MAGRV,OnePlus,11R,Android,12,10.5.2,5G,Yes,Yes,Yes,81.09,16.0
+DEVGMRXZ94X,Motorola,Edge 50,Android,13,v10.6.0,4G,No,Yes,Yes,93.18,12.1
+DEVHK7XPGDV,Realme,Narzo 70,Android,12,10.5.2,5G,Yes,Yes,No,91.61,16.5
+DEVQWCVMTD2,OnePlus,12,Android,14,v10.6.0,5G,No,No,Yes,83.98,27.8
+DEVX2DAPLX7,OnePlus,Nord CE4,Android,12,10.5.2,4G,Yes,No,No,98.14,2.8
+DEVMTN3VFTE,Xiaomi,Xiaomi 14,Android,12,10_5_2,4G,No,Yes,No,61.62,37.3
+DEVTXK52PWM,Realme,GT 6,Android,12,10.5.1,5G,No,No,Yes,59.48,26.3
+DEV7VNGBBBN,REALME,Narzo 70,Android,12,10_5_2,5G,Yes,Yes,Yes,74.57,34.9
+DEVKYDS39JZ,Samsung,Galaxy A54,Android,12,10_5_2,4G,No,Yes,No,42.9,6.4
+DEVHWF2ZU9F,OnePlus,11R,Android,15,10_5_2,5G,Yes,No,Yes,46.72,9.6
+DEV4C58Z2WA,Motorola,Moto G64,Android,12,10_5_2,4G,No,Yes,Yes,87.01,26.2
+DEVG32ZHFYU,Apple,iPhone 13,iOS,18,10.5.1,WiFi,Yes,Yes,No,71.68,25.3
+DEVPMATFZUB,OnePlus,11R,Android,15,10.5.2,5G,Yes,Yes,Yes,77.22,3.4
+DEV9BLRQBLD,OnePlus,12,Android,14,v10.6.0,4G,No,Yes,No,79.31,26.8
+DEVEH9XK8GM,Apple,iPhone 15,iOS,17,10.5.1,4G,Yes,Yes,Yes,98.98,15.8
+DEVSMHZ76HK,Motorola,G84,Android,13,10.5.1,4G,Yes,Yes,No,79.96,30.4
+DEVDXP892CS,Realme,Narzo 70,Android,15,11.0.1,5G,Yes,Yes,No,93.06,8.9
+DEVJHW6WA94,Samsung,Galaxy S23,Android,12,10.5.1,4G,Yes,Yes,Yes,49.72,16.9
+DEVULQ8USLF,Realme,Narzo 70,Android,13,10.5.1,WiFi,No,No,No,90.79,2.0
+DEVZ7TZM88Y,Xiaomi,Poco X6,Android,13,11.0.1,5G,Yes,Yes,No,88.11,18.0
+DEVR6PVDQLG,Realme,12 Pro,Android,15,v10.6.0,5G,Yes,Yes,No,71.61,6.4
+DEVCVU9J7H6,Apple,iPhone 15,iOS,17,10_5_2,WiFi,No,No,No,79.88,34.5
+DEVAJEGRS6X,OnePlus,Nord CE4,Android,12,10.5.2,WiFi,Yes,No,Yes,49.68,32.8
+DEVFANJZGXW,Xiaomi,Poco X6,Android,14,11.0.1,4G,Yes,No,Yes,93.63,16.9
+DEVTPXJ8X39,OnePlus,12,Android,14,10.5.1,5G,No,No,No,99.35,27.4
+DEVHQFPN9A9,Xiaomi,Redmi Note 13,Android,15,v10.6.0,5G,Yes,Yes,No,40.58,37.4
+DEVW4J5HHMH,Apple,iPhone 15,iOS,16,10_5_2,4G,No,No,Yes,43.38,15.1
+DEVU8R94RMW,Realme,GT 6,Android,13,10.5.2,WiFi,No,Yes,No,50.8,31.7
+DEVNQ9ADXS5,Realme,Narzo 70,Android,15,10_5_2,5G,No,No,Yes,96.48,36.5
+DEVVYGXL5EM,Motorola,Moto G64,Android,15,10.5.1,5G,Yes,No,Yes,68.36,31.3
+DEVWA8E52CD,Realme,Narzo 70,Android,13,10.5.1,WiFi,Yes,No,Yes,47.08,31.6
+DEVG5X4LFAW,OnePlus,11R,Android,12,10.5.2,5G,No,No,Yes,63.19,26.5
+DEVCFW6494Y,Xiaomi,Poco X6,Android,13,v10.6.0,5G,No,Yes,No,47.68,26.8
+DEVNGNGUG3B,Motorola,Edge 50,Android,15,11.0.1,5G,No,No,Yes,41.14,20.3
+DEVTGC4EC4M,Realme,GT 6,Android,12,10_5_2,5G,No,No,Yes,66.7,13.3
+DEVF6R7WBQE,Samsung,Galaxy A54,Android,12,10_5_2,4G,No,Yes,Yes,71.3,1.7
+DEV7Q7ZBFZZ,Samsung,Galaxy A54,Android,12,10_5_2,WiFi,No,Yes,Yes,84.87,22.4
+DEV22XKX9NE,OnePlus,12,Android,,11.0.1,4G,Yes,No,Yes,51.55,30.1
+DEVGKYNCBN8,Motorola,Edge 50,Android,15,11.0.1,5G,No,Yes,Yes,85.42,7.4
+DEVZX5G4YR3,Realme,Narzo 70,Android,13,v10.6.0,WiFi,Yes,Yes,No,77.74,30.6
+DEVPWKQ3L67,OnePlus,Nord CE4,Android,14,10.5.2,5G,Yes,Yes,No,64.72,35.5
+DEVN7GQTYHP,OnePlus,12,Android,12,v10.6.0,4G,Yes,No,No,91.12,3.1
+DEVLF5YNTGZ,Samsung,Galaxy M35,Android,15,v10.6.0,5G,Yes,No,No,82.28,22.0
+DEVKV9D9NSA,Samsung,Galaxy M35,Android,12,11.0.1,5G,No,Yes,Yes,82.07,5.3
+DEVZ6VBCZVV,Samsung,Galaxy M35,Android,12,10_5_2,WiFi,No,No,No,92.63,5.0
+DEVRC2XV8LP,Samsung,Galaxy M35,Android,15,10.5.1,5G,Yes,No,No,52.76,29.9
+DEVVBPC8LM8,Motorola,Moto G64,Android,14,10.5.2,WiFi,No,No,No,74.07,33.1
+DEV7TBVQESX,OnePlus,Nord CE4,Android,14,10.5.2,WiFi,No,Yes,No,42.33,33.0
+DEVNRBHF83E,ONEPLUS,12,Android,14,v10.6.0,WiFi,Yes,No,Yes,67.89,14.5
+DEVH7DUU97R,Realme,GT 6,Android,14,10.5.2,5G,Yes,Yes,No,89.21,38.4
+DEVYMPU3N5P,Apple,iPhone 15,iOS,16,10.5.2,5G,No,Yes,No,54.74,4.6
+DEVMQXVQSSY,Realme,GT 6,Android,12,10.5.1,4G,No,No,No,62.08,34.0
+DEV8WJ3LUTP,Xiaomi,Redmi Note 13,Android,15,11.0.1,5G,No,Yes,No,50.3,21.0
+DEV4R2K433Q,Xiaomi,Redmi Note 13,Android,15,10.5.2,4G,No,No,Yes,55.63,9.8
+DEVBLLGVT96,Samsung,Galaxy M35,Android,13,10_5_2,4G,No,No,No,95.78,32.0
+DEV4HLRF558,Apple,iPhone 14,iOS,17,10.5.1,4G,Yes,Yes,No,44.55,12.6
+DEVHKV8N3X9,Xiaomi,Xiaomi 14,Android,14,v10.6.0,WiFi,No,No,Yes,56.91,7.4
+DEV6UULSP6N,Motorola,Moto G64,Android,14,11.0.1,4G,Yes,No,No,87.4,32.2
+DEVE9ZKF797,Realme,Narzo 70,Android,12,10.5.1,5G,Yes,Yes,No,63.44,26.6
+DEVS5GS9ZBW,Motorola,G84,Android,15,10_5_2,4G,No,Yes,Yes,86.17,7.9
+DEVZQSR83T7,Samsung,Galaxy M35,Android,13,11.0.1,5G,No,No,No,51.23,37.8
+DEVLLWH9KEE,OnePlus,11R,Android,15,v10.6.0,5G,Yes,Yes,Yes,57.62,15.8
+DEVG964JUDN,OnePlus,12,Android,15,11.0.1,5G,Yes,No,Yes,87.56,31.0
+DEVZ8A63NQL,Samsung,Galaxy M35,Android,13,11.0.1,WiFi,Yes,Yes,Yes,49.33,22.0
+DEVRPLN3ZFL,Xiaomi,Xiaomi 14,Android,14,v10.6.0,WiFi,No,Yes,No,95.81,18.7
+DEVTUNEPWSJ,Motorola,G84,Android,12,10.5.1,WiFi,Yes,Yes,No,80.7,6.2
+DEVK3H4QMQG,Motorola,G84,Android,14,10.5.1,4G,No,No,No,60.42,27.7
+DEVFKB8NME6,Apple,iPhone 14,iOS,18,10_5_2,WiFi,Yes,No,No,91.77,21.8
+DEV6RB2GGTP,Motorola,Edge 50,Android,13,10_5_2,WiFi,No,No,No,72.53,31.0
+DEV3TM93L7H,Realme,Narzo 70,Android,14,10_5_2,5G,Yes,No,Yes,46.14,30.7
+DEV6K3QLA8B,Apple,iPhone 13,iOS,18,10.5.1,5G,No,No,Yes,44.27,35.9
+DEVVWREVW9S,Realme,Narzo 70,Android,14,10.5.2,5G,No,Yes,No,62.49,6.8
+DEV8MFYQ3KZ,OnePlus,Nord CE4,Android,14,10.5.1,WiFi,No,No,No,46.61,5.7
+DEVDY6XGKHC,Realme,Narzo 70,Android,12,10.5.1,WiFi,Yes,No,No,54.34,10.9
+DEVTRR6477Z,OnePlus,11R,Android,13,10_5_2,5G,Yes,No,No,80.62,10.1
+DEVP7WLGU2Y,OnePlus,Nord CE4,Android,13,10_5_2,5G,No,Yes,Yes,94.34,29.0
+DEVB3MDWGC6,Xiaomi,Redmi Note 13,Android,14,v10.6.0,WiFi,Yes,Yes,No,44.58,9.4
+DEVG5TJXDLX,Realme,12 Pro,Android,13,11.0.1,5G,No,No,Yes,84.64,16.2
+DEVVL2W2CMX,Apple,iPhone 15,iOS,17,10.5.1,4G,No,No,Yes,64.53,33.3
+DEVG4ZD8H9Y,Motorola,G84,Android,12,10.5.2,4G,Yes,Yes,No,56.14,25.2
+DEV5SZB5X2G,OnePlus,Nord CE4,Android,15,10.5.1,4G,Yes,No,Yes,63.93,21.7
+DEV8KVN2J78,OnePlus,11R,Android,13,10_5_2,WiFi,No,No,No,66.96,8.3
+DEVH44ZREUY,Motorola,Edge 50,Android,15,11.0.1,4G,Yes,No,Yes,89.9,24.7
+DEVWA6TWPG2,Realme,12 Pro,Android,14,10.5.2,4G,Yes,No,No,69.84,19.1
+DEVUY6WGUUL,Samsung,Galaxy S23,Android,15,v10.6.0,5G,Yes,Yes,No,96.51,11.1
+DEVSWXJQG94,Motorola,G84,Android,15,10.5.1,WiFi,Yes,No,No,75.66,16.7
+DEV2TYZ7VRZ,Realme,12 Pro,Android,15,10.5.1,WiFi,No,Yes,No,82.44,29.8
+DEVMDN36PGY,Motorola,G84,Android,13,10.5.1,WiFi,Yes,Yes,No,86.17,19.6
+DEVKD3XDEE4,Realme,Narzo 70,Android,14,10_5_2,5G,Yes,Yes,Yes,53.83,23.9
+DEVMD9E7DZ6,Xiaomi,Redmi Note 13,Android,,v10.6.0,5G,Yes,Yes,No,63.89,26.1
+DEV94SQUQ4K,Xiaomi,Redmi Note 13,Android,15,10.5.2,WiFi,No,Yes,Yes,56.02,22.2
+DEVZLC453AQ,Motorola,Moto G64,Android,15,10.5.1,WiFi,Yes,Yes,Yes,54.0,30.6
+DEVZDU6SUFJ,Realme,GT 6,Android,13,10_5_2,WiFi,No,Yes,Yes,57.69,12.6
+DEVU3QQNZG7,Motorola,Edge 50,Android,12,10.5.1,WiFi,No,Yes,No,84.65,6.2
+DEVWK8P5XQN,Samsung,Galaxy A54,Android,15,10_5_2,5G,Yes,No,No,72.91,26.4
+DEVH7XCM5F5,Motorola,G84,Android,14,10_5_2,WiFi,No,No,Yes,49.33,16.1
+DEVHHR3U2UD,OnePlus,Nord CE4,Android,15,10.5.2,4G,Yes,Yes,No,92.54,11.6
+DEVS4JQUMXD,Apple,iPhone 14,iOS,16,v10.6.0,4G,No,No,Yes,58.63,30.2
+DEVPNX975RJ,Apple,iPhone 15,iOS,17,v10.6.0,4G,Yes,No,Yes,59.67,15.6
+DEV27N754FE,Realme,GT 6,Android,15,v10.6.0,WiFi,Yes,No,Yes,91.84,10.0
+DEVCLTW8TGM,Samsung,Galaxy A54,Android,15,10.5.1,WiFi,No,Yes,Yes,94.53,6.8
+DEVEAMPJ82D,OnePlus,12,Android,12,v10.6.0,WiFi,Yes,No,No,94.53,34.8
+DEVY937PUVW,OnePlus,11R,Android,15,10.5.2,5G,Yes,Yes,No,97.6,35.1
+DEVVTQBCKFY,Samsung,Galaxy A54,Android,13,11.0.1,4G,Yes,Yes,No,95.05,13.7
+DEVRWP43ZGF,OnePlus,12,Android,15,10_5_2,WiFi,Yes,No,Yes,60.01,18.1
+DEVRWN9CL7A,Xiaomi,Xiaomi 14,Android,14,v10.6.0,WiFi,No,No,Yes,92.71,24.6
+DEV95HKNL5P,Realme,GT 6,Android,13,11.0.1,WiFi,Yes,Yes,No,92.6,36.0
+DEVPJCV5KAG,Motorola,Moto G64,Android,14,11.0.1,WiFi,No,Yes,No,63.85,3.3
+DEVZ4M52DUH,Motorola,Moto G64,Android,12,10.5.1,WiFi,Yes,No,Yes,48.19,4.1
+DEVFAPX2CD9,OnePlus,11R,Android,15,10_5_2,WiFi,No,No,Yes,58.39,29.1

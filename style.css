@@ -663,6 +663,7 @@ html:has(#project-viewer[open]) { overflow: hidden }
 .dataset-entry img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: .75rem }
 .detail .dataset-entry h3 { font-size: clamp(1.25rem,2.1vw,1.45rem); line-height: 1.25; margin: 0 0 .55rem; text-wrap: balance }
 .detail .dataset-entry p { font-size: 1.02rem }
+.dataset-entry h3 a { text-decoration-thickness: 1px; text-underline-offset: .2em }
 .detail .dataset-entry p + p { margin-top: .6rem }
 @media (min-width: 48rem) {
   .dataset-entry { grid-template-columns: 20rem minmax(0,1fr); align-items: start }
@@ -675,6 +676,35 @@ html:has(#project-viewer[open]) { overflow: hidden }
   .dataset-table :is(th,td) { white-space: normal; padding: .55rem .5rem .55rem 0 }
   .dataset-table :is(th,td):nth-child(n+3) { white-space: nowrap; padding-right: 0; padding-left: .5rem }
 }
+/* One page per dataset: downloads first, then sample rows and column notes */
+.dataset-page nav[aria-label=Breadcrumb] { flex-wrap: wrap }
+.download-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.6rem }
+.detail .download-actions .button { margin: 0 }
+.download-note { margin-top: .8rem; color: var(--muted); font-size: .94rem }
+.dataset-cover { width: 100%; height: auto; display: block; margin: 2rem 0; border: 1px solid var(--line); border-radius: 1rem }
+.data-table.dictionary :is(th,td) { white-space: normal; text-align: left; vertical-align: baseline; padding-left: 0 }
+.dictionary th[scope=row] { width: 34%; font-weight: 500 }
+.dictionary code,.notes code { font: .92em ui-monospace,Consolas,monospace; color: var(--ink); overflow-wrap: anywhere }
+.data-table.preview-table :is(th,td) { text-align: left; font-size: .88rem }
+.preview-table em { color: var(--muted) }
+.file-table a { overflow-wrap: anywhere }
+.file-table .unit { display: none }
+.file-table td:first-child { white-space: normal; min-width: 15rem; padding-left: 0 }
+.file-table td:first-child span { display: block; color: var(--muted); font-size: .88rem }
+.data-table.file-table :is(th,td):nth-child(4) { text-align: left; white-space: normal }
+.data-table.file-table th:first-child { padding-left: 0 }
+@media (max-width: 34rem) {
+  .file-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+  .file-table tr { display: flex; flex-wrap: wrap; gap: .15rem 1rem; padding: .7rem 0; border-bottom: 1px solid var(--line) }
+  .data-table.file-table td { border: 0; padding: 0; color: var(--muted); font-size: .88rem }
+  .data-table.file-table td:first-child { flex: 1 0 100%; min-width: 0; font-size: .95rem }
+  .file-table td:nth-child(4) { flex: 1 0 100% }
+  .file-table td:empty { display: none }
+  .file-table .unit { display: inline }
+}
+.notes { max-width: 65ch; padding-left: 1.2rem; display: grid; gap: .55rem; color: var(--muted); font-size: 1.05rem }
+.more-columns summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: .6rem 0 }
+.citation { overflow-wrap: anywhere }
 /* Pointer effects. effects.js moves the light and dots, which sit outside the layout and never take a click. */
 .pointer-glow,.click-dots { position: fixed; pointer-events: none }
 .pointer-glow {

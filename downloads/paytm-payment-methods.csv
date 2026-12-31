@@ -1,0 +1,11 @@
+PaymentMethodKey,PaymentMethod,FundingSource,SettlementType,SupportsRefund,SupportsRecurring,AuthenticationMethod,AverageSuccessRate,AverageProcessingTimeMS,Status
+PM001,upi,Bank Account,Instant,No,No,Card PIN,93.66,1541,Active
+PM002,Wallet,Wallet Balance,Instant,Yes,No,UPI PIN,99.05,572,Active
+PM003,debit card,Card,Instant,Yes,No, UPI PIN,96.65,884,Deprecated
+PM004,Credit Card,Card,Instant,No,No,UPI PIN,94.96,386,Active
+PM005,Net Banking,Bank Account,Instant,Yes,No,UPI PIN,95.64,,Active
+PM006,paytm postpaid,Credit Line,T+1,No,No,Biometric,93.26,,Active
+PM007,FASTag,Wallet,Instant,No,Yes, UPI PIN,96.74,,Active
+PM008,UPI Lite,Wallet,Instant,No,Yes,Card PIN,99.44,720,Active
+PM009,RuPay Credit on UPI,Card,Instant,No,No,Card PIN,93.18,1408,Active
+PM010,emi,Credit,T+1,No,Yes,OTP,99.83,1375,Active
