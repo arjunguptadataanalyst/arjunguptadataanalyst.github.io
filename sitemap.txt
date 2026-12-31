@@ -10,3 +10,13 @@ https://arjunguptadataanalyst.github.io/resume.html
 https://arjunguptadataanalyst.github.io/teaching.html
 https://arjunguptadataanalyst.github.io/sql-case-studies.html
 https://arjunguptadataanalyst.github.io/datasets.html
+https://arjunguptadataanalyst.github.io/paytm-upi-transactions-dataset.html
+https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html
+https://arjunguptadataanalyst.github.io/bonkers-corner-sales-dataset.html
+https://arjunguptadataanalyst.github.io/walmart-sales-dataset.html
+https://arjunguptadataanalyst.github.io/superstore-sales-dataset.html
+https://arjunguptadataanalyst.github.io/fast-food-sales-dataset.html
+https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html
+https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html
+https://arjunguptadataanalyst.github.io/boat-sales-dataset.html
+https://arjunguptadataanalyst.github.io/car-sales-dataset.html

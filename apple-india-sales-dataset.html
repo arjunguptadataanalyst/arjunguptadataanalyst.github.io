@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apple Sales Dataset India: Free CSV for Excel Practice</title>
+<meta name="description" content="Free Apple-style sales dataset for India with 300,000 synthetic store sales, trade-ins and cashback. See the columns, sample rows and a worked query.">
+<meta name="author" content="Arjun Gupta">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html">
+<link rel="icon" type="image/png" sizes="192x192" href="/arjun-gupta-data-analyst-favicon.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/arjun-gupta-data-analyst-favicon-96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/arjun-gupta-data-analyst-favicon-48.png">
+<link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/arjun-gupta-data-analyst-apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=23">
+<script defer src="/nav.js?v=2"></script>
+<script defer src="/effects.js?v=3"></script>
+<script defer src="/motion.js?v=11"></script>
+<meta name="theme-color" content="#101811">
+<meta property="og:site_name" content="Arjun Analyst">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Apple Sales Dataset India: Free CSV for Excel Practice">
+<meta property="og:description" content="Free Apple-style sales dataset for India with 300,000 synthetic store sales, trade-ins and cashback. See the columns, sample rows and a worked query.">
+<meta property="og:url" content="https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html">
+<meta property="og:image" content="https://arjunguptadataanalyst.github.io/electronics-store-sales-india-synthetic-dataset-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Illustration of an electronics shop, phone, laptop and card machine linked to a data table and chart, titled Electronics Store Sales, 300,000 synthetic sales.">
+<meta name="twitter:title" content="Apple Sales Dataset India: Free CSV for Excel Practice">
+<meta name="twitter:description" content="Free Apple-style sales dataset for India with 300,000 synthetic store sales, trade-ins and cashback. See the columns, sample rows and a worked query.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://arjunguptadataanalyst.github.io/electronics-store-sales-india-synthetic-dataset-cover.jpg">
+<meta name="twitter:image:alt" content="Illustration of an electronics shop, phone, laptop and card machine linked to a data table and chart, titled Electronics Store Sales, 300,000 synthetic sales.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "@id": "https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html#dataset",
+      "name": "Apple India Sales Dataset 2023 (Synthetic)",
+      "description": "300,000 synthetic store sales of eight Apple products across North India, April to September 2023, with trade-ins, bank cashback and accessories. It is one table with no joins, so it suits pivot tables and trend charts.",
+      "url": "https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html",
+      "mainEntityOfPage": "https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html",
+      "sameAs": [
+        "https://www.kaggle.com/datasets/arjunguptadatanalyst/apple-india-sales-analysis-dataset-arjun-gupta"
+      ],
+      "creator": {
+        "@type": "Person",
+        "@id": "https://arjunguptadataanalyst.github.io/#arjun",
+        "name": "Arjun Gupta",
+        "alternateName": "Arjun Analyst",
+        "url": "https://arjunguptadataanalyst.github.io/"
+      },
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "image": "https://arjunguptadataanalyst.github.io/electronics-store-sales-india-synthetic-dataset-cover.jpg",
+      "keywords": [
+        "Apple sales dataset",
+        "iPhone sales dataset India",
+        "Excel practice dataset",
+        "retail sales data CSV",
+        "pivot table practice"
+      ],
+      "temporalCoverage": "2023-04-01/2023-09-30",
+      "variableMeasured": [
+        "Transaction_ID",
+        "Date",
+        "City_Cluster",
+        "POS_ID (Store-Terminal)",
+        "Product_Category",
+        "Product_Name",
+        "MRP ",
+        "Trade_In_Taken",
+        "Trade_In_Credit",
+        "Bank_Cashback",
+        "Net_Revenue",
+        "Accessory_Revenue",
+        "Payment_Type",
+        "Customer_Age",
+        "Customer_Profession",
+        "Main_Accessory_Sold"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "All the store sales",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/apple-india-sales-analysis-dataset-arjun-gupta"
+        }
+      ],
+      "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "@id": "https://arjunguptadataanalyst.github.io/datasets.html#catalog",
+        "name": "Free datasets for data analytics practice",
+        "url": "https://arjunguptadataanalyst.github.io/datasets.html"
+      },
+      "creditText": "Gupta, A. (2026). Apple India Sales Dataset 2023 (Synthetic) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/10285141",
+      "spatialCoverage": "North India",
+      "license": "https://opensource.org/license/mit",
+      "identifier": "https://doi.org/10.34740/kaggle/ds/10285141"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Arjun Analyst",
+          "item": "https://arjunguptadataanalyst.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free datasets",
+          "item": "https://arjunguptadataanalyst.github.io/datasets.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Apple India sales",
+          "item": "https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body id="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="contact-strip">
+  <div class="shell contact-inner">
+    <a class="utility-email" href="mailto:arjunguptain@outlook.com" aria-label="Email Arjun at arjunguptain@outlook.com">
+      <svg aria-hidden="true" focusable="false" width="17" height="17"><use href="/header-icons.svg#mail"></use></svg>
+      <span class="long-label">arjunguptain@outlook.com</span><span class="short-label">Email</span>
+    </a>
+    <div class="profile-icons" role="group" aria-label="Professional profiles">
+      <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#linkedin"></use></svg></a>
+      <a rel="me" href="https://github.com/arjunguptadataanalyst" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#github"></use></svg></a>
+      <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst" aria-label="Kaggle" title="Kaggle"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#kaggle"></use></svg></a>
+      <a rel="me" href="https://arjunguptadataanalyst.medium.com/" aria-label="Medium" title="Medium"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#medium"></use></svg></a>
+      <a rel="me" href="https://about.me/arjunguptadataanalyst" aria-label="About.me" title="About.me"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#about-me"></use></svg></a>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="shell nav-inner">
+    <a class="brand" href="/">Arjun Analyst</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-links">
+      Menu
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path class="menu-open" d="M2 6h16M2 10h16M2 14h16"/><path class="menu-close" d="m4 4 12 12M16 4 4 16"/></svg>
+    </button>
+    <nav class="main-nav" id="primary-links" aria-label="Main navigation">
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="/#experience">Experience</a>
+      <a href="/teaching.html">Teaching</a>
+      <a href="/datasets.html">Free datasets</a>
+      <a href="/#profiles">Profiles</a>
+      <a href="/#contact">Contact</a>
+      <a class="resume-link" href="/resume.html">Résumé</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1" class="shell detail dataset-page">
+  <nav aria-label="Breadcrumb"><a class="case-link" href="/">Arjun Analyst</a><span aria-hidden="true">/</span><a class="case-link" href="/datasets.html">Free datasets</a><span aria-hidden="true">/</span><span aria-current="page">Apple India sales</span></nav>
+  <article>
+    <header>
+      <p class="eyebrow">By <a rel="author" href="/#about">Arjun Gupta</a> · <time datetime="2026-12-31">31 December 2026</time></p>
+      <h1>Apple India sales dataset for Excel practice</h1>
+      <p class="intro">300,000 synthetic store sales of eight Apple products across North India, April to September 2023, with trade-ins, bank cashback and accessories. It is one table with no joins, so it suits pivot tables and trend charts.</p>
+      <div class="download-actions"><a class="button primary" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/apple-india-sales-analysis-dataset-arjun-gupta">Download the CSV on Kaggle</a></div>
+      <p class="download-note">The full dataset is free. Kaggle may ask you to sign in first.</p>
+    </header>
+    <img class="dataset-cover" src="/electronics-store-sales-india-synthetic-dataset-cover.webp" srcset="/electronics-store-sales-india-synthetic-dataset-cover-600.webp 600w, /electronics-store-sales-india-synthetic-dataset-cover.webp 1200w" sizes="(min-width: 58rem) 54rem, calc(100vw - 2.5rem)" width="1200" height="675" fetchpriority="high" alt="Illustration of an electronics shop, phone, laptop and card machine linked to a data table and chart, titled Electronics Store Sales, 300,000 synthetic sales.">
+    <section id="facts">
+      <h2>What is in this dataset?</h2>
+      <div class="table-wrap"><table class="data-table dictionary"><caption>Quick facts</caption><tbody><tr><th scope="row">Sales</th><td>300,000 rows, 16 columns, one file</td></tr><tr><th scope="row">Period</th><td>1 April to 30 September 2023</td></tr><tr><th scope="row">Net revenue</th><td>₹24,383,399,400, about ₹81,278 per sale</td></tr><tr><th scope="row">Products</th><td>8, from iPhone 13 to MacBook Pro and AirPods Pro</td></tr><tr><th scope="row">Places</th><td>50 city areas and 480 store terminals</td></tr><tr><th scope="row">Trade-ins</th><td>74,917 sales, about 1 in 4</td></tr><tr><th scope="row">Data type</th><td>Synthetic</td></tr><tr><th scope="row">Good for</th><td>Pivot tables, trends and discount analysis</td></tr></tbody></table></div>
+    </section>
+    <section id="files">
+      <h2>The file</h2>
+      <div class="table-wrap"><table class="data-table file-table on-kaggle"><caption>One CSV file on Kaggle.</caption><thead><tr><th scope="col">File</th><th scope="col">Rows</th></tr></thead><tbody><tr><td><strong>Apple_North_India_FY23_24_Sales.csv</strong><span>All the store sales</span></td><td>300,000<span class="unit"> rows</span></td></tr></tbody></table></div>
+
+      <h3>First five rows</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="First five rows, scrolls sideways"><table class="data-table preview-table"><caption>8 of 16 columns</caption><thead><tr><th scope="col">Date</th><th scope="col">City_Cluster</th><th scope="col">Product_Name</th><th scope="col">MRP </th><th scope="col">Trade_In_Credit</th><th scope="col">Bank_Cashback</th><th scope="col">Net_Revenue</th><th scope="col">Payment_Type</th></tr></thead><tbody><tr><td>04-06-2023</td><td>Rishikesh</td><td>MacBook Air M2 (8/256)</td><td>114900</td><td>0</td><td>0</td><td>119410</td><td>Credit Card</td></tr><tr><td>04-06-2023</td><td>Rishikesh</td><td>iPhone 13 (128GB)</td><td>69900</td><td>0</td><td>0</td><td>71680</td><td>Debit Card</td></tr><tr><td>04-06-2023</td><td>Rishikesh</td><td>AirPods Pro 2</td><td>24900</td><td>0</td><td>7000</td><td>19130</td><td>UPI/Cash</td></tr><tr><td>04-06-2023</td><td>Rishikesh</td><td>iPhone 14 Pro Max (256GB)</td><td>149900</td><td>0</td><td>5000</td><td>149660</td><td>EMI/Card</td></tr><tr><td>04-06-2023</td><td>Rishikesh</td><td>iPhone 14 (128GB)</td><td>79900</td><td>0</td><td>0</td><td>83340</td><td>UPI/Cash</td></tr></tbody></table></div>
+    </section>
+    <section id="try">
+      <h2>How much do trade-ins and cashback take away?</h2>
+      <p>Load the file as StoreSales and add up what each product group gives back. Multiplying by 1.0 keeps SQL Server from running out of room in an <code>INT</code> total.</p>
+      <pre><code>SELECT Product_Category,
+       COUNT(*) AS Sales,
+       SUM(Trade_In_Credit + Bank_Cashback) AS Given_Back,
+       SUM(1.0 * Net_Revenue) AS Net_Revenue
+FROM StoreSales
+GROUP BY Product_Category
+ORDER BY Given_Back DESC;</code></pre>
+      <div class="table-wrap"><table class="data-table"><caption>All product groups, in rupees</caption><thead><tr><th scope="col">Product group</th><th scope="col">Sales</th><th scope="col">Given back</th><th scope="col">Net revenue</th></tr></thead><tbody><tr><th scope="row">iPhone</th><td>101,815</td><td>819,596,500</td><td>7,547,610,560</td></tr><tr><th scope="row">iPhone (Pro)</th><td>43,803</td><td>521,795,200</td><td>6,231,611,250</td></tr><tr><th scope="row">iPhone (Old)</th><td>67,324</td><td>507,800,400</td><td>4,331,888,340</td></tr><tr><th scope="row">Mac</th><td>22,879</td><td>231,455,600</td><td>2,472,261,330</td></tr><tr><th scope="row">iPad</th><td>20,408</td><td>142,580,400</td><td>1,114,675,440</td></tr><tr><th scope="row">Mac (Pro)</th><td>8,735</td><td>132,937,300</td><td>1,663,039,650</td></tr><tr><th scope="row">Audio</th><td>20,386</td><td>101,109,000</td><td>421,012,320</td></tr><tr><th scope="row">Watch</th><td>14,650</td><td>90,331,300</td><td>601,300,510</td></tr></tbody></table></div>
+      <p><strong>Answer.</strong> Trade-ins and cashback take back ₹2,547,605,700 in total, and the three iPhone groups account for about 73% of it. Per sale, MacBook Pro gives back the most, at about ₹15,219.</p>
+      <p>For a dataset with cost and profit as well, try the <a href="/boat-sales-dataset.html">boAt sales dataset</a>.</p>
+    </section>
+    <section id="watch">
+      <h2>What to check before you analyse it</h2>
+      <ul class="notes"><li><code>Date</code> is text in DD-MM-YYYY format. Tools set to US dates will swap the day and month.</li><li>The <code>MRP</code> column name has a space at the end. Rename it, or your formulas will not find it.</li><li><code>Main_Accessory_Sold</code> has no accessory in 14,854 rows.</li><li>The file name says FY23_24, but the data covers April to September only.</li></ul>
+    </section>
+    <section id="questions">
+      <h2>Practice questions</h2>
+      <ol><li>Which product earns the most net revenue, and which sells the most units?</li><li>Which city areas have the highest average sale?</li><li>How much do accessories add per sale?</li><li>How do sales change by month and weekday?</li></ol>
+    </section>
+    <section id="columns">
+      <h2>Column descriptions</h2>
+      <div class="table-wrap"><table class="data-table dictionary"><caption>All 16 columns</caption><thead><tr><th scope="col">Column</th><th scope="col">What it holds</th></tr></thead><tbody><tr><th scope="row"><code>Transaction_ID</code></th><td>Unique sale number</td></tr><tr><th scope="row"><code>Date</code></th><td>Date of the sale, DD-MM-YYYY</td></tr><tr><th scope="row"><code>City_Cluster</code></th><td>One of 50 city areas</td></tr><tr><th scope="row"><code>POS_ID (Store-Terminal)</code></th><td>One of 480 store terminals</td></tr><tr><th scope="row"><code>Product_Category</code></th><td>Product group, such as iPhone, Mac or Audio</td></tr><tr><th scope="row"><code>Product_Name</code></th><td>One of eight products</td></tr><tr><th scope="row"><code>MRP </code></th><td>List price in rupees. The column name ends with a space</td></tr><tr><th scope="row"><code>Trade_In_Taken</code></th><td>True when an old device was traded in</td></tr><tr><th scope="row"><code>Trade_In_Credit</code></th><td>Value given for the old device, in rupees</td></tr><tr><th scope="row"><code>Bank_Cashback</code></th><td>Bank cashback in rupees, up to 10,000</td></tr><tr><th scope="row"><code>Net_Revenue</code></th><td>Net revenue of the sale in rupees</td></tr><tr><th scope="row"><code>Accessory_Revenue</code></th><td>Accessory sales in rupees</td></tr><tr><th scope="row"><code>Payment_Type</code></th><td>Debit Card, Credit Card, EMI/Card or UPI/Cash</td></tr><tr><th scope="row"><code>Customer_Age</code></th><td>Age in years, 16 to 45</td></tr><tr><th scope="row"><code>Customer_Profession</code></th><td>One of 13 customer groups</td></tr><tr><th scope="row"><code>Main_Accessory_Sold</code></th><td>Main accessory, such as AppleCare+. Blank in 14,854 rows</td></tr></tbody></table></div>
+    </section>
+    <section id="use" class="faq">
+      <h2>Using this dataset</h2>
+      <h3>Is this real data?</h3>
+      <p>No. Every row is synthetic. The company names only describe the scenario, and the dataset is not affiliated with or endorsed by Apple.</p>
+      <h3>Can I use it in my portfolio, class or video?</h3>
+      <p>Yes, free under the <a href="https://opensource.org/license/mit">MIT licence</a>. Please credit Arjun Gupta (Arjun Analyst) with a link to this page.</p>
+      <h3>How do I cite it?</h3>
+      <p class="citation">Gupta, A. (2026). <cite>Apple India Sales Dataset 2023 (Synthetic)</cite> [Data set]. Kaggle. <a href="https://doi.org/10.34740/kaggle/ds/10285141">doi.org/10.34740/kaggle/ds/10285141</a></p>
+    </section>
+    <section id="related">
+      <h2>Try one of these next</h2>
+      <ul class="dataset-links"><li><a href="/hotel-booking-dataset.html"><strong>Hotel booking dataset for India</strong><span>300,000 rows · Intermediate</span></a></li><li><a href="/boat-sales-dataset.html"><strong>boAt earphones and audio sales dataset</strong><span>975,000 rows · Large</span></a></li><li><a href="/superstore-sales-dataset.html"><strong>Superstore sales dataset with a Power BI dashboard</strong><span>5,901 rows · Beginner</span></a></li></ul>
+      <p><a class="case-link" href="/datasets.html">Compare all ten free datasets</a></p>
+    </section>
+  </article>
+</main>
+<footer class="shell foot">
+  <span><a href="/">Arjun Gupta (Arjun Analyst)</a> · Data Analyst · New Delhi, India · <a href="/sql-case-studies.html">SQL case studies</a> · <a href="/datasets.html">Datasets</a></span>
+  <a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+  <div class="social" role="group" aria-label="Professional profiles">
+    <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/">LinkedIn</a>
+    <a rel="me" href="https://github.com/arjunguptadataanalyst">GitHub</a>
+    <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst">Kaggle</a>
+    <a rel="me" href="https://arjunguptadataanalyst.medium.com/">Medium</a>
+    <a rel="me" href="https://about.me/arjunguptadataanalyst">About.me</a>
+    <a rel="me" href="https://www.youtube.com/@arjun.analyst">YouTube</a>
+    <a rel="me" href="https://www.instagram.com/arjun.analyst/">Instagram</a>
+  </div>
+</footer>
+</body>
+</html>
