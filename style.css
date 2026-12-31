@@ -314,16 +314,23 @@ html:has(#lecture-viewer[open]) { overflow: hidden }
   .utility-email .long-label { display: none }
   .utility-email .short-label { display: inline }
 }
-/* Narrow screens: the twelve profile icons take two rows of six, which keeps each one easy to tap. */
+/* Phones: the profile icons are one row that slides sideways. The faded edge and the half icon show there is more. */
 @media(max-width: 36rem) {
-  :root { --contact-height: calc(4.25rem + 1px) }
-  .contact-inner { height: 100% }
-  .profile-icons { display: grid; grid-template-columns: repeat(6,minmax(0,3.1rem)); flex: 0 1 18.6rem; gap: 0 }
-  .profile-icons a { width: auto; height: 2.1rem }
+  .profile-icons {
+    --fade: .85rem;
+    flex: 1 1 0; min-width: 0; gap: 0; padding-inline: var(--fade); margin-inline-end: calc(var(--fade)*-1);
+    overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+    scroll-snap-type: x proximity; scroll-padding-inline: var(--fade);
+    -webkit-mask-image: linear-gradient(90deg,#0000,#000 var(--fade),#000 calc(100% - 2*var(--fade)),#0000);
+    mask-image: linear-gradient(90deg,#0000,#000 var(--fade),#000 calc(100% - 2*var(--fade)),#0000);
+  }
+  .profile-icons a { flex: 0 0 clamp(2.25rem,100%/5.4,3.4rem); width: auto; scroll-snap-align: start }
+  .profile-icons a:focus-visible { outline-offset: -3px }
 }
-@media(max-width: 32rem) {
-  .utility-email { min-width: 1.75rem }
-  .utility-email .short-label { display: none }
+/* A mouse can't swipe, so a narrow computer window gets a thin scrollbar. */
+@media(max-width: 36rem) and (hover: hover) and (pointer: fine) {
+  .profile-icons { scrollbar-width: thin; scrollbar-color: #667767 #0000 }
+  .profile-icons a { height: 1.9rem }
 }
 @media(min-width: 42rem) {
   .shell { width: min(calc(100% - 5rem),72rem) }
@@ -807,9 +814,9 @@ html:has(#project-viewer[open]) { overflow: hidden }
   .contact-strip { position: static }
   .site-header { top: 0 }
   html { scroll-padding-block-start: 5rem }
-  .hero { padding-block: .8rem 2.2rem; gap: 1.1rem; text-align: center }
+  .hero { padding-block: 1.3rem 2.2rem; gap: 1.1rem; text-align: center }
   .hero > div:first-child { display: flex; flex-direction: column; align-items: center }
-  .hero > .hero-art { order: -1; width: min(66vw,17.5rem,26svh); margin: .3rem auto 0 }
+  .hero > .hero-art { order: -1; width: min(66vw,17.5rem,28svh); margin: .3rem auto 0 }
   .hero .eyebrow { margin-bottom: .6rem; font-size: max(.7rem,min(.8rem,3.15vw)); letter-spacing: .045em; text-wrap: balance }
   .hero h1,#home .hero h1 { font-size: min(15.4vw,4.6rem); line-height: 1 }
   .hero h1 br { display: none }
