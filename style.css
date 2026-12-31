@@ -112,7 +112,7 @@ dd { margin: 0; color: var(--muted) }
 .next-study { justify-content: space-between; border-top: 1px solid var(--line); padding-top: 1rem; color: var(--accent) }
 .next-study a { text-decoration: underline }
 .training-grid { display: grid; gap: 2rem; margin-top: 2rem }
-.training-grid h3,#profiles h3 { font-size: 1.35rem; letter-spacing: -.025em; line-height: 1.25 }
+.training-grid h3 { font-size: 1.35rem; letter-spacing: -.025em; line-height: 1.25 }
 .training-grid strong { display: block; font-size: clamp(3.5rem,6.2vw,5.1rem); font-weight: 500; letter-spacing: -.055em; color: var(--accent); font-variant-numeric: tabular-nums }
 .training-grid p { max-width: 52ch; margin-top: .75rem; color: var(--muted); font-size: 1.07rem }
 .profile-links { margin: 1.5rem 0 2.35rem; gap: .5rem 1.25rem }
@@ -126,7 +126,6 @@ dd { margin: 0; color: var(--muted) }
 @media(min-width: 42rem) {
   .training-grid { grid-template-columns: 1.1fr 1fr; gap: 1.5rem }
   .training-grid>div:first-child { padding-right: 1.25rem }
-  #profiles>div:first-child { padding-right: 1rem }
 }
 .resume h3 { font-size: 1.3rem; letter-spacing: -.015em }
 .section-nav { gap: .4rem .6rem; max-width: 29rem; margin-top: 1.4rem }
@@ -604,10 +603,10 @@ html:has(#project-viewer[open]) { overflow: hidden }
 }
 
 /* Supporting examples stay beside the detail lists on larger screens. */
-:is(#skills,#education,#credentials,#insights) { grid-template-columns: minmax(0,1fr) }
+:is(#skills,#profiles,#education,#credentials,#insights) { grid-template-columns: minmax(0,1fr) }
 :is(#skills,#education,#credentials,#insights) > div:first-child { align-self: start }
-:is(#skills,#education,#credentials,#insights) h2 { font-size: clamp(2.36rem,4.55vw,3.7rem); text-wrap: balance }
-:is(#skills,#education,#credentials,#insights,#work) .eyebrow { font-size: .78rem; letter-spacing: .11em }
+:is(#skills,#profiles,#education,#credentials,#insights) h2 { font-size: clamp(2.36rem,4.55vw,3.7rem); text-wrap: balance }
+:is(#skills,#profiles,#education,#credentials,#insights,#work) .eyebrow { font-size: .78rem; letter-spacing: .11em }
 :is(#skills,#education) dl { margin-top: 0 }
 :is(#skills,#education) dl div { padding-block: 1.05rem }
 :is(#skills,#education) dt { font-size: 1.11rem }
@@ -615,6 +614,7 @@ html:has(#project-viewer[open]) { overflow: hidden }
 :is(#skills,#education) dd a:not(:hover) { color: var(--ink) }
 :is(#skills,#education,#credentials,#insights) .case-link { margin-top: 1.1rem }
 #insights .profile-links { margin: 1rem 0 0; font-size: .95rem }
+#profiles .profile-links { margin: 0 0 .5rem }
 #credentials .n { color: var(--muted); font: 500 .86rem ui-monospace,monospace; margin-left: .35rem }
 .focus-link {
   display: grid; gap: .7rem; border: 1px solid #44563c; background: linear-gradient(115deg,#1b2b1e,#152118);
@@ -634,7 +634,7 @@ html:has(#project-viewer[open]) { overflow: hidden }
 #skills .evidence:last-child i { background: var(--accent) }
 #skills .evidence b { color: var(--ink); font-weight: 600; text-align: right }
 @media (min-width:55rem) {
-  :is(#skills,#education,#credentials,#insights) { grid-template-columns: .93fr 1.07fr; gap: clamp(2rem,5vw,5rem) }
+  :is(#skills,#profiles,#education,#credentials,#insights) { grid-template-columns: .93fr 1.07fr; gap: clamp(2rem,5vw,5rem) }
   :is(#skills,#education,#credentials,#insights) > div:first-child { max-width: 29rem }
   .focus-link { max-width: 27rem }
 }
