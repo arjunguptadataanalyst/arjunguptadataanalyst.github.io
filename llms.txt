@@ -17,7 +17,7 @@
 - [Résumé](https://arjunguptadataanalyst.github.io/resume.html): one-page data analyst résumé
 - [What does a data analyst do? Six examples](https://arjunguptadataanalyst.github.io/data-analyst-work.html)
 - [SQL case studies with solutions](https://arjunguptadataanalyst.github.io/sql-case-studies.html): three SQL Server case studies with questions, queries, results and datasets
-- [Free practice datasets](https://arjunguptadataanalyst.github.io/datasets.html): UPI payments, quick commerce, fashion and supermarket sales data for SQL, Power BI and Excel, with sizes, files and which one to pick
+- [Free data analytics practice datasets](https://arjunguptadataanalyst.github.io/datasets.html): ten free datasets for SQL, Excel, Power BI, Python and data cleaning, sorted from beginner to large, each with a starter question
 - [Teaching & talks](https://arjunguptadataanalyst.github.io/teaching.html): training, guest lectures, CSR programmes and credited student projects
 
 ## Case studies
@@ -35,6 +35,12 @@
 - [Zepto Sales Dataset: Quick Commerce (Synthetic)](https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset): 650,000 synthetic grocery orders, January 2023 to April 2025, in a six-table star schema. Not real Zepto data
 - [Bonkers Corner Sales Dataset + Excel Dashboard](https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard): 75,000 raw simulated rows for data cleaning, plus the cleaned 74,625 orders and the finished Excel workbook
 - [Walmart Sales Dataset for SQL (2,000 Invoices)](https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql): 1,000 rows adapted from the public Supermarket Sales sample and 1,000 synthetic rows. Not real Walmart data
+- [Superstore Sales Dataset + Power BI Dashboard](https://www.kaggle.com/datasets/arjunguptadatanalyst/superstore-sales-power-bi-dashboard-2019-2020): 5,901 order lines from the public Superstore sample, 2019 and 2020, with the editable Power BI dashboard
+- [ITC Hotels Booking Dataset: 300K Rows (Synthetic)](https://www.kaggle.com/datasets/arjunguptadatanalyst/itc-hotels-sales): 300,000 synthetic hotel bookings in 10 Indian cities, April 2021 to March 2022. Not real ITC Hotels data
+- [Apple India Sales Dataset 2023 (Synthetic)](https://www.kaggle.com/datasets/arjunguptadatanalyst/apple-india-sales-analysis-dataset-arjun-gupta): 300,000 synthetic store sales in North India, April to September 2023, with trade-ins and cashback. Not real Apple data
+- [boAt Sales Dataset: 975K Orders (Synthetic)](https://www.kaggle.com/datasets/arjunguptadatanalyst/boat-sales-analytics-dataset-arjun-gupta): 975,000 synthetic orders, January 2023 to December 2024, in five tables that join cleanly. Not real boAt data
+- [Maruti Suzuki Car Sales Dataset (Synthetic)](https://www.kaggle.com/datasets/arjunguptadatanalyst/maruti-suzuki-sales-dataset-arjun-gupta): 800,000 synthetic invoices, April 2020 to March 2025, in three tables with mixed date formats to clean. Not real Maruti Suzuki data
+- [Bittoo Tikki Fast Food Sales Dataset (Simulated)](https://www.kaggle.com/datasets/arjunguptadatanalyst/bittoo-tikki-sales-analytics-dataset-india): 20,000 simulated order lines, April 2023 to March 2024, in six small tables. Not real restaurant data
 
 To cite one of these datasets: Gupta, A. (2026). Dataset title [Data set]. Kaggle. Dataset link. Ready-made citations: https://arjunguptadataanalyst.github.io/datasets.html#cite
 

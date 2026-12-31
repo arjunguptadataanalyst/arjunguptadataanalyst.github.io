@@ -167,5 +167,23 @@
     <image:image>
       <image:loc>https://arjunguptadataanalyst.github.io/supermarket-sales-sql-practice-dataset-cover.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/superstore-sales-power-bi-dataset-cover.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/fast-food-sales-india-simulated-dataset-cover.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/hotel-bookings-synthetic-dataset-cover.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/electronics-store-sales-india-synthetic-dataset-cover.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/audio-wearables-sales-synthetic-dataset-cover.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/car-dealer-sales-india-synthetic-dataset-cover.webp</image:loc>
+    </image:image>
   </url>
 </urlset>
