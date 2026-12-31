@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zepto Sales Dataset: Free CSV for SQL and Power BI</title>
+<meta name="description" content="Free Zepto-style quick commerce dataset with 650,000 synthetic orders in a six-table star schema. Every ID matches, so joins work as soon as you load it.">
+<meta name="author" content="Arjun Gupta">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html">
+<link rel="icon" type="image/png" sizes="192x192" href="/arjun-gupta-data-analyst-favicon.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/arjun-gupta-data-analyst-favicon-96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/arjun-gupta-data-analyst-favicon-48.png">
+<link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/arjun-gupta-data-analyst-apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=23">
+<script defer src="/nav.js?v=2"></script>
+<script defer src="/effects.js?v=3"></script>
+<script defer src="/motion.js?v=11"></script>
+<meta name="theme-color" content="#101811">
+<meta property="og:site_name" content="Arjun Analyst">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zepto Sales Dataset: Free CSV for SQL and Power BI">
+<meta property="og:description" content="Free Zepto-style quick commerce dataset with 650,000 synthetic orders in a six-table star schema. Every ID matches, so joins work as soon as you load it.">
+<meta property="og:url" content="https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html">
+<meta property="og:image" content="https://arjunguptadataanalyst.github.io/quick-commerce-sales-synthetic-dataset-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Illustration of a small grocery store, delivery scooter and stopwatch linked to data tables, titled Quick Commerce Sales, 650,000 synthetic orders.">
+<meta name="twitter:title" content="Zepto Sales Dataset: Free CSV for SQL and Power BI">
+<meta name="twitter:description" content="Free Zepto-style quick commerce dataset with 650,000 synthetic orders in a six-table star schema. Every ID matches, so joins work as soon as you load it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://arjunguptadataanalyst.github.io/quick-commerce-sales-synthetic-dataset-cover.jpg">
+<meta name="twitter:image:alt" content="Illustration of a small grocery store, delivery scooter and stopwatch linked to data tables, titled Quick Commerce Sales, 650,000 synthetic orders.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "@id": "https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html#dataset",
+      "name": "Zepto Sales Dataset: Quick Commerce (Synthetic)",
+      "description": "650,000 synthetic grocery orders from nine Indian cities, January 2023 to April 2025, in a star schema of six tables. Every ID in the orders table has a match, so the relationships work as soon as you load the files.",
+      "url": "https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html",
+      "mainEntityOfPage": "https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html",
+      "sameAs": [
+        "https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset"
+      ],
+      "creator": {
+        "@type": "Person",
+        "@id": "https://arjunguptadataanalyst.github.io/#arjun",
+        "name": "Arjun Gupta",
+        "alternateName": "Arjun Analyst",
+        "url": "https://arjunguptadataanalyst.github.io/"
+      },
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "image": "https://arjunguptadataanalyst.github.io/quick-commerce-sales-synthetic-dataset-cover.jpg",
+      "keywords": [
+        "Zepto dataset",
+        "quick commerce dataset",
+        "grocery sales dataset",
+        "star schema",
+        "Power BI practice",
+        "SQL joins"
+      ],
+      "temporalCoverage": "2023-01-01/2025-04-30",
+      "variableMeasured": [
+        "OrderID",
+        "OrderDateTime",
+        "CustomerID",
+        "ProductID",
+        "StoreID",
+        "PaymentID",
+        "PromotionID",
+        "Quantity",
+        "UnitPrice",
+        "GrossAmount",
+        "DiscountAmount",
+        "NetAmount",
+        "DeliveryMinutes",
+        "OrderStatus"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "All the orders",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Customers",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Products",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Dark stores",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Promotions",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Payment methods",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset"
+        }
+      ],
+      "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "@id": "https://arjunguptadataanalyst.github.io/datasets.html#catalog",
+        "name": "Free datasets for data analytics practice",
+        "url": "https://arjunguptadataanalyst.github.io/datasets.html"
+      },
+      "creditText": "Gupta, A. (2026). Zepto Sales Dataset: Quick Commerce (Synthetic) [Data set]. Kaggle. https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset",
+      "spatialCoverage": "India",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Arjun Analyst",
+          "item": "https://arjunguptadataanalyst.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free datasets",
+          "item": "https://arjunguptadataanalyst.github.io/datasets.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Zepto sales",
+          "item": "https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body id="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="contact-strip">
+  <div class="shell contact-inner">
+    <a class="utility-email" href="mailto:arjunguptain@outlook.com" aria-label="Email Arjun at arjunguptain@outlook.com">
+      <svg aria-hidden="true" focusable="false" width="17" height="17"><use href="/header-icons.svg#mail"></use></svg>
+      <span class="long-label">arjunguptain@outlook.com</span><span class="short-label">Email</span>
+    </a>
+    <div class="profile-icons" role="group" aria-label="Professional profiles">
+      <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#linkedin"></use></svg></a>
+      <a rel="me" href="https://github.com/arjunguptadataanalyst" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#github"></use></svg></a>
+      <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst" aria-label="Kaggle" title="Kaggle"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#kaggle"></use></svg></a>
+      <a rel="me" href="https://arjunguptadataanalyst.medium.com/" aria-label="Medium" title="Medium"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#medium"></use></svg></a>
+      <a rel="me" href="https://about.me/arjunguptadataanalyst" aria-label="About.me" title="About.me"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#about-me"></use></svg></a>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="shell nav-inner">
+    <a class="brand" href="/">Arjun Analyst</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-links">
+      Menu
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path class="menu-open" d="M2 6h16M2 10h16M2 14h16"/><path class="menu-close" d="m4 4 12 12M16 4 4 16"/></svg>
+    </button>
+    <nav class="main-nav" id="primary-links" aria-label="Main navigation">
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="/#experience">Experience</a>
+      <a href="/teaching.html">Teaching</a>
+      <a href="/datasets.html">Free datasets</a>
+      <a href="/#profiles">Profiles</a>
+      <a href="/#contact">Contact</a>
+      <a class="resume-link" href="/resume.html">Résumé</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1" class="shell detail dataset-page">
+  <nav aria-label="Breadcrumb"><a class="case-link" href="/">Arjun Analyst</a><span aria-hidden="true">/</span><a class="case-link" href="/datasets.html">Free datasets</a><span aria-hidden="true">/</span><span aria-current="page">Zepto sales</span></nav>
+  <article>
+    <header>
+      <p class="eyebrow">By <a rel="author" href="/#about">Arjun Gupta</a> · <time datetime="2026-12-31">31 December 2026</time></p>
+      <h1>Zepto sales dataset for SQL and Power BI</h1>
+      <p class="intro">650,000 synthetic grocery orders from nine Indian cities, January 2023 to April 2025, in a star schema of six tables. Every ID in the orders table has a match, so the relationships work as soon as you load the files.</p>
+      <div class="download-actions"><a class="button primary" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset">Download all 650,000 orders on Kaggle</a></div>
+      <p class="download-note">The full dataset is free. Kaggle may ask you to sign in first.</p>
+    </header>
+    <img class="dataset-cover" src="/quick-commerce-sales-synthetic-dataset-cover.webp" srcset="/quick-commerce-sales-synthetic-dataset-cover-600.webp 600w, /quick-commerce-sales-synthetic-dataset-cover.webp 1200w" sizes="(min-width: 58rem) 54rem, calc(100vw - 2.5rem)" width="1200" height="675" fetchpriority="high" alt="Illustration of a small grocery store, delivery scooter and stopwatch linked to data tables, titled Quick Commerce Sales, 650,000 synthetic orders.">
+    <section id="facts">
+      <h2>What is in this dataset?</h2>
+      <div class="table-wrap"><table class="data-table dictionary"><caption>Quick facts</caption><tbody><tr><th scope="row">Orders</th><td>650,000 rows, 14 columns</td></tr><tr><th scope="row">Period</th><td>1 January 2023 to 30 April 2025</td></tr><tr><th scope="row">Delivered orders</th><td>604,506 (93.0%), worth ₹121.69 crore</td></tr><tr><th scope="row">Delivery time</th><td>8 to 34 minutes, 21 on average</td></tr><tr><th scope="row">Cities</th><td>Bangalore, Chennai, Delhi, Gurgaon, Hyderabad, Kolkata, Mumbai, Noida and Pune</td></tr><tr><th scope="row">Tables</th><td>6 (1 fact table, 5 supporting tables)</td></tr><tr><th scope="row">Data type</th><td>Synthetic, generated with AI tools</td></tr></tbody></table></div>
+    </section>
+    <section id="files">
+      <h2>Files in this dataset</h2>
+      <div class="table-wrap"><table class="data-table file-table on-kaggle"><caption>All on the same Kaggle page.</caption><thead><tr><th scope="col">File</th><th scope="col">Rows</th><th scope="col">Join to the main table on</th></tr></thead><tbody><tr><td><strong>zepto-sales-orders.csv</strong><span>All the orders</span></td><td>650,000<span class="unit"> rows</span></td><td>Fact table</td></tr><tr><td><strong>zepto-customers.csv</strong><span>Customers</span></td><td>25,000<span class="unit"> rows</span></td><td>CustomerID</td></tr><tr><td><strong>zepto-products.csv</strong><span>Products</span></td><td>2,200<span class="unit"> rows</span></td><td>ProductID</td></tr><tr><td><strong>zepto-stores.csv</strong><span>Dark stores</span></td><td>180<span class="unit"> rows</span></td><td>StoreID</td></tr><tr><td><strong>zepto-promotions.csv</strong><span>Promotions</span></td><td>120<span class="unit"> rows</span></td><td>PromotionID</td></tr><tr><td><strong>zepto-payment-methods.csv</strong><span>Payment methods</span></td><td>5<span class="unit"> rows</span></td><td>PaymentID</td></tr></tbody></table></div>
+
+      <h3>First five rows</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="First five rows, scrolls sideways"><table class="data-table preview-table"><caption>8 of 14 columns</caption><thead><tr><th scope="col">OrderID</th><th scope="col">OrderDateTime</th><th scope="col">Quantity</th><th scope="col">UnitPrice</th><th scope="col">DiscountAmount</th><th scope="col">NetAmount</th><th scope="col">DeliveryMinutes</th><th scope="col">OrderStatus</th></tr></thead><tbody><tr><td>ORDVNR1ANUN3T</td><td>2023-07-21 04:37:00</td><td>2</td><td>897.58</td><td>289.69</td><td>1505.47</td><td>25</td><td>Delivered</td></tr><tr><td>ORD86D1R7PLT2</td><td>2024-11-08 04:39:00</td><td>1</td><td>900.18</td><td>62.62</td><td>837.56</td><td>8</td><td>Cancelled</td></tr><tr><td>ORDSOO3N4NJV3</td><td>2024-06-17 10:24:00</td><td>5</td><td>376.6</td><td>242.14</td><td>1640.86</td><td>25</td><td>Delivered</td></tr><tr><td>ORDDMGIJAI3D8</td><td>2024-09-16 12:04:00</td><td>4</td><td>451.23</td><td>72.25</td><td>1732.67</td><td>18</td><td>Returned</td></tr><tr><td>ORDFHZ7M9M684</td><td>2023-09-15 23:27:00</td><td>5</td><td>1414.18</td><td>1443.76</td><td>5627.14</td><td>10</td><td>Delivered</td></tr></tbody></table></div>
+    </section>
+    <section id="try">
+      <h2>Which grocery category earns the most?</h2>
+      <p>Load the orders file as Orders and the products file as Products, then keep delivered orders only.</p>
+      <pre><code>SELECT p.Category,
+       COUNT(*) AS Orders,
+       ROUND(SUM(o.NetAmount), 2) AS Net_Sales
+FROM Orders AS o
+JOIN Products AS p ON p.ProductID = o.ProductID
+WHERE o.OrderStatus = 'Delivered'
+GROUP BY p.Category
+ORDER BY Net_Sales DESC;</code></pre>
+      <div class="table-wrap"><table class="data-table"><caption>All eight categories, delivered orders, in rupees</caption><thead><tr><th scope="col">Category</th><th scope="col">Orders</th><th scope="col">Net sales</th></tr></thead><tbody><tr><th scope="row">Beverages</th><td>78,099</td><td>160,509,938.60</td></tr><tr><th scope="row">Fruits</th><td>82,939</td><td>159,858,817.08</td></tr><tr><th scope="row">Personal Care</th><td>77,763</td><td>158,424,032.67</td></tr><tr><th scope="row">Snacks</th><td>73,243</td><td>155,346,990.70</td></tr><tr><th scope="row">Vegetables</th><td>79,507</td><td>153,502,718.46</td></tr><tr><th scope="row">Cleaning</th><td>76,095</td><td>149,038,286.82</td></tr><tr><th scope="row">Frozen</th><td>68,791</td><td>143,481,178.34</td></tr><tr><th scope="row">Dairy</th><td>68,069</td><td>136,751,939.19</td></tr></tbody></table></div>
+      <p><strong>Answer.</strong> Beverages lead on net sales with ₹160.5 million, although fruits have the most orders. The gap between first and third is only about 1.3%, so check a second measure before you call beverages the clear winner.</p>
+      <p><a href="https://www.kaggle.com/code/arjunguptadatanalyst/zepto-sales-analysis-star-schema-and-joins">See the six tables joined in a Python notebook</a>.</p>
+    </section>
+    <section id="watch">
+      <h2>What to check before you analyse it</h2>
+      <ul class="notes"><li>Cancelled and returned orders still carry a net amount. Filter <code>OrderStatus</code> to Delivered when you report revenue.</li><li><code>PromotionID</code> is blank in 5,444 orders, which means no promotion was recorded.</li><li>Product names are placeholders such as Commodi Item. Use category, brand and price instead.</li><li>About 72% of orders are dated before the customer signed up, so cohort and retention analysis will not mean anything here.</li></ul>
+    </section>
+    <section id="questions">
+      <h2>Practice questions</h2>
+      <ol><li>Which categories and brands earn the most from delivered orders?</li><li>How do sales change by month, weekday and hour?</li><li>Which dark stores deliver slowest or cancel most often?</li><li>How much discount does each promotion type give per ₹100 of gross sales?</li><li>Do Premium customers order more often, or only spend more per order?</li></ol>
+    </section>
+    <section id="columns">
+      <h2>Column descriptions</h2>
+      <div class="table-wrap"><table class="data-table dictionary"><caption>All 14 columns</caption><thead><tr><th scope="col">Column</th><th scope="col">What it holds</th></tr></thead><tbody><tr><th scope="row"><code>OrderID</code></th><td>Unique order ID</td></tr><tr><th scope="row"><code>OrderDateTime</code></th><td>Date and time of the order, YYYY-MM-DD HH:MM:SS</td></tr><tr><th scope="row"><code>CustomerID</code></th><td>Joins to zepto-customers</td></tr><tr><th scope="row"><code>ProductID</code></th><td>Joins to zepto-products</td></tr><tr><th scope="row"><code>StoreID</code></th><td>Joins to zepto-stores</td></tr><tr><th scope="row"><code>PaymentID</code></th><td>Joins to zepto-payment-methods</td></tr><tr><th scope="row"><code>PromotionID</code></th><td>Joins to zepto-promotions. Blank in 5,444 orders</td></tr><tr><th scope="row"><code>Quantity</code></th><td>Units ordered, 1 to 5</td></tr><tr><th scope="row"><code>UnitPrice</code></th><td>Price per unit in rupees. Same as the product MRP</td></tr><tr><th scope="row"><code>GrossAmount</code></th><td>Quantity × UnitPrice, in rupees</td></tr><tr><th scope="row"><code>DiscountAmount</code></th><td>Discount in rupees</td></tr><tr><th scope="row"><code>NetAmount</code></th><td>GrossAmount minus DiscountAmount, in rupees</td></tr><tr><th scope="row"><code>DeliveryMinutes</code></th><td>Delivery time in minutes, 8 to 34</td></tr><tr><th scope="row"><code>OrderStatus</code></th><td>Delivered, Cancelled or Returned</td></tr></tbody></table></div>
+    </section>
+    <section id="use" class="faq">
+      <h2>Using this dataset</h2>
+      <h3>Is this real data?</h3>
+      <p>No. Every row is synthetic, including the customer names. The company and brand names only describe the scenario, and the dataset is not affiliated with or endorsed by Zepto or any brand in it.</p>
+      <h3>Can I use it in my portfolio, class or video?</h3>
+      <p>Yes, free under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 licence</a>. Credit Arjun Gupta (Arjun Analyst) with a link to this page.</p>
+      <h3>How do I cite it?</h3>
+      <p class="citation">Gupta, A. (2026). <cite>Zepto Sales Dataset: Quick Commerce (Synthetic)</cite> [Data set]. Kaggle. <a href="https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset">kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset</a></p>
+    </section>
+    <section id="related">
+      <h2>Try one of these next</h2>
+      <ul class="dataset-links"><li><a href="/boat-sales-dataset.html"><strong>boAt earphones and audio sales dataset</strong><span>975,000 rows · Large</span></a></li><li><a href="/fast-food-sales-dataset.html"><strong>Fast food sales dataset for a first data model</strong><span>20,000 rows · Beginner</span></a></li><li><a href="/paytm-upi-transactions-dataset.html"><strong>Paytm UPI transactions dataset</strong><span>800,000 rows · Large</span></a></li></ul>
+      <p><a class="case-link" href="/datasets.html">Compare all ten free datasets</a></p>
+    </section>
+  </article>
+</main>
+<footer class="shell foot">
+  <span><a href="/">Arjun Gupta (Arjun Analyst)</a> · Data Analyst · New Delhi, India · <a href="/sql-case-studies.html">SQL case studies</a> · <a href="/datasets.html">Datasets</a></span>
+  <a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+  <div class="social" role="group" aria-label="Professional profiles">
+    <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/">LinkedIn</a>
+    <a rel="me" href="https://github.com/arjunguptadataanalyst">GitHub</a>
+    <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst">Kaggle</a>
+    <a rel="me" href="https://arjunguptadataanalyst.medium.com/">Medium</a>
+    <a rel="me" href="https://about.me/arjunguptadataanalyst">About.me</a>
+    <a rel="me" href="https://www.youtube.com/@arjun.analyst">YouTube</a>
+    <a rel="me" href="https://www.instagram.com/arjun.analyst/">Instagram</a>
+  </div>
+</footer>
+</body>
+</html>

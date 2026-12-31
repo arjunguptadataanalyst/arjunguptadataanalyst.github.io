@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/arjun-gupta-data-analyst-favicon-48.png">
 <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/arjun-gupta-data-analyst-apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v=22">
+<link rel="stylesheet" href="/style.css?v=23">
 <script defer src="/nav.js?v=2"></script>
 <script defer src="/effects.js?v=3"></script>
 <script defer src="/motion.js?v=11"></script>
@@ -78,60 +78,44 @@
       },
       "dataset": [
         {
-          "@id": "https://arjunguptadataanalyst.github.io/datasets.html#walmart-supermarket-sales"
+          "@id": "https://arjunguptadataanalyst.github.io/walmart-sales-dataset.html#dataset"
         },
         {
-          "@id": "https://arjunguptadataanalyst.github.io/datasets.html#superstore-sales"
+          "@id": "https://arjunguptadataanalyst.github.io/superstore-sales-dataset.html#dataset"
         },
         {
-          "@id": "https://arjunguptadataanalyst.github.io/datasets.html#fast-food-sales"
+          "@id": "https://arjunguptadataanalyst.github.io/fast-food-sales-dataset.html#dataset"
         },
         {
-          "@id": "https://arjunguptadataanalyst.github.io/datasets.html#bonkers-corner-sales"
+          "@id": "https://arjunguptadataanalyst.github.io/bonkers-corner-sales-dataset.html#dataset"
         },
         {
-          "@id": "https://arjunguptadataanalyst.github.io/datasets.html#hotel-bookings"
+          "@id": "https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html#dataset"
         },
         {
-          "@id": "https://arjunguptadataanalyst.github.io/datasets.html#electronics-store-sales"
+          "@id": "https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html#dataset"
         },
         {
-          "@id": "https://arjunguptadataanalyst.github.io/datasets.html#zepto-orders"
+          "@id": "https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html#dataset"
         },
         {
-          "@id": "https://arjunguptadataanalyst.github.io/datasets.html#audio-wearables-sales"
+          "@id": "https://arjunguptadataanalyst.github.io/boat-sales-dataset.html#dataset"
         },
         {
-          "@id": "https://arjunguptadataanalyst.github.io/datasets.html#car-dealer-sales"
+          "@id": "https://arjunguptadataanalyst.github.io/car-sales-dataset.html#dataset"
         },
         {
-          "@id": "https://arjunguptadataanalyst.github.io/datasets.html#paytm-payments"
+          "@id": "https://arjunguptadataanalyst.github.io/paytm-upi-transactions-dataset.html#dataset"
         }
       ]
     },
     {
       "@type": "Dataset",
-      "@id": "https://arjunguptadataanalyst.github.io/datasets.html#walmart-supermarket-sales",
+      "@id": "https://arjunguptadataanalyst.github.io/walmart-sales-dataset.html#dataset",
       "name": "Walmart Sales Dataset for SQL (2,000 Invoices)",
-      "creditText": "Gupta, A. (2026). Walmart Sales Dataset for SQL (2,000 Invoices) [Data set]. Kaggle. https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql",
-      "citation": [
-        {
-          "@type": "Article",
-          "name": "SQL case study: Walmart sales rankings in SQL Server",
-          "url": "https://arjunguptadataanalyst.github.io/walmart-sql.html"
-        },
-        {
-          "@type": "Article",
-          "name": "SQL Case Study With Solution: Retail Sales Ranking With DENSE_RANK in SQL Server",
-          "url": "https://arjunguptadataanalyst.medium.com/sql-case-study-with-solution-retail-sales-ranking-with-dense-rank-in-sql-server-65c4010e7ad3"
-        }
-      ],
-      "description": "A practice dataset of 2,000 supermarket invoices from January to March 2019. The first 1,000 rows are adapted from the public Supermarket Sales sample and the rest are synthetic. Walmart is the scenario name only and the file contains no Walmart data.",
-      "url": "https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql",
-      "sameAs": [
-        "https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql",
-        "https://github.com/arjunguptadataanalyst/walmart-sales-sql"
-      ],
+      "description": "2,000 supermarket invoices from January to March 2019 in one CSV file, with 31 practice questions and a SQL Server answer script. It is the best place to start if you are writing your first GROUP BY.",
+      "url": "https://arjunguptadataanalyst.github.io/walmart-sales-dataset.html",
+      "sameAs": "https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql",
       "creator": {
         "@type": "Person",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
@@ -140,21 +124,15 @@
         "url": "https://arjunguptadataanalyst.github.io/"
       },
       "isAccessibleForFree": true,
-      "keywords": [
-        "supermarket sales",
-        "SQL practice",
-        "Walmart sales",
-        "window functions",
-        "retail analytics"
-      ],
+      "image": "https://arjunguptadataanalyst.github.io/supermarket-sales-sql-practice-dataset-cover.jpg",
       "temporalCoverage": "2019-01-01/2019-03-30",
-      "image": "https://arjunguptadataanalyst.github.io/supermarket-sales-sql-practice-dataset-cover.webp",
-      "variableMeasured": [
-        "Quantity",
-        "Invoice total",
-        "Product line",
-        "Branch",
-        "Rating"
+      "spatialCoverage": "Myanmar",
+      "keywords": [
+        "Walmart sales dataset",
+        "supermarket sales dataset",
+        "SQL practice dataset",
+        "sales data CSV",
+        "GROUP BY practice"
       ],
       "distribution": [
         {
@@ -162,53 +140,15 @@
           "encodingFormat": "text/csv",
           "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql"
         }
-      ],
-      "isBasedOn": {
-        "@type": "Dataset",
-        "name": "Supermarket Sales (public sample)",
-        "description": "Public sample of 1,000 supermarket invoices from three cities in Myanmar, shared widely on Kaggle.",
-        "url": "https://www.kaggle.com/datasets/faresashraf1001/supermarket-sales"
-      }
+      ]
     },
     {
       "@type": "Dataset",
-      "@id": "https://arjunguptadataanalyst.github.io/datasets.html#superstore-sales",
+      "@id": "https://arjunguptadataanalyst.github.io/superstore-sales-dataset.html#dataset",
       "name": "Superstore Sales Dataset + Power BI Dashboard",
-      "creditText": "Gupta, A. (2026). Superstore Sales Dataset + Power BI Dashboard [Data set]. Kaggle. https://www.kaggle.com/datasets/arjunguptadatanalyst/superstore-sales-power-bi-dashboard-2019-2020",
-      "citation": [
-        {
-          "@type": "Article",
-          "name": "Power BI case study: Superstore sales dashboard",
-          "url": "https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html"
-        },
-        {
-          "@type": "Article",
-          "name": "Power BI Case Study With Solution: Superstore Sales vs Profit Margin",
-          "url": "https://arjunguptadataanalyst.medium.com/power-bi-case-study-with-solution-superstore-sales-vs-profit-margin-2f1149f62aa4"
-        }
-      ],
-      "description": "The public Superstore sample for 2019 and 2020 with 5,901 order lines in 3,003 orders, plus the editable Power BI dashboard built on it and a DAX query to check the totals. Order keys are replaced and there are no customer names.",
-      "keywords": [
-        "Superstore dataset",
-        "Power BI dashboard",
-        "retail sales",
-        "sales and profit",
-        "Excel practice"
-      ],
-      "temporalCoverage": "2019-01-01/2020-12-31",
-      "spatialCoverage": "United States",
-      "variableMeasured": [
-        "Sales",
-        "Profit",
-        "Quantity",
-        "Category",
-        "Region"
-      ],
-      "url": "https://www.kaggle.com/datasets/arjunguptadatanalyst/superstore-sales-power-bi-dashboard-2019-2020",
-      "sameAs": [
-        "https://www.kaggle.com/datasets/arjunguptadatanalyst/superstore-sales-power-bi-dashboard-2019-2020",
-        "https://github.com/arjunguptadataanalyst/superstore-power-bi"
-      ],
+      "description": "5,901 order lines from 2019 and 2020 in one CSV file, plus the Power BI project I built on it. Build your own report first, then open mine and compare the totals.",
+      "url": "https://arjunguptadataanalyst.github.io/superstore-sales-dataset.html",
+      "sameAs": "https://www.kaggle.com/datasets/arjunguptadatanalyst/superstore-sales-power-bi-dashboard-2019-2020",
       "creator": {
         "@type": "Person",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
@@ -217,7 +157,16 @@
         "url": "https://arjunguptadataanalyst.github.io/"
       },
       "isAccessibleForFree": true,
-      "image": "https://arjunguptadataanalyst.github.io/superstore-sales-power-bi-dataset-cover.webp",
+      "image": "https://arjunguptadataanalyst.github.io/superstore-sales-power-bi-dataset-cover.jpg",
+      "temporalCoverage": "2019-01-01/2020-12-31",
+      "spatialCoverage": "United States",
+      "keywords": [
+        "Superstore dataset",
+        "Superstore sales CSV",
+        "Power BI dashboard",
+        "Tableau practice",
+        "retail sales dataset"
+      ],
       "distribution": [
         {
           "@type": "DataDownload",
@@ -228,33 +177,11 @@
     },
     {
       "@type": "Dataset",
-      "@id": "https://arjunguptadataanalyst.github.io/datasets.html#fast-food-sales",
+      "@id": "https://arjunguptadataanalyst.github.io/fast-food-sales-dataset.html#dataset",
       "name": "Bittoo Tikki Fast Food Sales Dataset (Simulated)",
-      "identifier": "https://doi.org/10.34740/kaggle/dsv/16223780",
-      "creditText": "Gupta, A. (2026). Bittoo Tikki Fast Food Sales Dataset (Simulated) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/16223780",
-      "description": "A simulated Indian street food sales dataset with 20,000 order lines from 1 April 2023 to 30 March 2024 and linked tables for products, customers, stores, dates and payments. Contains no real restaurant data.",
-      "keywords": [
-        "fast food sales",
-        "restaurant dataset",
-        "star schema",
-        "data cleaning",
-        "Power BI",
-        "SQL practice",
-        "India"
-      ],
-      "temporalCoverage": "2023-04-01/2024-03-30",
-      "spatialCoverage": "Delhi NCR, India",
-      "variableMeasured": [
-        "Net sale",
-        "Quantity",
-        "Unit price",
-        "Menu category",
-        "Payment type"
-      ],
-      "url": "https://www.kaggle.com/datasets/arjunguptadatanalyst/bittoo-tikki-sales-analytics-dataset-india",
-      "sameAs": [
-        "https://www.kaggle.com/datasets/arjunguptadatanalyst/bittoo-tikki-sales-analytics-dataset-india"
-      ],
+      "description": "20,000 simulated order lines from 20 Bittoo Tikki outlets in Delhi NCR, April 2023 to March 2024, in six small linked tables. The files total 1.16 MB, so they open quickly in any tool.",
+      "url": "https://arjunguptadataanalyst.github.io/fast-food-sales-dataset.html",
+      "sameAs": "https://www.kaggle.com/datasets/arjunguptadatanalyst/bittoo-tikki-sales-analytics-dataset-india",
       "creator": {
         "@type": "Person",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
@@ -263,7 +190,16 @@
         "url": "https://arjunguptadataanalyst.github.io/"
       },
       "isAccessibleForFree": true,
-      "image": "https://arjunguptadataanalyst.github.io/fast-food-sales-india-simulated-dataset-cover.webp",
+      "image": "https://arjunguptadataanalyst.github.io/fast-food-sales-india-simulated-dataset-cover.jpg",
+      "temporalCoverage": "2023-04-01/2024-03-30",
+      "spatialCoverage": "Delhi NCR, India",
+      "keywords": [
+        "fast food sales dataset",
+        "restaurant sales dataset India",
+        "star schema practice",
+        "Power BI beginner dataset",
+        "sales data CSV"
+      ],
       "distribution": [
         {
           "@type": "DataDownload",
@@ -271,31 +207,16 @@
           "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/bittoo-tikki-sales-analytics-dataset-india"
         }
       ],
-      "license": "https://opensource.org/license/mit"
+      "license": "https://opensource.org/license/mit",
+      "identifier": "https://doi.org/10.34740/kaggle/dsv/16223780"
     },
     {
       "@type": "Dataset",
-      "@id": "https://arjunguptadataanalyst.github.io/datasets.html#bonkers-corner-sales",
+      "@id": "https://arjunguptadataanalyst.github.io/bonkers-corner-sales-dataset.html#dataset",
       "name": "Bonkers Corner Sales Dataset + Excel Dashboard",
-      "creditText": "Gupta, A. (2026). Bonkers Corner Sales Dataset + Excel Dashboard [Data set]. Kaggle. https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard",
-      "citation": [
-        {
-          "@type": "Article",
-          "name": "Excel case study: Bonkers Corner sales dashboard",
-          "url": "https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html"
-        },
-        {
-          "@type": "Article",
-          "name": "Excel Case Study With Solution: Did the Black Friday Sale Pay Off?",
-          "url": "https://arjunguptadataanalyst.medium.com/excel-case-study-with-solution-did-the-black-friday-sale-pay-off-ef739c5f83a7"
-        }
-      ],
-      "description": "Simulated Indian streetwear orders from January 2024 to December 2025 in two stages: a raw file of 75,000 rows with duplicates, gaps and untidy text, and the cleaned 74,625-order file with the finished Excel sales dashboard. Contains no real Bonkers Corner data.",
-      "url": "https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard",
-      "sameAs": [
-        "https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard",
-        "https://github.com/arjunguptadataanalyst/bonkers-corner-excel"
-      ],
+      "description": "75,000 simulated Bonkers Corner fashion orders with duplicate rows, missing values and untidy text, the way sales data often arrives. Clean it yourself, then check your totals against the finished Excel dashboard.",
+      "url": "https://arjunguptadataanalyst.github.io/bonkers-corner-sales-dataset.html",
+      "sameAs": "https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard",
       "creator": {
         "@type": "Person",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
@@ -304,32 +225,21 @@
         "url": "https://arjunguptadataanalyst.github.io/"
       },
       "isAccessibleForFree": true,
+      "image": "https://arjunguptadataanalyst.github.io/fashion-sales-raw-data-excel-dashboard-dataset-cover.jpg",
+      "temporalCoverage": "2024-01/2025-12",
+      "spatialCoverage": "India",
       "keywords": [
-        "data cleaning",
+        "messy dataset",
+        "data cleaning practice",
+        "dirty data CSV",
+        "fashion sales dataset",
         "Excel dashboard",
-        "fashion sales",
-        "simulated data",
-        "retail analytics",
-        "India"
-      ],
-      "temporalCoverage": "2024-01-01/2025-12-31",
-      "image": "https://arjunguptadataanalyst.github.io/fashion-sales-raw-data-excel-dashboard-dataset-cover.webp",
-      "variableMeasured": [
-        "Net sales",
-        "Profit",
-        "Profit margin",
-        "Discount",
-        "Campaign"
+        "duplicate rows"
       ],
       "distribution": [
         {
           "@type": "DataDownload",
           "encodingFormat": "text/csv",
-          "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard"
-        },
-        {
-          "@type": "DataDownload",
-          "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
           "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard"
         }
       ],
@@ -337,45 +247,11 @@
     },
     {
       "@type": "Dataset",
-      "@id": "https://arjunguptadataanalyst.github.io/datasets.html#hotel-bookings",
+      "@id": "https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html#dataset",
       "name": "ITC Hotels Booking Dataset: 300K Rows (Synthetic)",
-      "identifier": "https://doi.org/10.34740/kaggle/ds/10122357",
-      "creditText": "Gupta, A. (2026). ITC Hotels Booking Dataset: 300K Rows (Synthetic) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/10122357",
-      "citation": [
-        {
-          "@type": "Article",
-          "name": "Python case study: ITC Hotels booking channels",
-          "url": "https://arjunguptadataanalyst.github.io/itc-hotels-python.html"
-        },
-        {
-          "@type": "Article",
-          "name": "Python Case Study With Solution: Which Hotel Booking Channel Earns More?",
-          "url": "https://arjunguptadataanalyst.medium.com/python-case-study-with-solution-which-hotel-booking-channel-earns-more-2e4720071081"
-        }
-      ],
-      "description": "A synthetic hotel booking dataset with 300,000 rows and 28 columns, covering 15 hotels in 10 Indian cities with check-ins from 1 April 2021 to 31 March 2022, six booking channels, discounts, GST and ratings. Contains no real ITC Hotels data.",
-      "keywords": [
-        "hotel bookings",
-        "hospitality analytics",
-        "synthetic data",
-        "Python practice",
-        "booking channels",
-        "revenue analysis",
-        "India"
-      ],
-      "temporalCoverage": "2021-04-01/2022-03-31",
-      "spatialCoverage": "India",
-      "variableMeasured": [
-        "Net revenue",
-        "Discount",
-        "Nights stayed",
-        "Booking channel",
-        "Customer rating"
-      ],
-      "url": "https://www.kaggle.com/datasets/arjunguptadatanalyst/itc-hotels-sales",
-      "sameAs": [
-        "https://www.kaggle.com/datasets/arjunguptadatanalyst/itc-hotels-sales"
-      ],
+      "description": "300,000 synthetic ITC Hotels bookings at 15 hotels in 10 Indian cities, with check-ins from April 2021 to March 2022. It has booking channels, discounts, GST, ratings and one classic trap: the dates are stored as Excel serial numbers.",
+      "url": "https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html",
+      "sameAs": "https://www.kaggle.com/datasets/arjunguptadatanalyst/itc-hotels-sales",
       "creator": {
         "@type": "Person",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
@@ -384,7 +260,16 @@
         "url": "https://arjunguptadataanalyst.github.io/"
       },
       "isAccessibleForFree": true,
-      "image": "https://arjunguptadataanalyst.github.io/hotel-bookings-synthetic-dataset-cover.webp",
+      "image": "https://arjunguptadataanalyst.github.io/hotel-bookings-synthetic-dataset-cover.jpg",
+      "temporalCoverage": "2021-04-01/2022-03-31",
+      "spatialCoverage": "India",
+      "keywords": [
+        "hotel booking dataset",
+        "hotel dataset India",
+        "hospitality dataset",
+        "Python practice dataset",
+        "Excel serial dates"
+      ],
       "distribution": [
         {
           "@type": "DataDownload",
@@ -392,37 +277,16 @@
           "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/itc-hotels-sales"
         }
       ],
-      "license": "https://opensource.org/license/mit"
+      "license": "https://opensource.org/license/mit",
+      "identifier": "https://doi.org/10.34740/kaggle/ds/10122357"
     },
     {
       "@type": "Dataset",
-      "@id": "https://arjunguptadataanalyst.github.io/datasets.html#electronics-store-sales",
+      "@id": "https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html#dataset",
       "name": "Apple India Sales Dataset 2023 (Synthetic)",
-      "identifier": "https://doi.org/10.34740/kaggle/ds/10285141",
-      "creditText": "Gupta, A. (2026). Apple India Sales Dataset 2023 (Synthetic) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/10285141",
-      "description": "A synthetic Apple-style retail dataset with 300,000 transactions in 50 city areas across North India from 1 April to 30 September 2023, with trade-ins, bank cashback and accessory revenue. Contains no real Apple data.",
-      "keywords": [
-        "electronics sales",
-        "retail sales",
-        "synthetic data",
-        "Excel practice",
-        "pivot tables",
-        "store performance",
-        "India"
-      ],
-      "temporalCoverage": "2023-04-01/2023-09-30",
-      "spatialCoverage": "North India",
-      "variableMeasured": [
-        "Net revenue",
-        "MRP",
-        "Trade-in credit",
-        "Bank cashback",
-        "Accessory revenue"
-      ],
-      "url": "https://www.kaggle.com/datasets/arjunguptadatanalyst/apple-india-sales-analysis-dataset-arjun-gupta",
-      "sameAs": [
-        "https://www.kaggle.com/datasets/arjunguptadatanalyst/apple-india-sales-analysis-dataset-arjun-gupta"
-      ],
+      "description": "300,000 synthetic store sales of eight Apple products across North India, April to September 2023, with trade-ins, bank cashback and accessories. It is one table with no joins, so it suits pivot tables and trend charts.",
+      "url": "https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html",
+      "sameAs": "https://www.kaggle.com/datasets/arjunguptadatanalyst/apple-india-sales-analysis-dataset-arjun-gupta",
       "creator": {
         "@type": "Person",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
@@ -431,7 +295,16 @@
         "url": "https://arjunguptadataanalyst.github.io/"
       },
       "isAccessibleForFree": true,
-      "image": "https://arjunguptadataanalyst.github.io/electronics-store-sales-india-synthetic-dataset-cover.webp",
+      "image": "https://arjunguptadataanalyst.github.io/electronics-store-sales-india-synthetic-dataset-cover.jpg",
+      "temporalCoverage": "2023-04-01/2023-09-30",
+      "spatialCoverage": "North India",
+      "keywords": [
+        "Apple sales dataset",
+        "iPhone sales dataset India",
+        "Excel practice dataset",
+        "retail sales data CSV",
+        "pivot table practice"
+      ],
       "distribution": [
         {
           "@type": "DataDownload",
@@ -439,18 +312,16 @@
           "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/apple-india-sales-analysis-dataset-arjun-gupta"
         }
       ],
-      "license": "https://opensource.org/license/mit"
+      "license": "https://opensource.org/license/mit",
+      "identifier": "https://doi.org/10.34740/kaggle/ds/10285141"
     },
     {
       "@type": "Dataset",
-      "@id": "https://arjunguptadataanalyst.github.io/datasets.html#zepto-orders",
+      "@id": "https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html#dataset",
       "name": "Zepto Sales Dataset: Quick Commerce (Synthetic)",
-      "creditText": "Gupta, A. (2026). Zepto Sales Dataset: Quick Commerce (Synthetic) [Data set]. Kaggle. https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset",
-      "description": "A synthetic Zepto-style quick-commerce dataset with 650,000 grocery orders from January 2023 to April 2025 in a six-table star schema covering customers, products, stores, promotions and payment methods. Contains no real Zepto data.",
-      "url": "https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset",
-      "sameAs": [
-        "https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset"
-      ],
+      "description": "650,000 synthetic grocery orders from nine Indian cities, January 2023 to April 2025, in a star schema of six tables. Every ID in the orders table has a match, so the relationships work as soon as you load the files.",
+      "url": "https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html",
+      "sameAs": "https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset",
       "creator": {
         "@type": "Person",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
@@ -459,23 +330,16 @@
         "url": "https://arjunguptadataanalyst.github.io/"
       },
       "isAccessibleForFree": true,
-      "keywords": [
-        "quick commerce",
-        "grocery sales",
-        "synthetic data",
-        "SQL joins",
-        "Power BI",
-        "star schema",
-        "India"
-      ],
+      "image": "https://arjunguptadataanalyst.github.io/quick-commerce-sales-synthetic-dataset-cover.jpg",
       "temporalCoverage": "2023-01-01/2025-04-30",
-      "image": "https://arjunguptadataanalyst.github.io/quick-commerce-sales-synthetic-dataset-cover.webp",
-      "variableMeasured": [
-        "Net amount",
-        "Discount",
-        "Quantity",
-        "Delivery minutes",
-        "Order status"
+      "spatialCoverage": "India",
+      "keywords": [
+        "Zepto dataset",
+        "quick commerce dataset",
+        "grocery sales dataset",
+        "star schema",
+        "Power BI practice",
+        "SQL joins"
       ],
       "distribution": [
         {
@@ -488,34 +352,11 @@
     },
     {
       "@type": "Dataset",
-      "@id": "https://arjunguptadataanalyst.github.io/datasets.html#audio-wearables-sales",
+      "@id": "https://arjunguptadataanalyst.github.io/boat-sales-dataset.html#dataset",
       "name": "boAt Sales Dataset: 975K Orders (Synthetic)",
-      "identifier": "https://doi.org/10.34740/kaggle/dsv/16220405",
-      "creditText": "Gupta, A. (2026). boAt Sales Dataset: 975K Orders (Synthetic) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/16220405",
-      "description": "A synthetic boAt-style e-commerce dataset with 975,000 orders from January 2023 to December 2024 and linked tables for customers, products, sales channels and delivery partners. Contains no real boAt data.",
-      "keywords": [
-        "e-commerce sales",
-        "returns analysis",
-        "profit analysis",
-        "synthetic data",
-        "SQL joins",
-        "Power BI",
-        "India"
-      ],
-      "temporalCoverage": "2023-01-01/2024-12-31",
-      "spatialCoverage": "India",
-      "variableMeasured": [
-        "Net sales",
-        "Profit",
-        "Discount",
-        "Order status",
-        "Return reason",
-        "Delivery days"
-      ],
-      "url": "https://www.kaggle.com/datasets/arjunguptadatanalyst/boat-sales-analytics-dataset-arjun-gupta",
-      "sameAs": [
-        "https://www.kaggle.com/datasets/arjunguptadatanalyst/boat-sales-analytics-dataset-arjun-gupta"
-      ],
+      "description": "975,000 synthetic e-commerce orders for earphones, speakers and smart watches in India from January 2023 to December 2024, with cost, GST, shipping, profit and return reasons. All four supporting tables join without gaps.",
+      "url": "https://arjunguptadataanalyst.github.io/boat-sales-dataset.html",
+      "sameAs": "https://www.kaggle.com/datasets/arjunguptadatanalyst/boat-sales-analytics-dataset-arjun-gupta",
       "creator": {
         "@type": "Person",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
@@ -524,7 +365,16 @@
         "url": "https://arjunguptadataanalyst.github.io/"
       },
       "isAccessibleForFree": true,
-      "image": "https://arjunguptadataanalyst.github.io/audio-wearables-sales-synthetic-dataset-cover.webp",
+      "image": "https://arjunguptadataanalyst.github.io/audio-wearables-sales-synthetic-dataset-cover.jpg",
+      "temporalCoverage": "2023-01-01/2024-12-31",
+      "spatialCoverage": "India",
+      "keywords": [
+        "boAt dataset",
+        "e-commerce sales dataset India",
+        "returns analysis",
+        "profit analysis dataset",
+        "SQL joins practice"
+      ],
       "distribution": [
         {
           "@type": "DataDownload",
@@ -532,37 +382,16 @@
           "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/boat-sales-analytics-dataset-arjun-gupta"
         }
       ],
-      "license": "https://opensource.org/license/mit"
+      "license": "https://opensource.org/license/mit",
+      "identifier": "https://doi.org/10.34740/kaggle/dsv/16220405"
     },
     {
       "@type": "Dataset",
-      "@id": "https://arjunguptadataanalyst.github.io/datasets.html#car-dealer-sales",
+      "@id": "https://arjunguptadataanalyst.github.io/car-sales-dataset.html#dataset",
       "name": "Maruti Suzuki Car Sales Dataset (Synthetic)",
-      "identifier": "https://doi.org/10.34740/kaggle/dsv/16157131",
-      "creditText": "Gupta, A. (2026). Maruti Suzuki Car Sales Dataset (Synthetic) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/dsv/16157131",
-      "description": "A synthetic Maruti Suzuki-style car sales dataset with 800,000 invoices from April 2020 to March 2025 and linked product and dealer tables, left uncleaned with mixed date formats and prices stored as text. Contains no real Maruti Suzuki data.",
-      "keywords": [
-        "car sales",
-        "automotive dataset",
-        "data cleaning",
-        "date formats",
-        "synthetic data",
-        "SQL practice",
-        "India"
-      ],
-      "temporalCoverage": "2020-04-01/2025-03-31",
-      "spatialCoverage": "India",
-      "variableMeasured": [
-        "Units sold",
-        "On-road price",
-        "Discount applied",
-        "Fuel type",
-        "Booking to delivery days"
-      ],
-      "url": "https://www.kaggle.com/datasets/arjunguptadatanalyst/maruti-suzuki-sales-dataset-arjun-gupta",
-      "sameAs": [
-        "https://www.kaggle.com/datasets/arjunguptadatanalyst/maruti-suzuki-sales-dataset-arjun-gupta"
-      ],
+      "description": "800,000 synthetic Maruti Suzuki invoices from 16 dealers, April 2020 to March 2025, left uncleaned on purpose. The sale dates are the hard part, and the invoice number lets you check your repair.",
+      "url": "https://arjunguptadataanalyst.github.io/car-sales-dataset.html",
+      "sameAs": "https://www.kaggle.com/datasets/arjunguptadatanalyst/maruti-suzuki-sales-dataset-arjun-gupta",
       "creator": {
         "@type": "Person",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
@@ -571,7 +400,16 @@
         "url": "https://arjunguptadataanalyst.github.io/"
       },
       "isAccessibleForFree": true,
-      "image": "https://arjunguptadataanalyst.github.io/car-dealer-sales-india-synthetic-dataset-cover.webp",
+      "image": "https://arjunguptadataanalyst.github.io/car-dealer-sales-india-synthetic-dataset-cover.jpg",
+      "temporalCoverage": "2020-04-01/2025-03-31",
+      "spatialCoverage": "India",
+      "keywords": [
+        "car sales dataset",
+        "Maruti Suzuki dataset",
+        "automotive dataset India",
+        "date cleaning practice",
+        "dealer sales data"
+      ],
       "distribution": [
         {
           "@type": "DataDownload",
@@ -579,18 +417,16 @@
           "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/maruti-suzuki-sales-dataset-arjun-gupta"
         }
       ],
-      "license": "https://opensource.org/license/mit"
+      "license": "https://opensource.org/license/mit",
+      "identifier": "https://doi.org/10.34740/kaggle/dsv/16157131"
     },
     {
       "@type": "Dataset",
-      "@id": "https://arjunguptadataanalyst.github.io/datasets.html#paytm-payments",
+      "@id": "https://arjunguptadataanalyst.github.io/paytm-upi-transactions-dataset.html#dataset",
       "name": "Paytm UPI Transactions Dataset (Synthetic)",
-      "creditText": "Gupta, A. (2026). Paytm UPI Transactions Dataset (Synthetic) [Data set]. Kaggle. https://www.kaggle.com/datasets/arjunguptadatanalyst/paytm-upi-transactions-dataset",
-      "description": "A synthetic Paytm-style payments dataset with 800,000 transactions from 1 April 2024 to 1 April 2026 and six supporting tables for customers, merchants, devices, banks, locations and payment methods. Contains no real Paytm data.",
-      "url": "https://www.kaggle.com/datasets/arjunguptadatanalyst/paytm-upi-transactions-dataset",
-      "sameAs": [
-        "https://www.kaggle.com/datasets/arjunguptadatanalyst/paytm-upi-transactions-dataset"
-      ],
+      "description": "800,000 synthetic UPI, card and wallet payments in India from April 2024 to April 2026, with tables for customers, merchants, devices, banks and locations. Three of those tables do not join as supplied, and finding out why is the exercise.",
+      "url": "https://arjunguptadataanalyst.github.io/paytm-upi-transactions-dataset.html",
+      "sameAs": "https://www.kaggle.com/datasets/arjunguptadatanalyst/paytm-upi-transactions-dataset",
       "creator": {
         "@type": "Person",
         "@id": "https://arjunguptadataanalyst.github.io/#arjun",
@@ -599,23 +435,16 @@
         "url": "https://arjunguptadataanalyst.github.io/"
       },
       "isAccessibleForFree": true,
-      "keywords": [
-        "UPI transactions",
-        "digital payments",
-        "synthetic data",
-        "SQL practice",
-        "Power BI",
-        "data cleaning",
-        "India"
-      ],
+      "image": "https://arjunguptadataanalyst.github.io/upi-wallet-payments-synthetic-dataset-cover.jpg",
       "temporalCoverage": "2024-04-01/2026-04-01",
-      "image": "https://arjunguptadataanalyst.github.io/upi-wallet-payments-synthetic-dataset-cover.webp",
-      "variableMeasured": [
-        "Transaction amount",
-        "Transaction status",
-        "Failure reason",
-        "Payment method",
-        "Fees and settlement"
+      "spatialCoverage": "India",
+      "keywords": [
+        "UPI transactions dataset",
+        "Paytm dataset",
+        "digital payments India",
+        "fintech dataset",
+        "data cleaning",
+        "SQL joins"
       ],
       "distribution": [
         {
@@ -631,6 +460,14 @@
       "@id": "https://arjunguptadataanalyst.github.io/datasets.html#faq",
       "url": "https://arjunguptadataanalyst.github.io/datasets.html#faq",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where can I find Indian datasets for data analysis practice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eight datasets on this page are set in India: UPI payments, quick commerce, fashion, fast food, hotels, electronics, e-commerce and car sales. They are synthetic and free. For official statistics, use data.gov.in or the National Data and Analytics Platform."
+          }
+        },
         {
           "@type": "Question",
           "name": "Where can I find free datasets to practise data analytics?",
@@ -765,6 +602,7 @@
         <a href="#beginner">Beginner</a>
         <a href="#intermediate">Intermediate</a>
         <a href="#advanced">Large</a>
+        <a href="#indian-datasets">Indian datasets</a>
         <a href="#download">How to download</a>
         <a href="#cite">Cite</a>
         <a href="#faq">FAQ</a>
@@ -772,8 +610,8 @@
     </header>
     <section id="compare">
       <h2>Which dataset should you use?</h2>
-      <div class="table-wrap" id="more-datasets"><table class="data-table dataset-table"><caption>Ten practice datasets, from easiest to hardest</caption><thead><tr><th scope="col">Dataset</th><th scope="col">Best for</th><th scope="col">Rows</th><th scope="col">Tables</th></tr></thead><tbody><tr><th scope="row"><a href="#walmart-supermarket-sales">Walmart supermarket sales</a></th><td>First SQL queries</td><td>2,000</td><td>1</td></tr><tr><th scope="row"><a href="#superstore-sales">Superstore sales</a></th><td>Power BI dashboards</td><td>5,901</td><td>1</td></tr><tr><th scope="row"><a href="#fast-food-sales">Bittoo Tikki fast food</a></th><td>First data model</td><td>20,000</td><td>6</td></tr><tr><th scope="row"><a href="#bonkers-corner-sales">Bonkers Corner fashion</a></th><td>Excel and data cleaning</td><td>75,000</td><td>1</td></tr><tr><th scope="row"><a href="#hotel-bookings">ITC Hotels bookings</a></th><td>Python and dates</td><td>300,000</td><td>1</td></tr><tr><th scope="row"><a href="#electronics-store-sales">Apple India store sales</a></th><td>Pivot tables and trends</td><td>300,000</td><td>1</td></tr><tr><th scope="row"><a href="#zepto-orders">Zepto quick commerce</a></th><td>SQL joins, star schema</td><td>650,000</td><td>6</td></tr><tr><th scope="row"><a href="#audio-wearables-sales">boAt audio and wearables</a></th><td>Profit and returns</td><td>975,000</td><td>5</td></tr><tr><th scope="row"><a href="#car-dealer-sales">Maruti Suzuki car sales</a></th><td>Fixing dates and prices</td><td>800,000</td><td>3</td></tr><tr><th scope="row"><a href="#paytm-payments">Paytm UPI payments</a></th><td>Fixing broken joins</td><td>800,000</td><td>7</td></tr></tbody></table></div>
-      <p>The company names describe the scenario only. None of this is real company data, and I list the known limits of each dataset on its Kaggle page.</p>
+      <div class="table-wrap" id="more-datasets"><table class="data-table dataset-table"><caption>Ten practice datasets, from easiest to hardest</caption><thead><tr><th scope="col">Dataset</th><th scope="col">Best for</th><th scope="col">Rows</th><th scope="col">Tables</th></tr></thead><tbody><tr><th scope="row"><a href="/walmart-sales-dataset.html">Walmart supermarket sales</a></th><td>First SQL queries</td><td>2,000</td><td>1</td></tr><tr><th scope="row"><a href="/superstore-sales-dataset.html">Superstore sales</a></th><td>Power BI dashboards</td><td>5,901</td><td>1</td></tr><tr><th scope="row"><a href="/fast-food-sales-dataset.html">Bittoo Tikki fast food</a></th><td>First data model</td><td>20,000</td><td>6</td></tr><tr><th scope="row"><a href="/bonkers-corner-sales-dataset.html">Bonkers Corner fashion</a></th><td>Excel and data cleaning</td><td>75,000</td><td>1</td></tr><tr><th scope="row"><a href="/hotel-booking-dataset.html">ITC Hotels bookings</a></th><td>Python and dates</td><td>300,000</td><td>1</td></tr><tr><th scope="row"><a href="/apple-india-sales-dataset.html">Apple India store sales</a></th><td>Pivot tables and trends</td><td>300,000</td><td>1</td></tr><tr><th scope="row"><a href="/zepto-sales-dataset.html">Zepto quick commerce</a></th><td>SQL joins, star schema</td><td>650,000</td><td>6</td></tr><tr><th scope="row"><a href="/boat-sales-dataset.html">boAt audio and wearables</a></th><td>Profit and returns</td><td>975,000</td><td>5</td></tr><tr><th scope="row"><a href="/car-sales-dataset.html">Maruti Suzuki car sales</a></th><td>Fixing dates and prices</td><td>800,000</td><td>3</td></tr><tr><th scope="row"><a href="/paytm-upi-transactions-dataset.html">Paytm UPI payments</a></th><td>Fixing broken joins</td><td>800,000</td><td>7</td></tr></tbody></table></div>
+      <p>The company names describe the scenario only. None of this is real company data, and I list the known limits of each dataset on its own page.</p>
     </section>
     <section id="beginner">
       <h2>Beginner datasets for Excel and first SQL queries</h2>
@@ -781,29 +619,29 @@
       <article class="dataset-entry" id="walmart-supermarket-sales">
         <img src="/supermarket-sales-sql-practice-dataset-cover.webp" srcset="/supermarket-sales-sql-practice-dataset-cover-600.webp 600w, /supermarket-sales-sql-practice-dataset-cover.webp 1200w" sizes="(min-width: 48rem) 20rem, calc(100vw - 2.5rem)" width="1200" height="675" loading="lazy" decoding="async" alt="Illustration of a supermarket trolley, receipt and bar chart linked to a data table, titled Supermarket Sales, 2,000 invoices for SQL practice.">
         <div>
-          <h3>Walmart supermarket sales: 2,000 invoices for SQL practice</h3>
+          <h3><a href="/walmart-sales-dataset.html">Walmart supermarket sales: 2,000 invoices for SQL practice</a></h3>
           <p>A single table of invoices from January to March 2019. The first 1,000 rows are adapted from the public Supermarket Sales sample, with changed quantities, and the other 1,000 are synthetic.</p>
           <p><strong>Try this first.</strong> Rank the six product lines by units and then by sales value. The leader changes, and my <a href="/walmart-sql.html">SQL case study</a> explains why.</p>
-          <p><a class="case-link" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql">Download the supermarket sales dataset on Kaggle</a></p>
+          <p><a class="case-link" href="/walmart-sales-dataset.html">See the columns, a worked query and the download</a></p>
           <p><a href="https://www.kaggle.com/code/arjunguptadatanalyst/walmart-sales-sql-28-questions-solved">See 28 SQL questions solved in a notebook</a>.</p>
         </div>
       </article>
       <article class="dataset-entry" id="superstore-sales">
         <img src="/superstore-sales-power-bi-dataset-cover.webp" srcset="/superstore-sales-power-bi-dataset-cover-600.webp 600w, /superstore-sales-power-bi-dataset-cover.webp 1200w" sizes="(min-width: 48rem) 20rem, calc(100vw - 2.5rem)" width="1200" height="675" loading="lazy" decoding="async" alt="Illustration of a desk, office chair, printer and boxes linked to a data table and dashboard, titled Superstore Sales, Data and Power BI dashboard.">
         <div>
-          <h3>Superstore sales: 5,901 order lines with a Power BI dashboard</h3>
+          <h3><a href="/superstore-sales-dataset.html">Superstore sales: 5,901 order lines with a Power BI dashboard</a></h3>
           <p>The public Superstore sample for 2019 and 2020, with the editable Power BI project I built on it. Build your own version from the CSV first, then open mine and compare the totals.</p>
           <p><strong>Try this first.</strong> Which category sells the most, and which one earns the most profit? They are different. My <a href="/retail-sales-power-bi.html">Power BI case study</a> has the answer.</p>
-          <p><a class="case-link" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/superstore-sales-power-bi-dashboard-2019-2020">Download the Superstore data and dashboard on Kaggle</a></p>
+          <p><a class="case-link" href="/superstore-sales-dataset.html">See the columns, a worked query and the download</a></p>
         </div>
       </article>
       <article class="dataset-entry" id="fast-food-sales">
         <img src="/fast-food-sales-india-simulated-dataset-cover.webp" srcset="/fast-food-sales-india-simulated-dataset-cover-600.webp 600w, /fast-food-sales-india-simulated-dataset-cover.webp 1200w" sizes="(min-width: 48rem) 20rem, calc(100vw - 2.5rem)" width="1200" height="675" loading="lazy" decoding="async" alt="Illustration of a street food stall, aloo tikki, burger and card machine linked to a data table and chart, titled Fast Food Sales, 6 linked tables, simulated data.">
         <div>
-          <h3>Bittoo Tikki fast food sales: six small linked tables</h3>
+          <h3><a href="/fast-food-sales-dataset.html">Bittoo Tikki fast food sales: six small linked tables</a></h3>
           <p>Simulated orders from 20 outlets in Delhi NCR between April 2023 and March 2024, with tables for products, customers, stores, dates and payments. At 1.16 MB in total, it is an easy first star schema.</p>
           <p><strong>Try this first.</strong> Which menu category earns the most? Before you add anything up, decide what to do with the 419 rows marked as duplicates.</p>
-          <p><a class="case-link" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/bittoo-tikki-sales-analytics-dataset-india">Download the fast food sales dataset on Kaggle</a></p>
+          <p><a class="case-link" href="/fast-food-sales-dataset.html">See the columns, a worked query and the download</a></p>
         </div>
       </article>
     </section>
@@ -813,29 +651,29 @@
       <article class="dataset-entry" id="bonkers-corner-sales">
         <img src="/fashion-sales-raw-data-excel-dashboard-dataset-cover.webp" srcset="/fashion-sales-raw-data-excel-dashboard-dataset-cover-600.webp 600w, /fashion-sales-raw-data-excel-dashboard-dataset-cover.webp 1200w" sizes="(min-width: 48rem) 20rem, calc(100vw - 2.5rem)" width="1200" height="675" loading="lazy" decoding="async" alt="Illustration of a clothing rack with an untidy spreadsheet turning into a sales dashboard, titled Fashion Sales: Raw to Dashboard, 75,000 simulated order rows.">
         <div>
-          <h3>Bonkers Corner fashion sales: raw data and finished Excel dashboard</h3>
+          <h3><a href="/bonkers-corner-sales-dataset.html">Bonkers Corner fashion sales: raw data and finished Excel dashboard</a></h3>
           <p>The raw file has 75,000 rows with 375 duplicates, missing values and untidy text, the way data often arrives. The same download includes the cleaned 74,625 orders, my KPI formulas and the Excel workbook I built from them.</p>
           <p><strong>Try this first.</strong> Clean the raw file yourself, then check your answer: net sales should come to ₹149,991,476.65. My <a href="/bonkers-corner-excel.html">Excel case study</a> shows what the finished data says about Black Friday margins.</p>
-          <p><a class="case-link" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard">Download the raw data and Excel dashboard on Kaggle</a></p>
+          <p><a class="case-link" href="/bonkers-corner-sales-dataset.html">See the columns, a worked query and the download</a></p>
           <p><a href="https://www.kaggle.com/code/arjunguptadatanalyst/bonkers-corner-clean-raw-sales-data-in-python">See the raw file cleaned in a Python notebook</a>.</p>
         </div>
       </article>
       <article class="dataset-entry" id="hotel-bookings">
         <img src="/hotel-bookings-synthetic-dataset-cover.webp" srcset="/hotel-bookings-synthetic-dataset-cover-600.webp 600w, /hotel-bookings-synthetic-dataset-cover.webp 1200w" sizes="(min-width: 48rem) 20rem, calc(100vw - 2.5rem)" width="1200" height="675" loading="lazy" decoding="async" alt="Illustration of a hotel, reception bell, suitcase and calendar linked to a data table and chart, titled Hotel Bookings, 300,000 synthetic records.">
         <div>
-          <h3>ITC Hotels bookings: 300,000 synthetic records</h3>
+          <h3><a href="/hotel-booking-dataset.html">ITC Hotels bookings: 300,000 synthetic records</a></h3>
           <p>Bookings at 15 hotels in 10 Indian cities, with check-ins from April 2021 to March 2022, six booking channels, discounts, GST and ratings. The check-in and check-out dates are stored as Excel serial numbers, so convert them first.</p>
           <p><strong>Try this first.</strong> Which booking channel earns the most per booking? The answer changes when you count only checked-out stays, as my <a href="/itc-hotels-python.html">Python case study</a> shows.</p>
-          <p><a class="case-link" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/itc-hotels-sales">Download the hotel bookings dataset on Kaggle</a></p>
+          <p><a class="case-link" href="/hotel-booking-dataset.html">See the columns, a worked query and the download</a></p>
         </div>
       </article>
       <article class="dataset-entry" id="electronics-store-sales">
         <img src="/electronics-store-sales-india-synthetic-dataset-cover.webp" srcset="/electronics-store-sales-india-synthetic-dataset-cover-600.webp 600w, /electronics-store-sales-india-synthetic-dataset-cover.webp 1200w" sizes="(min-width: 48rem) 20rem, calc(100vw - 2.5rem)" width="1200" height="675" loading="lazy" decoding="async" alt="Illustration of an electronics shop, phone, laptop and card machine linked to a data table and chart, titled Electronics Store Sales, 300,000 synthetic sales.">
         <div>
-          <h3>Apple India store sales: 300,000 synthetic transactions</h3>
+          <h3><a href="/apple-india-sales-dataset.html">Apple India store sales: 300,000 synthetic transactions</a></h3>
           <p>Sales of eight products in 50 city areas across North India from April to September 2023, with trade-ins, bank cashback and accessories. Net revenue comes to ₹24,383,399,400, so you can check your import before you start.</p>
           <p><strong>Try this first.</strong> How much revenue do trade-ins and cashback take away from each product? About one sale in four includes a trade-in.</p>
-          <p><a class="case-link" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/apple-india-sales-analysis-dataset-arjun-gupta">Download the store sales dataset on Kaggle</a></p>
+          <p><a class="case-link" href="/apple-india-sales-dataset.html">See the columns, a worked query and the download</a></p>
         </div>
       </article>
     </section>
@@ -845,50 +683,56 @@
       <article class="dataset-entry" id="zepto-orders">
         <img src="/quick-commerce-sales-synthetic-dataset-cover.webp" srcset="/quick-commerce-sales-synthetic-dataset-cover-600.webp 600w, /quick-commerce-sales-synthetic-dataset-cover.webp 1200w" sizes="(min-width: 48rem) 20rem, calc(100vw - 2.5rem)" width="1200" height="675" loading="lazy" decoding="async" alt="Illustration of a small grocery store, delivery scooter and stopwatch linked to data tables, titled Quick Commerce Sales, 650,000 synthetic orders.">
         <div>
-          <h3>Zepto quick commerce: 650,000 synthetic orders</h3>
+          <h3><a href="/zepto-sales-dataset.html">Zepto quick commerce: 650,000 synthetic orders</a></h3>
           <p>Grocery orders from January 2023 to April 2025 across nine Indian cities, with separate tables for customers, products, stores, promotions and payment methods. Every ID in the orders table has a match, so the relationships work as soon as you load it.</p>
           <p><strong>Try this first.</strong> Compare net sales by category for delivered orders only, then see how far the total moves when you leave cancelled and returned orders in.</p>
-          <p><a class="case-link" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset">Download the quick commerce dataset on Kaggle</a></p>
+          <p><a class="case-link" href="/zepto-sales-dataset.html">See the columns, a worked query and the download</a></p>
           <p><a href="https://www.kaggle.com/code/arjunguptadatanalyst/zepto-sales-analysis-star-schema-and-joins">See the star schema joined in a Python notebook</a>.</p>
         </div>
       </article>
       <article class="dataset-entry" id="audio-wearables-sales">
         <img src="/audio-wearables-sales-synthetic-dataset-cover.webp" srcset="/audio-wearables-sales-synthetic-dataset-cover-600.webp 600w, /audio-wearables-sales-synthetic-dataset-cover.webp 1200w" sizes="(min-width: 48rem) 20rem, calc(100vw - 2.5rem)" width="1200" height="675" loading="lazy" decoding="async" alt="Illustration of headphones, earbuds, a speaker and a smartwatch linked to a data table and chart, titled Audio and Wearables Sales, 5 linked tables, synthetic data.">
         <div>
-          <h3>boAt audio and wearables: 975,000 synthetic orders</h3>
+          <h3><a href="/boat-sales-dataset.html">boAt audio and wearables: 975,000 synthetic orders</a></h3>
           <p>Two years of orders from January 2023 to December 2024 across seven sales channels, with cost, GST, shipping, profit, return reasons and festival flags. All four supporting tables join to the orders without gaps.</p>
           <p><strong>Try this first.</strong> Which product category earns the most profit from delivered orders? Then find out which one is returned most often, and why.</p>
-          <p><a class="case-link" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/boat-sales-analytics-dataset-arjun-gupta">Download the audio and wearables dataset on Kaggle</a></p>
+          <p><a class="case-link" href="/boat-sales-dataset.html">See the columns, a worked query and the download</a></p>
         </div>
       </article>
       <article class="dataset-entry" id="car-dealer-sales">
         <img src="/car-dealer-sales-india-synthetic-dataset-cover.webp" srcset="/car-dealer-sales-india-synthetic-dataset-cover-600.webp 600w, /car-dealer-sales-india-synthetic-dataset-cover.webp 1200w" sizes="(min-width: 48rem) 20rem, calc(100vw - 2.5rem)" width="1200" height="675" loading="lazy" decoding="async" alt="Illustration of a car showroom, road and car key linked to a data table and chart, titled Car Dealer Sales, 3 linked tables, synthetic data.">
         <div>
-          <h3>Maruti Suzuki car sales: 800,000 synthetic invoices</h3>
+          <h3><a href="/car-sales-dataset.html">Maruti Suzuki car sales: 800,000 synthetic invoices</a></h3>
           <p>Five financial years of sales from 16 dealers, April 2020 to March 2025, left uncleaned on purpose. Dates come in two formats, 19,821 prices are stored as text and some product IDs are missing.</p>
           <p><strong>Try this first.</strong> Repair the sale dates. The invoice number holds the correct date, so you can check almost every row, then compare model sales by financial year.</p>
-          <p><a class="case-link" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/maruti-suzuki-sales-dataset-arjun-gupta">Download the car sales dataset on Kaggle</a></p>
+          <p><a class="case-link" href="/car-sales-dataset.html">See the columns, a worked query and the download</a></p>
         </div>
       </article>
       <article class="dataset-entry" id="paytm-payments">
         <img src="/upi-wallet-payments-synthetic-dataset-cover.webp" srcset="/upi-wallet-payments-synthetic-dataset-cover-600.webp 600w, /upi-wallet-payments-synthetic-dataset-cover.webp 1200w" sizes="(min-width: 48rem) 20rem, calc(100vw - 2.5rem)" width="1200" height="675" loading="lazy" decoding="async" alt="Illustration of a phone, QR stand and speaker linked to small data tables, titled UPI and Wallet Payments, 800,000 synthetic transactions.">
         <div>
-          <h3>Paytm UPI transactions: 800,000 synthetic payments</h3>
+          <h3><a href="/paytm-upi-transactions-dataset.html">Paytm UPI transactions: 800,000 synthetic payments</a></h3>
           <p>This is raw data, left uncleaned for practice. The transactions table joins to locations, banks and payment methods. The customer, merchant and device tables use a different ID format, so none of their IDs match until you deal with it. Payments run from April 2024 to April 2026, and 85.69% of them succeed.</p>
           <p><strong>Try this first.</strong> Which failure reason costs the most value, and does it change by bank? Clean the mixed upper and lower case in the status column before you count anything.</p>
-          <p><a class="case-link" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/paytm-upi-transactions-dataset">Download the UPI transactions dataset on Kaggle</a></p>
+          <p><a class="case-link" href="/paytm-upi-transactions-dataset.html">See the columns, a worked query and the download</a></p>
           <p><a href="https://www.kaggle.com/code/arjunguptadatanalyst/paytm-upi-data-cleaning-and-broken-joins">See the join check in a Python notebook</a>.</p>
         </div>
       </article>
     </section>
+    <section id="indian-datasets">
+      <h2>Indian datasets by industry</h2>
+      <p>Eight of the ten datasets are set in India, with rupee amounts and Indian cities, products or dealers. All eight are synthetic, so you can publish your project without exposing anyone’s data.</p>
+      <div class="table-wrap"><table class="data-table dictionary"><caption>Indian datasets for data analysis practice</caption><thead><tr><th scope="col">Industry</th><th scope="col">Dataset</th></tr></thead><tbody><tr><th scope="row">Digital payments</th><td><a href="/paytm-upi-transactions-dataset.html">Paytm UPI transactions dataset</a>: 800,000 UPI, card and wallet payments</td></tr><tr><th scope="row">Quick commerce</th><td><a href="/zepto-sales-dataset.html">Zepto sales dataset for SQL and Power BI</a>: 650,000 grocery orders in nine cities</td></tr><tr><th scope="row">Fashion retail</th><td><a href="/bonkers-corner-sales-dataset.html">Messy sales dataset for data cleaning practice</a>: 75,000 raw orders to clean</td></tr><tr><th scope="row">Food service</th><td><a href="/fast-food-sales-dataset.html">Fast food sales dataset for a first data model</a>: 20,000 order lines from Delhi NCR outlets</td></tr><tr><th scope="row">Hotels</th><td><a href="/hotel-booking-dataset.html">Hotel booking dataset for India</a>: 300,000 bookings in 10 cities</td></tr><tr><th scope="row">Electronics retail</th><td><a href="/apple-india-sales-dataset.html">Apple India sales dataset for Excel practice</a>: 300,000 store sales in North India</td></tr><tr><th scope="row">E-commerce</th><td><a href="/boat-sales-dataset.html">boAt earphones and audio sales dataset</a>: 975,000 orders with returns and profit</td></tr><tr><th scope="row">Cars</th><td><a href="/car-sales-dataset.html">Car sales dataset for India</a>: 800,000 invoices from 16 dealers</td></tr></tbody></table></div>
+      <p>For official Indian figures such as population, prices or crop output, use <a href="https://www.data.gov.in/">data.gov.in</a> or the <a href="https://ndap.niti.gov.in/">National Data and Analytics Platform</a> instead.</p>
+    </section>
     <section id="download">
       <h2>How to download a dataset</h2>
       <ol>
-        <li>Open the Kaggle link for the dataset you want and select <strong>Download</strong>. Kaggle may ask you to sign in, and an account is free.</li>
+        <li>Open the page for the dataset you want and select the green <strong>Download</strong> button. It takes you to the full dataset on Kaggle, which may ask you to sign in. An account is free.</li>
         <li>Read the notes on that page. They explain what is in each file, how the tables join and what to watch for.</li>
-        <li>Load the CSV files into Excel, SQL, Power BI or Python and start with the first question.</li>
+        <li>Load the CSV files into Excel, SQL, Power BI or Python and run the first query. The answer is on the page, so you can check yours.</li>
       </ol>
-      <p>Three of them are also on GitHub, where you don’t need an account: <a href="https://github.com/arjunguptadataanalyst/walmart-sales-sql">Walmart invoices with SQL answers</a>, <a href="https://github.com/arjunguptadataanalyst/bonkers-corner-excel">the Bonkers Corner Excel workbook</a> and <a href="https://github.com/arjunguptadataanalyst/superstore-power-bi">Superstore with the Power BI file</a>. To see datasets like these answered step by step, read my <a href="/sql-case-studies.html">SQL case studies with solutions</a>.</p>
+      <p>All ten are also on <a href="https://www.kaggle.com/arjunguptadatanalyst/datasets">my Kaggle profile</a>. To see datasets like these answered step by step, read my <a href="/sql-case-studies.html">SQL case studies with solutions</a>.</p>
     </section>
     <section id="cite">
       <h2>How to cite these datasets</h2>
@@ -908,6 +752,8 @@
     </section>
     <section id="faq">
       <h2>Practice dataset questions</h2>
+      <h3>Where can I find Indian datasets for data analysis practice?</h3>
+      <p>Eight datasets on this page are set in India: UPI payments, quick commerce, fashion, fast food, hotels, electronics, e-commerce and car sales. They are synthetic and free. For official statistics, use data.gov.in or the National Data and Analytics Platform.</p>
       <h3>Where can I find free datasets to practise data analytics?</h3>
       <p>This page has ten free datasets, from 2,000 to 975,000 rows, with a question to start on for each one. For a wider choice, try <a href="https://www.kaggle.com/datasets">Kaggle</a>, the <a href="https://mavenanalytics.io/data-playground">Maven Analytics Data Playground</a> and <a href="https://www.data.gov.in/">data.gov.in</a>, the Indian government data portal.</p>
       <h3>Which practice dataset should a beginner start with?</h3>

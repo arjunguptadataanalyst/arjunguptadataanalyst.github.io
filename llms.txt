@@ -29,6 +29,21 @@
 - [ITC Hotels booking channels in Python](https://arjunguptadataanalyst.github.io/itc-hotels-python.html): across 300,000 synthetic bookings the hotel website led on average booking value by ₹96.26, but for checked-out stays MakeMyTrip led by ₹284.43
 - [Bonkers Corner Excel sales dashboard](https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html): across 74,625 simulated transactions, profit per ₹100 of sales fell from ₹47.03 on regular sales to ₹31.04 on Black Friday
 
+## Free dataset pages
+
+Each page has column descriptions, example rows, a worked query with its answer, practice questions and a link to the full free dataset on Kaggle.
+
+- [Paytm UPI transactions dataset](https://arjunguptadataanalyst.github.io/paytm-upi-transactions-dataset.html): 800,000 synthetic UPI, card and wallet payments in India from April 2024 to April 2026, with tables for customers, merchants, devices, banks and locations. Three of those tables do not join as supplied, and finding out why is the exercise.
+- [Zepto sales dataset for SQL and Power BI](https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html): 650,000 synthetic grocery orders from nine Indian cities, January 2023 to April 2025, in a star schema of six tables. Every ID in the orders table has a match, so the relationships work as soon as you load the files.
+- [Messy sales dataset for data cleaning practice](https://arjunguptadataanalyst.github.io/bonkers-corner-sales-dataset.html): 75,000 simulated Bonkers Corner fashion orders with duplicate rows, missing values and untidy text, the way sales data often arrives. Clean it yourself, then check your totals against the finished Excel dashboard.
+- [Walmart sales dataset for SQL practice](https://arjunguptadataanalyst.github.io/walmart-sales-dataset.html): 2,000 supermarket invoices from January to March 2019 in one CSV file, with 31 practice questions and a SQL Server answer script. It is the best place to start if you are writing your first GROUP BY.
+- [Superstore sales dataset with a Power BI dashboard](https://arjunguptadataanalyst.github.io/superstore-sales-dataset.html): 5,901 order lines from 2019 and 2020 in one CSV file, plus the Power BI project I built on it. Build your own report first, then open mine and compare the totals.
+- [Fast food sales dataset for a first data model](https://arjunguptadataanalyst.github.io/fast-food-sales-dataset.html): 20,000 simulated order lines from 20 Bittoo Tikki outlets in Delhi NCR, April 2023 to March 2024, in six small linked tables. The files total 1.16 MB, so they open quickly in any tool.
+- [Hotel booking dataset for India](https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html): 300,000 synthetic ITC Hotels bookings at 15 hotels in 10 Indian cities, with check-ins from April 2021 to March 2022. It has booking channels, discounts, GST, ratings and one classic trap: the dates are stored as Excel serial numbers.
+- [Apple India sales dataset for Excel practice](https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html): 300,000 synthetic store sales of eight Apple products across North India, April to September 2023, with trade-ins, bank cashback and accessories. It is one table with no joins, so it suits pivot tables and trend charts.
+- [boAt earphones and audio sales dataset](https://arjunguptadataanalyst.github.io/boat-sales-dataset.html): 975,000 synthetic e-commerce orders for earphones, speakers and smart watches in India from January 2023 to December 2024, with cost, GST, shipping, profit and return reasons. All four supporting tables join without gaps.
+- [Car sales dataset for India](https://arjunguptadataanalyst.github.io/car-sales-dataset.html): 800,000 synthetic Maruti Suzuki invoices from 16 dealers, April 2020 to March 2025, left uncleaned on purpose. The sale dates are the hard part, and the invoice number lets you check your repair.
+
 ## Datasets on Kaggle
 
 - [Paytm UPI Transactions Dataset (Synthetic)](https://www.kaggle.com/datasets/arjunguptadatanalyst/paytm-upi-transactions-dataset): 800,000 raw synthetic payments, April 2024 to April 2026, with six supporting tables for data cleaning practice. Not real Paytm data

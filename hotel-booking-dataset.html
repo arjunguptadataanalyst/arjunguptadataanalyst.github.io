@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hotel Booking Dataset India: Free CSV, 300,000 Rows</title>
+<meta name="description" content="Free hotel booking dataset for India with 300,000 synthetic bookings, 15 hotels and six channels. See the columns, sample rows and a worked SQL query.">
+<meta name="author" content="Arjun Gupta">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html">
+<link rel="icon" type="image/png" sizes="192x192" href="/arjun-gupta-data-analyst-favicon.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/arjun-gupta-data-analyst-favicon-96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/arjun-gupta-data-analyst-favicon-48.png">
+<link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/arjun-gupta-data-analyst-apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=23">
+<script defer src="/nav.js?v=2"></script>
+<script defer src="/effects.js?v=3"></script>
+<script defer src="/motion.js?v=11"></script>
+<meta name="theme-color" content="#101811">
+<meta property="og:site_name" content="Arjun Analyst">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hotel Booking Dataset India: Free CSV, 300,000 Rows">
+<meta property="og:description" content="Free hotel booking dataset for India with 300,000 synthetic bookings, 15 hotels and six channels. See the columns, sample rows and a worked SQL query.">
+<meta property="og:url" content="https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html">
+<meta property="og:image" content="https://arjunguptadataanalyst.github.io/hotel-bookings-synthetic-dataset-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Illustration of a hotel, reception bell, suitcase and calendar linked to a data table and chart, titled Hotel Bookings, 300,000 synthetic records.">
+<meta name="twitter:title" content="Hotel Booking Dataset India: Free CSV, 300,000 Rows">
+<meta name="twitter:description" content="Free hotel booking dataset for India with 300,000 synthetic bookings, 15 hotels and six channels. See the columns, sample rows and a worked SQL query.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://arjunguptadataanalyst.github.io/hotel-bookings-synthetic-dataset-cover.jpg">
+<meta name="twitter:image:alt" content="Illustration of a hotel, reception bell, suitcase and calendar linked to a data table and chart, titled Hotel Bookings, 300,000 synthetic records.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "@id": "https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html#dataset",
+      "name": "ITC Hotels Booking Dataset: 300K Rows (Synthetic)",
+      "description": "300,000 synthetic ITC Hotels bookings at 15 hotels in 10 Indian cities, with check-ins from April 2021 to March 2022. It has booking channels, discounts, GST, ratings and one classic trap: the dates are stored as Excel serial numbers.",
+      "url": "https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html",
+      "mainEntityOfPage": "https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html",
+      "sameAs": [
+        "https://www.kaggle.com/datasets/arjunguptadatanalyst/itc-hotels-sales"
+      ],
+      "creator": {
+        "@type": "Person",
+        "@id": "https://arjunguptadataanalyst.github.io/#arjun",
+        "name": "Arjun Gupta",
+        "alternateName": "Arjun Analyst",
+        "url": "https://arjunguptadataanalyst.github.io/"
+      },
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "image": "https://arjunguptadataanalyst.github.io/hotel-bookings-synthetic-dataset-cover.jpg",
+      "keywords": [
+        "hotel booking dataset",
+        "hotel dataset India",
+        "hospitality dataset",
+        "Python practice dataset",
+        "Excel serial dates"
+      ],
+      "temporalCoverage": "2021-04-01/2022-03-31",
+      "variableMeasured": [
+        "Booking_ID",
+        "Hotel_Name",
+        "Hotel_Category",
+        "City",
+        "State",
+        "Country",
+        "Checkin_Date",
+        "Checkout_Date",
+        "Month",
+        "Quarter",
+        "Year",
+        "Room_Type",
+        "Guests",
+        "Nights_Stayed",
+        "Room_Rate",
+        "Extra_Charges",
+        "Discount",
+        "Gross_Revenue",
+        "Net_Revenue",
+        "GST_Amount",
+        "Total_With_GST",
+        "Booking_Channel",
+        "Customer_Type",
+        "Payment_Mode",
+        "Occupancy_Status"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "All the bookings",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://www.kaggle.com/datasets/arjunguptadatanalyst/itc-hotels-sales"
+        }
+      ],
+      "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "@id": "https://arjunguptadataanalyst.github.io/datasets.html#catalog",
+        "name": "Free datasets for data analytics practice",
+        "url": "https://arjunguptadataanalyst.github.io/datasets.html"
+      },
+      "creditText": "Gupta, A. (2026). ITC Hotels Booking Dataset: 300K Rows (Synthetic) [Data set]. Kaggle. https://doi.org/10.34740/kaggle/ds/10122357",
+      "spatialCoverage": "India",
+      "license": "https://opensource.org/license/mit",
+      "identifier": "https://doi.org/10.34740/kaggle/ds/10122357"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Arjun Analyst",
+          "item": "https://arjunguptadataanalyst.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free datasets",
+          "item": "https://arjunguptadataanalyst.github.io/datasets.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hotel bookings",
+          "item": "https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body id="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="contact-strip">
+  <div class="shell contact-inner">
+    <a class="utility-email" href="mailto:arjunguptain@outlook.com" aria-label="Email Arjun at arjunguptain@outlook.com">
+      <svg aria-hidden="true" focusable="false" width="17" height="17"><use href="/header-icons.svg#mail"></use></svg>
+      <span class="long-label">arjunguptain@outlook.com</span><span class="short-label">Email</span>
+    </a>
+    <div class="profile-icons" role="group" aria-label="Professional profiles">
+      <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#linkedin"></use></svg></a>
+      <a rel="me" href="https://github.com/arjunguptadataanalyst" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#github"></use></svg></a>
+      <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst" aria-label="Kaggle" title="Kaggle"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#kaggle"></use></svg></a>
+      <a rel="me" href="https://arjunguptadataanalyst.medium.com/" aria-label="Medium" title="Medium"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#medium"></use></svg></a>
+      <a rel="me" href="https://about.me/arjunguptadataanalyst" aria-label="About.me" title="About.me"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#about-me"></use></svg></a>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="shell nav-inner">
+    <a class="brand" href="/">Arjun Analyst</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-links">
+      Menu
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path class="menu-open" d="M2 6h16M2 10h16M2 14h16"/><path class="menu-close" d="m4 4 12 12M16 4 4 16"/></svg>
+    </button>
+    <nav class="main-nav" id="primary-links" aria-label="Main navigation">
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="/#experience">Experience</a>
+      <a href="/teaching.html">Teaching</a>
+      <a href="/datasets.html">Free datasets</a>
+      <a href="/#profiles">Profiles</a>
+      <a href="/#contact">Contact</a>
+      <a class="resume-link" href="/resume.html">Résumé</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1" class="shell detail dataset-page">
+  <nav aria-label="Breadcrumb"><a class="case-link" href="/">Arjun Analyst</a><span aria-hidden="true">/</span><a class="case-link" href="/datasets.html">Free datasets</a><span aria-hidden="true">/</span><span aria-current="page">Hotel bookings</span></nav>
+  <article>
+    <header>
+      <p class="eyebrow">By <a rel="author" href="/#about">Arjun Gupta</a> · <time datetime="2026-12-31">31 December 2026</time></p>
+      <h1>Hotel booking dataset for India</h1>
+      <p class="intro">300,000 synthetic ITC Hotels bookings at 15 hotels in 10 Indian cities, with check-ins from April 2021 to March 2022. It has booking channels, discounts, GST, ratings and one classic trap: the dates are stored as Excel serial numbers.</p>
+      <div class="download-actions"><a class="button primary" href="https://www.kaggle.com/datasets/arjunguptadatanalyst/itc-hotels-sales">Download the CSV on Kaggle</a></div>
+      <p class="download-note">The full dataset is free. Kaggle may ask you to sign in first.</p>
+    </header>
+    <img class="dataset-cover" src="/hotel-bookings-synthetic-dataset-cover.webp" srcset="/hotel-bookings-synthetic-dataset-cover-600.webp 600w, /hotel-bookings-synthetic-dataset-cover.webp 1200w" sizes="(min-width: 58rem) 54rem, calc(100vw - 2.5rem)" width="1200" height="675" fetchpriority="high" alt="Illustration of a hotel, reception bell, suitcase and calendar linked to a data table and chart, titled Hotel Bookings, 300,000 synthetic records.">
+    <section id="facts">
+      <h2>What is in this dataset?</h2>
+      <div class="table-wrap"><table class="data-table dictionary"><caption>Quick facts</caption><tbody><tr><th scope="row">Bookings</th><td>300,000 rows, 28 columns, one file</td></tr><tr><th scope="row">Period</th><td>Check-ins from 1 April 2021 to 31 March 2022</td></tr><tr><th scope="row">Hotels</th><td>15 hotels in 10 cities</td></tr><tr><th scope="row">Channels</th><td>MakeMyTrip, Goibibo, Booking.com, Website, Corporate and Walk-in</td></tr><tr><th scope="row">Net revenue</th><td>₹49,716 per booking on average</td></tr><tr><th scope="row">Cancelled and no-show</th><td>29,698 cancelled, 14,927 no-shows</td></tr><tr><th scope="row">Data type</th><td>Synthetic</td></tr><tr><th scope="row">Good for</th><td>pandas, date conversion and pivot tables</td></tr></tbody></table></div>
+    </section>
+    <section id="files">
+      <h2>The file</h2>
+      <div class="table-wrap"><table class="data-table file-table on-kaggle"><caption>One CSV file on Kaggle.</caption><thead><tr><th scope="col">File</th><th scope="col">Rows</th></tr></thead><tbody><tr><td><strong>ITC_Hotels.csv</strong><span>All the bookings</span></td><td>300,000<span class="unit"> rows</span></td></tr></tbody></table></div>
+
+      <h3>First five rows</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="First five rows, scrolls sideways"><table class="data-table preview-table"><caption>8 of 28 columns</caption><thead><tr><th scope="col">Booking_ID</th><th scope="col">Hotel_Name</th><th scope="col">Checkin_Date</th><th scope="col">Nights_Stayed</th><th scope="col">Booking_Channel</th><th scope="col">Occupancy_Status</th><th scope="col">Net_Revenue</th><th scope="col">Customer_Rating</th></tr></thead><tbody><tr><td>BK9835534</td><td>ITC Kakatiya</td><td>44320</td><td>4</td><td>Walk-in</td><td>Checked-Out</td><td>89160</td><td>4.6</td></tr><tr><td>BK7803377</td><td>ITC Royal Bengal</td><td>44352</td><td>4</td><td>Corporate</td><td>Checked-In</td><td>86830</td><td>4.6</td></tr><tr><td>BK3686278</td><td>ITC Grand Goa</td><td>44443</td><td>2</td><td>Booking.com</td><td>Checked-In</td><td>29389</td><td>4.2</td></tr><tr><td>BK7514886</td><td>Fortune Select Trinity</td><td>44469</td><td>1</td><td>Website</td><td>Cancelled</td><td>24409</td><td>3.8</td></tr><tr><td>BK6312815</td><td>ITC Narmada</td><td>44461</td><td>2</td><td>Walk-in</td><td>Checked-In</td><td>9940</td><td>4.6</td></tr></tbody></table></div>
+    </section>
+    <section id="try">
+      <h2>Which booking channel earns the most per stay?</h2>
+      <p>Load the file as Bookings. Keep checked-out stays only, because cancelled and no-show rows carry revenue too.</p>
+      <pre><code>SELECT Booking_Channel,
+       COUNT(*) AS Stays,
+       ROUND(AVG(1.0 * Net_Revenue), 2) AS Avg_Net_Revenue
+FROM Bookings
+WHERE Occupancy_Status = 'Checked-Out'
+GROUP BY Booking_Channel
+ORDER BY Avg_Net_Revenue DESC;</code></pre>
+      <div class="table-wrap"><table class="data-table"><caption>Checked-out stays, in rupees</caption><thead><tr><th scope="col">Channel</th><th scope="col">Stays</th><th scope="col">Average net revenue</th></tr></thead><tbody><tr><th scope="row">MakeMyTrip</th><td>17,632</td><td>50,052.90</td></tr><tr><th scope="row">Goibibo</th><td>17,560</td><td>50,013.15</td></tr><tr><th scope="row">Website</th><td>17,505</td><td>49,768.47</td></tr><tr><th scope="row">Walk-in</th><td>17,296</td><td>49,587.34</td></tr><tr><th scope="row">Corporate</th><td>17,582</td><td>49,544.10</td></tr><tr><th scope="row">Booking.com</th><td>17,640</td><td>49,542.46</td></tr></tbody></table></div>
+      <p><strong>Answer.</strong> MakeMyTrip comes first at ₹50,052.90 per stay, but the gap between first and last is only about 1%. The six channels earn nearly the same per stay, so channel alone is a weak reason to move budget.</p>
+      <p><a href="/itc-hotels-python.html">Read the Python case study</a> on all 300,000 bookings.</p>
+    </section>
+    <section id="watch">
+      <h2>What to check before you analyse it</h2>
+      <ul class="notes"><li><code>Checkin_Date</code> and <code>Checkout_Date</code> are Excel serial numbers. 44287 is 1 April 2021. In pandas, use <code>pd.to_datetime(df["Checkin_Date"], unit="D", origin="1899-12-30")</code>.</li><li><code>Booking_ID</code> repeats, with 295,087 unique values in 300,000 rows, so it cannot be a primary key.</li><li>Cancelled and no-show rows still carry revenue. Choose which <code>Occupancy_Status</code> values to count before you report a total.</li><li><code>Quarter</code> uses calendar quarters, so January to March is Q1.</li></ul>
+    </section>
+    <section id="questions">
+      <h2>Practice questions</h2>
+      <ol><li>How much booked value sits in cancelled and no-show rows?</li><li>How does revenue differ between luxury, business and resort hotels?</li><li>Which month and city have the most bookings?</li><li>Do ratings differ by room type or customer type?</li></ol>
+    </section>
+    <section id="columns">
+      <h2>Column descriptions</h2>
+      <div class="table-wrap"><table class="data-table dictionary"><caption>All 28 columns</caption><thead><tr><th scope="col">Column</th><th scope="col">What it holds</th></tr></thead><tbody><tr><th scope="row"><code>Booking_ID</code></th><td>Booking number. Not unique</td></tr><tr><th scope="row"><code>Hotel_Name</code></th><td>One of 15 hotels</td></tr><tr><th scope="row"><code>Hotel_Category</code></th><td>Luxury, Business or Resort</td></tr><tr><th scope="row"><code>City</code></th><td>One of 10 cities</td></tr><tr><th scope="row"><code>State</code></th><td>State of the hotel</td></tr><tr><th scope="row"><code>Country</code></th><td>India in every row</td></tr><tr><th scope="row"><code>Checkin_Date</code></th><td>Check-in date as an Excel serial number</td></tr><tr><th scope="row"><code>Checkout_Date</code></th><td>Check-out date as an Excel serial number</td></tr><tr><th scope="row"><code>Month</code></th><td>Month name</td></tr><tr><th scope="row"><code>Quarter</code></th><td>Calendar quarter, Q1 to Q4</td></tr><tr><th scope="row"><code>Year</code></th><td>2021 or 2022</td></tr><tr><th scope="row"><code>Room_Type</code></th><td>Deluxe, Executive, Club Room, Luxury Suite or Presidential Suite</td></tr><tr><th scope="row"><code>Guests</code></th><td>Number of guests, 1 to 4</td></tr><tr><th scope="row"><code>Nights_Stayed</code></th><td>Number of nights, 1 to 5</td></tr><tr><th scope="row"><code>Room_Rate</code></th><td>Rate per night in rupees</td></tr><tr><th scope="row"><code>Extra_Charges</code></th><td>Extra charges in rupees</td></tr><tr><th scope="row"><code>Discount</code></th><td>Discount in rupees</td></tr><tr><th scope="row"><code>Gross_Revenue</code></th><td>Revenue before the discount, in rupees</td></tr><tr><th scope="row"><code>Net_Revenue</code></th><td>Gross_Revenue minus Discount, in rupees</td></tr><tr><th scope="row"><code>GST_Amount</code></th><td>12% of Net_Revenue</td></tr><tr><th scope="row"><code>Total_With_GST</code></th><td>Net_Revenue plus GST_Amount</td></tr><tr><th scope="row"><code>Booking_Channel</code></th><td>MakeMyTrip, Goibibo, Booking.com, Website, Corporate or Walk-in</td></tr><tr><th scope="row"><code>Customer_Type</code></th><td>New Guest, Regular, Member, VIP or Corporate</td></tr><tr><th scope="row"><code>Payment_Mode</code></th><td>Cash, UPI, Credit Card, Debit Card or Net Banking</td></tr><tr><th scope="row"><code>Occupancy_Status</code></th><td>Checked-In, Checked-Out, Cancelled or No Show</td></tr><tr><th scope="row"><code>Customer_Rating</code></th><td>Rating from 3.0 to 5.0</td></tr><tr><th scope="row"><code>Feedback_Status</code></th><td>Positive, Neutral or Negative</td></tr><tr><th scope="row"><code>Covid_Impact_Level</code></th><td>High or Low</td></tr></tbody></table></div>
+    </section>
+    <section id="use" class="faq">
+      <h2>Using this dataset</h2>
+      <h3>Is this real data?</h3>
+      <p>No. Every row is synthetic. The company names only describe the scenario, and the dataset is not affiliated with or endorsed by ITC Hotels or any booking platform in it.</p>
+      <h3>Can I use it in my portfolio, class or video?</h3>
+      <p>Yes, free under the <a href="https://opensource.org/license/mit">MIT licence</a>. Please credit Arjun Gupta (Arjun Analyst) with a link to this page.</p>
+      <h3>How do I cite it?</h3>
+      <p class="citation">Gupta, A. (2026). <cite>ITC Hotels Booking Dataset: 300K Rows (Synthetic)</cite> [Data set]. Kaggle. <a href="https://doi.org/10.34740/kaggle/ds/10122357">doi.org/10.34740/kaggle/ds/10122357</a></p>
+    </section>
+    <section id="related">
+      <h2>Try one of these next</h2>
+      <ul class="dataset-links"><li><a href="/apple-india-sales-dataset.html"><strong>Apple India sales dataset for Excel practice</strong><span>300,000 rows · Intermediate</span></a></li><li><a href="/bonkers-corner-sales-dataset.html"><strong>Messy sales dataset for data cleaning practice</strong><span>75,000 rows · Intermediate</span></a></li><li><a href="/zepto-sales-dataset.html"><strong>Zepto sales dataset for SQL and Power BI</strong><span>650,000 rows · Large</span></a></li></ul>
+      <p><a class="case-link" href="/datasets.html">Compare all ten free datasets</a></p>
+    </section>
+  </article>
+</main>
+<footer class="shell foot">
+  <span><a href="/">Arjun Gupta (Arjun Analyst)</a> · Data Analyst · New Delhi, India · <a href="/sql-case-studies.html">SQL case studies</a> · <a href="/datasets.html">Datasets</a></span>
+  <a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+  <div class="social" role="group" aria-label="Professional profiles">
+    <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/">LinkedIn</a>
+    <a rel="me" href="https://github.com/arjunguptadataanalyst">GitHub</a>
+    <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst">Kaggle</a>
+    <a rel="me" href="https://arjunguptadataanalyst.medium.com/">Medium</a>
+    <a rel="me" href="https://about.me/arjunguptadataanalyst">About.me</a>
+    <a rel="me" href="https://www.youtube.com/@arjun.analyst">YouTube</a>
+    <a rel="me" href="https://www.instagram.com/arjun.analyst/">Instagram</a>
+  </div>
+</footer>
+</body>
+</html>
