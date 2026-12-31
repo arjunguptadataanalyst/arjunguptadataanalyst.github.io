@@ -71,6 +71,7 @@ To cite one of these datasets: Gupta, A. (2026). Dataset title [Data set]. Kaggl
 - [LinkedIn](https://www.linkedin.com/in/arjunguptadataanalyst/)
 - [GitHub](https://github.com/arjunguptadataanalyst)
 - [Kaggle](https://www.kaggle.com/arjunguptadatanalyst)
+- [HackerRank](https://www.hackerrank.com/profile/arjundataanalyst)
 - [Medium](https://arjunguptadataanalyst.medium.com/)
 - [dev.to](https://dev.to/arjunguptadataanalyst)
 - [Hashnode blog](https://arjunanalyst.hashnode.dev/)
