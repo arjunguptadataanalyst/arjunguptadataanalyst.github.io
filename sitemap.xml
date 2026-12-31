@@ -256,4 +256,18 @@
       <image:loc>https://arjunguptadataanalyst.github.io/car-dealer-sales-india-synthetic-dataset-cover.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://arjunguptadataanalyst.github.io/power-bi-practice-datasets.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/superstore-sales-power-bi-dataset-cover.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://arjunguptadataanalyst.github.io/indian-datasets-for-data-analysis.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/upi-wallet-payments-synthetic-dataset-cover.webp</image:loc>
+    </image:image>
+  </url>
 </urlset>

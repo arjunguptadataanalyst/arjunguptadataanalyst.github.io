@@ -20,3 +20,5 @@ https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html
 https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html
 https://arjunguptadataanalyst.github.io/boat-sales-dataset.html
 https://arjunguptadataanalyst.github.io/car-sales-dataset.html
+https://arjunguptadataanalyst.github.io/power-bi-practice-datasets.html
+https://arjunguptadataanalyst.github.io/indian-datasets-for-data-analysis.html
