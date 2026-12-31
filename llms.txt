@@ -36,6 +36,8 @@
 - [Bonkers Corner Sales Dataset + Excel Dashboard](https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard): 75,000 raw simulated rows for data cleaning, plus the cleaned 74,625 orders and the finished Excel workbook
 - [Walmart Sales Dataset for SQL (2,000 Invoices)](https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql): 1,000 rows adapted from the public Supermarket Sales sample and 1,000 synthetic rows. Not real Walmart data
 
+To cite one of these datasets: Gupta, A. (2026). Dataset title [Data set]. Kaggle. Dataset link. Ready-made citations: https://arjunguptadataanalyst.github.io/datasets.html#cite
+
 ## Official profiles
 
 - [LinkedIn](https://www.linkedin.com/in/arjunguptadataanalyst/)
