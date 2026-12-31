@@ -811,3 +811,17 @@ html:has(#project-viewer[open]) { overflow: hidden }
   .hero .open-to { order: 1; text-align: start; font-size: .88rem; margin-top: 1.2rem }
   .hero .actions { justify-content: center; margin-top: 1.1rem }
 }
+
+/* Guide pages: practice datasets by tool and by country */
+.data-table.guide-table :is(th,td) { white-space: normal; text-align: left; vertical-align: baseline; padding-left: 0 }
+.data-table.guide-table .num { text-align: right; white-space: nowrap; padding-left: .75rem; padding-right: 0 }
+.data-table.guide-table tbody th { font-weight: 600 }
+.model-diagram { margin: 1.4rem 0 }
+.model-diagram svg { display: block; width: 100%; max-width: 46rem; height: auto }
+.model-diagram figcaption { margin-top: .6rem; color: var(--muted); font-size: .85rem }
+.spellings span { display: block; color: var(--muted); font-size: .88rem; font-weight: 400 }
+@media (max-width: 34rem) {
+  .data-table.guide-table { font-size: .88rem }
+  .data-table.guide-table :is(th,td) { padding-right: .6rem }
+  .data-table.guide-table .num { padding-left: .4rem; padding-right: 0 }
+}

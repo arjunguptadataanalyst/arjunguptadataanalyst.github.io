@@ -29,6 +29,11 @@
 - [ITC Hotels booking channels in Python](https://arjunguptadataanalyst.github.io/itc-hotels-python.html): across 300,000 synthetic bookings the hotel website led on average booking value by ₹96.26, but for checked-out stays MakeMyTrip led by ₹284.43
 - [Bonkers Corner Excel sales dashboard](https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html): across 74,625 simulated transactions, profit per ₹100 of sales fell from ₹47.03 on regular sales to ₹31.04 on Black Friday
 
+## Dataset guides
+
+- [Free datasets for Power BI practice](https://arjunguptadataanalyst.github.io/power-bi-practice-datasets.html): Six free datasets for Power BI practice, from one table to seven. Each has the relationships to draw, a first DAX measure and a total to check your model.
+- [Indian datasets for data analysis practice](https://arjunguptadataanalyst.github.io/indian-datasets-for-data-analysis.html): Eight free Indian datasets for data analysis practice in CSV, six public data sources, and how to handle Indian dates, financial years, lakh and crore.
+
 ## Free dataset pages
 
 Each page has column descriptions, example rows, a worked query with its answer, practice questions and a link to the full free dataset on Kaggle.
