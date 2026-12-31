@@ -310,15 +310,15 @@ html:has(#lecture-viewer[open]) { overflow: hidden }
   .menu-ready .main-nav .resume-link { align-self: start; margin: .4rem 0 .12rem; padding: .42rem .9rem }
   .button { font-size: .95rem; padding: .72rem .92rem }
 }
-@media(max-width: 53rem) {
+@media(max-width: 48rem) {
   .utility-email .long-label { display: none }
   .utility-email .short-label { display: inline }
 }
-/* Narrow screens: the fourteen profile icons take two rows of seven, which keeps each one easy to tap. */
-@media(max-width: 44rem) {
+/* Narrow screens: the twelve profile icons take two rows of six, which keeps each one easy to tap. */
+@media(max-width: 36rem) {
   :root { --contact-height: calc(4.25rem + 1px) }
   .contact-inner { height: 100% }
-  .profile-icons { display: grid; grid-template-columns: repeat(7,minmax(0,2.9rem)); flex: 0 1 20.3rem; gap: 0 }
+  .profile-icons { display: grid; grid-template-columns: repeat(6,minmax(0,3.1rem)); flex: 0 1 18.6rem; gap: 0 }
   .profile-icons a { width: auto; height: 2.1rem }
 }
 @media(max-width: 32rem) {
