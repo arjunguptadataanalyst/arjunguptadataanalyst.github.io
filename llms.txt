@@ -17,7 +17,7 @@
 - [Résumé](https://arjunguptadataanalyst.github.io/resume.html): one-page data analyst résumé
 - [What does a data analyst do? Six examples](https://arjunguptadataanalyst.github.io/data-analyst-work.html)
 - [SQL case studies with solutions](https://arjunguptadataanalyst.github.io/sql-case-studies.html): three SQL Server case studies with questions, queries, results and datasets
-- [Free data analytics practice datasets](https://arjunguptadataanalyst.github.io/datasets.html): ten free datasets for SQL, Excel, Power BI, Python and data cleaning, sorted from beginner to large, each with a starter question
+- [Free datasets for data analytics practice](https://arjunguptadataanalyst.github.io/datasets.html): ten free datasets for SQL, Excel, Power BI, Python and data cleaning, sorted from beginner to large, each with a starter question
 - [Teaching & talks](https://arjunguptadataanalyst.github.io/teaching.html): training, guest lectures, CSR programmes and credited student projects
 
 ## Case studies
