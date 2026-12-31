@@ -270,4 +270,18 @@
       <image:loc>https://arjunguptadataanalyst.github.io/upi-wallet-payments-synthetic-dataset-cover.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://arjunguptadataanalyst.github.io/sql-practice-datasets.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/supermarket-sales-sql-practice-dataset-cover.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://arjunguptadataanalyst.github.io/excel-practice-datasets.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/fashion-sales-raw-data-excel-dashboard-dataset-cover.webp</image:loc>
+    </image:image>
+  </url>
 </urlset>
