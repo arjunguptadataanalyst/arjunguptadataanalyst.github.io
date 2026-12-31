@@ -114,7 +114,7 @@
           "name": "Where can I get free datasets to practise SQL?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This page has five, with 15 questions and the result for each. Kaggle has the widest choice of CSV files, and Microsoft publishes the AdventureWorks sample databases for SQL Server."
+            "text": "This page has five, with 15 questions and the result for each. Kaggle has a wide choice of CSV files, and Microsoft publishes the AdventureWorks sample databases for SQL Server."
           }
         },
         {
@@ -220,7 +220,7 @@
     </section>
     <section id="load">
       <h2>How to load a CSV file into SQL Server</h2>
-      <ol><li>Download the dataset from Kaggle and unzip it.</li><li>In SQL Server Management Studio, right-click your database and choose <strong>Tasks</strong>, then <strong>Import Flat File</strong>.</li><li>Use the table names above, so the queries on this page run without changes.</li><li>On the <strong>Modify Columns</strong> step, allow nulls, use <code>decimal</code> for amounts and keep <code>TransactionDateTime</code> as <code>nvarchar</code>.</li><li>Run <code>SELECT COUNT(*)</code> and compare it with the number of rows above.</li></ol><p>The fashion file has line breaks inside some cells. If your import shows more than 75,000 rows, open the file in Power Query as my <a href="/excel-practice-datasets.html#open">Excel guide</a> shows. Select the text columns, choose <strong>Transform</strong>, <strong>Format</strong>, <strong>Clean</strong>, then load the table and save it as a new CSV file.</p>
+      <ol><li>Download the dataset from Kaggle and unzip it.</li><li>In SQL Server Management Studio, right-click your database and choose <strong>Tasks</strong>, then <strong>Import Flat File</strong>.</li><li>Use the table names above, because the queries on this page expect them.</li><li>On the <strong>Modify Columns</strong> step, allow nulls, use <code>decimal</code> for amounts and keep <code>TransactionDateTime</code> as <code>nvarchar</code>.</li><li>Run <code>SELECT COUNT(*)</code> and compare it with the number of rows above.</li></ol><p>The fashion file has line breaks inside some cells. If your import shows more than 75,000 rows, open the file in Power Query as my <a href="/excel-practice-datasets.html#open">Excel guide</a> shows. Select the text columns, choose <strong>Transform</strong>, <strong>Format</strong>, <strong>Clean</strong>, then load the table and save it as a new CSV file.</p>
     </section>
     <section id="beginner">
       <h2>Beginner: one table of Walmart invoices</h2>
@@ -369,7 +369,7 @@ ORDER BY SUM(GrossAmount) DESC;</code></pre></details><p><strong>Answer.</strong
     <section id="faq">
       <h2>SQL dataset questions</h2>
       <h3>Where can I get free datasets to practise SQL?</h3>
-      <p>This page has five, with 15 questions and the result for each. <a href="https://www.kaggle.com/datasets">Kaggle</a> has the widest choice of CSV files, and Microsoft publishes the <a href="https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure">AdventureWorks sample databases</a> for SQL Server.</p>
+      <p>This page has five, with 15 questions and the result for each. <a href="https://www.kaggle.com/datasets">Kaggle</a> has a wide choice of CSV files, and Microsoft publishes the <a href="https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure">AdventureWorks sample databases</a> for SQL Server.</p>
       <h3>Which dataset is best for SQL beginners?</h3>
       <p>The <a href="/walmart-sales-dataset.html">Walmart dataset</a>. It is one table with 2,000 rows, so you can check your first results by eye.</p>
       <h3>Which dataset is good for practising SQL joins?</h3>
