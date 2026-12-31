@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Datasets for SQL Practice: 15 Questions + Answers</title>
+<meta name="description" content="Five free CSV datasets for SQL practice with 15 questions, from GROUP BY to window functions. Each has a query and a result from the full file to match.">
+<meta name="author" content="Arjun Gupta">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://arjunguptadataanalyst.github.io/sql-practice-datasets.html">
+<link rel="icon" type="image/png" sizes="192x192" href="/arjun-gupta-data-analyst-favicon.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/arjun-gupta-data-analyst-favicon-96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/arjun-gupta-data-analyst-favicon-48.png">
+<link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/arjun-gupta-data-analyst-apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=26">
+<script defer src="/nav.js?v=2"></script>
+<script defer src="/effects.js?v=3"></script>
+<script defer src="/motion.js?v=11"></script>
+<meta name="theme-color" content="#101811">
+<meta property="og:site_name" content="Arjun Analyst">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Free Datasets for SQL Practice: 15 Questions + Answers">
+<meta property="og:description" content="Five free CSV datasets for SQL practice with 15 questions, from GROUP BY to window functions. Each has a query and a result from the full file to match.">
+<meta property="og:url" content="https://arjunguptadataanalyst.github.io/sql-practice-datasets.html">
+<meta property="og:image" content="https://arjunguptadataanalyst.github.io/supermarket-sales-sql-practice-dataset-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Illustration of a supermarket trolley, receipt and bar chart linked to a data table, titled Supermarket Sales, 2,000 invoices for SQL practice.">
+<meta name="twitter:title" content="Free Datasets for SQL Practice: 15 Questions + Answers">
+<meta name="twitter:description" content="Five free CSV datasets for SQL practice with 15 questions, from GROUP BY to window functions. Each has a query and a result from the full file to match.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://arjunguptadataanalyst.github.io/supermarket-sales-sql-practice-dataset-cover.jpg">
+<meta name="twitter:image:alt" content="Illustration of a supermarket trolley, receipt and bar chart linked to a data table, titled Supermarket Sales, 2,000 invoices for SQL practice.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://arjunguptadataanalyst.github.io/sql-practice-datasets.html#article",
+      "headline": "Free datasets for SQL practice",
+      "description": "Five free CSV datasets for SQL practice with 15 questions, from GROUP BY to window functions. Each has a query and a result from the full file to match.",
+      "url": "https://arjunguptadataanalyst.github.io/sql-practice-datasets.html",
+      "mainEntityOfPage": "https://arjunguptadataanalyst.github.io/sql-practice-datasets.html",
+      "image": "https://arjunguptadataanalyst.github.io/supermarket-sales-sql-practice-dataset-cover.jpg",
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "@id": "https://arjunguptadataanalyst.github.io/#arjun",
+        "name": "Arjun Gupta",
+        "alternateName": "Arjun Analyst",
+        "url": "https://arjunguptadataanalyst.github.io/"
+      },
+      "publisher": {
+        "@type": "Person",
+        "@id": "https://arjunguptadataanalyst.github.io/#arjun",
+        "name": "Arjun Gupta",
+        "alternateName": "Arjun Analyst",
+        "url": "https://arjunguptadataanalyst.github.io/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://arjunguptadataanalyst.github.io/#website",
+        "name": "Arjun Analyst",
+        "url": "https://arjunguptadataanalyst.github.io/"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Free datasets for SQL practice",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Walmart sales dataset for SQL practice",
+          "url": "https://arjunguptadataanalyst.github.io/walmart-sales-dataset.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Superstore sales dataset with a Power BI dashboard",
+          "url": "https://arjunguptadataanalyst.github.io/superstore-sales-dataset.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Zepto sales dataset for SQL and Power BI",
+          "url": "https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Messy sales dataset for data cleaning practice",
+          "url": "https://arjunguptadataanalyst.github.io/bonkers-corner-sales-dataset.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Paytm UPI transactions dataset",
+          "url": "https://arjunguptadataanalyst.github.io/paytm-upi-transactions-dataset.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where can I get free datasets to practise SQL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This page has five, with 15 questions and the result for each. Kaggle has the widest choice of CSV files, and Microsoft publishes the AdventureWorks sample databases for SQL Server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which dataset is best for SQL beginners?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Walmart dataset. It is one table with 2,000 rows, so you can check your first results by eye."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which dataset is good for practising SQL joins?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Zepto dataset. It has an orders table and five supporting tables, and every ID in the orders table has a match."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you have longer SQL projects with solutions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. My SQL case studies with solutions take one business question at a time and explain the full reasoning."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Arjun Analyst",
+          "item": "https://arjunguptadataanalyst.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free datasets",
+          "item": "https://arjunguptadataanalyst.github.io/datasets.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SQL practice",
+          "item": "https://arjunguptadataanalyst.github.io/sql-practice-datasets.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body id="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="contact-strip">
+  <div class="shell contact-inner">
+    <a class="utility-email" href="mailto:arjunguptain@outlook.com" aria-label="Email Arjun at arjunguptain@outlook.com">
+      <svg aria-hidden="true" focusable="false" width="17" height="17"><use href="/header-icons.svg#mail"></use></svg>
+      <span class="long-label">arjunguptain@outlook.com</span><span class="short-label">Email</span>
+    </a>
+    <div class="profile-icons" role="group" aria-label="Professional profiles">
+      <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#linkedin"></use></svg></a>
+      <a rel="me" href="https://github.com/arjunguptadataanalyst" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#github"></use></svg></a>
+      <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst" aria-label="Kaggle" title="Kaggle"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#kaggle"></use></svg></a>
+      <a rel="me" href="https://arjunguptadataanalyst.medium.com/" aria-label="Medium" title="Medium"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#medium"></use></svg></a>
+      <a rel="me" href="https://about.me/arjunguptadataanalyst" aria-label="About.me" title="About.me"><svg aria-hidden="true" focusable="false" width="20" height="18"><use href="/header-icons.svg#about-me"></use></svg></a>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="shell nav-inner">
+    <a class="brand" href="/">Arjun Analyst</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-links">
+      Menu
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path class="menu-open" d="M2 6h16M2 10h16M2 14h16"/><path class="menu-close" d="m4 4 12 12M16 4 4 16"/></svg>
+    </button>
+    <nav class="main-nav" id="primary-links" aria-label="Main navigation">
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="/#experience">Experience</a>
+      <a href="/teaching.html">Teaching</a>
+      <a href="/#profiles">Profiles</a>
+      <a href="/#contact">Contact</a>
+      <a class="resume-link" href="/resume.html">Résumé</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1" class="shell detail dataset-page guide-page">
+  <nav aria-label="Breadcrumb"><a class="case-link" href="/">Arjun Analyst</a><span aria-hidden="true">/</span><a class="case-link" href="/datasets.html">Free datasets</a><span aria-hidden="true">/</span><span aria-current="page">SQL practice</span></nav>
+  <article>
+    <header>
+      <p class="eyebrow">By <a rel="author" href="/#about">Arjun Gupta</a> · <time datetime="2026-12-31">31 December 2026</time></p>
+      <h1>Free datasets for SQL practice</h1>
+      <p class="intro">Five free CSV datasets and 15 questions, from a first GROUP BY to window functions and data cleaning. Every question shows the result from the full file, so write your own query first and then compare.</p>
+      <nav class="section-nav" aria-label="On this page"><a href="#compare">Compare</a><a href="#load">Load the files</a><a href="#beginner">Beginner</a><a href="#grouping">Grouping</a><a href="#joins">Joins and windows</a><a href="#cleaning">Cleaning</a><a href="#other-databases">MySQL and PostgreSQL</a><a href="#faq">FAQ</a></nav>
+    </header>
+    <section id="compare">
+      <h2>Which dataset should you start with?</h2>
+      <p>Start with Walmart if you are new to SQL. Go straight to Zepto if you already know <code>GROUP BY</code> and want to practise joins.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Five datasets, from easiest to hardest</caption><thead><tr><th scope="col">Dataset</th><th scope="col">You practise</th><th scope="col" class="num">Rows</th><th scope="col">Table names used here</th></tr></thead><tbody><tr><th scope="row"><a href="/walmart-sales-dataset.html">Walmart sales</a></th><td>Filters and groups</td><td class="num">2,000</td><td>Walmart</td></tr><tr><th scope="row"><a href="/superstore-sales-dataset.html">Superstore</a></th><td>Conditional totals</td><td class="num">5,901</td><td>Superstore</td></tr><tr><th scope="row"><a href="/zepto-sales-dataset.html">Zepto orders</a></th><td>Joins and windows</td><td class="num">650,000</td><td>Orders, Stores, Customers</td></tr><tr><th scope="row"><a href="/bonkers-corner-sales-dataset.html">Fashion orders</a></th><td>Duplicates and gaps</td><td class="num">75,000</td><td>RawSales, Geography</td></tr><tr><th scope="row"><a href="/paytm-upi-transactions-dataset.html">UPI payments</a></th><td>Text dates, mixed case</td><td class="num">800,000</td><td>Payments, Banks</td></tr></tbody></table></div><p>The company names describe the scenario only. Superstore and half of the Walmart file come from public samples, and the rest is synthetic. All five are free on Kaggle.</p>
+    </section>
+    <section id="load">
+      <h2>How to load a CSV file into SQL Server</h2>
+      <ol><li>Download the dataset from Kaggle and unzip it.</li><li>In SQL Server Management Studio, right-click your database and choose <strong>Tasks</strong>, then <strong>Import Flat File</strong>.</li><li>Use the table names above, so the queries on this page run without changes.</li><li>On the <strong>Modify Columns</strong> step, allow nulls, use <code>decimal</code> for amounts and keep <code>TransactionDateTime</code> as <code>nvarchar</code>.</li><li>Run <code>SELECT COUNT(*)</code> and compare it with the number of rows above.</li></ol><p>The fashion file has line breaks inside some cells. If your import shows more than 75,000 rows, open the file in Power Query as my <a href="/excel-practice-datasets.html#open">Excel guide</a> shows. Select the text columns, choose <strong>Transform</strong>, <strong>Format</strong>, <strong>Clean</strong>, then load the table and save it as a new CSV file.</p>
+    </section>
+    <section id="beginner">
+      <h2>Beginner: one table of Walmart invoices</h2>
+      <h3>1. How many invoices have no payment method?</h3><p>Give the empty values a name, or they are easy to miss in a report.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Payment method</th><th scope="col" class="num">Invoices</th></tr></thead><tbody><tr><th scope="row">Not recorded</th><td class="num">701</td></tr><tr><th scope="row">Credit card</th><td class="num">655</td></tr><tr><th scope="row">Cash</th><td class="num">644</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>SELECT COALESCE(Payment, 'Not recorded') AS Payment_Method,
+       COUNT(*) AS Invoices
+FROM Walmart
+GROUP BY COALESCE(Payment, 'Not recorded')
+ORDER BY Invoices DESC;</code></pre></details><p><strong>Answer.</strong> 701 of the 2,000 invoices have no payment method. That makes the empty group larger than credit cards or cash.</p><h3>2. Which product lines have an average rating above 7?</h3><p><code>WHERE</code> filters rows. To filter an average, use <code>HAVING</code>.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Product line</th><th scope="col" class="num">Invoices</th><th scope="col" class="num">Average rating</th></tr></thead><tbody><tr><th scope="row">Food and beverages</th><td class="num">367</td><td class="num">7.03</td></tr><tr><th scope="row">Sports and travel</th><td class="num">346</td><td class="num">7.02</td></tr><tr><th scope="row">Fashion accessories</th><td class="num">338</td><td class="num">7.02</td></tr><tr><th scope="row">Home and lifestyle</th><td class="num">310</td><td class="num">7.02</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>SELECT [Product line],
+       COUNT(*) AS Invoices,
+       ROUND(AVG(Rating), 2) AS Avg_Rating
+FROM Walmart
+GROUP BY [Product line]
+HAVING AVG(Rating) &gt; 7
+ORDER BY AVG(Rating) DESC;</code></pre></details><p><strong>Answer.</strong> Four of the six do, but the gap between them is tiny. I would not call food and beverages the best rated on this evidence.</p>
+    </section>
+    <section id="grouping">
+      <h2>Grouping: Superstore profit and orders</h2>
+      <h3>3. Which sub-categories lose money?</h3><p>Add up profit for each group, then keep the groups below zero.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Sub-category</th><th scope="col" class="num">Sales</th><th scope="col" class="num">Profit</th></tr></thead><tbody><tr><th scope="row">Tables</th><td class="num">119,293.74</td><td class="num">−11,091.64</td></tr><tr><th scope="row">Supplies</th><td class="num">36,720.99</td><td class="num">−1,654.28</td></tr><tr><th scope="row">Bookcases</th><td class="num">57,577.69</td><td class="num">−342.89</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>SELECT [Sub-Category],
+       ROUND(SUM(Sales), 2) AS Sales,
+       ROUND(SUM(Profit), 2) AS Profit
+FROM Superstore
+GROUP BY [Sub-Category]
+HAVING SUM(Profit) &lt; 0
+ORDER BY SUM(Profit);</code></pre></details><p><strong>Answer.</strong> Tables, Supplies and Bookcases. Tables alone lose 11,091.64 on sales of 119,293.74.</p><h3>4. What is the average order value?</h3><p>An order can have several lines, so <code>AVG(Sales)</code> answers a different question.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Average line</th><th scope="col" class="num">Average order</th></tr></thead><tbody><tr><th scope="row">265.35</th><td class="num">521.41</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>SELECT ROUND(AVG(Sales), 2) AS Avg_Line,
+       ROUND(SUM(Sales) / COUNT(DISTINCT [Order Key]), 2) AS Avg_Order
+FROM Superstore;</code></pre></details><p><strong>Answer.</strong> 521.41 per order. The average line is only 265.35, about half of that.</p><h3>5. How did each category change from 2019 to 2020?</h3><p>Put a <code>CASE</code> inside <code>SUM</code> to give each year its own column.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Category</th><th scope="col" class="num">2019</th><th scope="col" class="num">2020</th></tr></thead><tbody><tr><th scope="row">Office Supplies</th><td class="num">174,939.98</td><td class="num">468,767.71</td></tr><tr><th scope="row">Technology</th><td class="num">194,464.18</td><td class="num">276,123.81</td></tr><tr><th scope="row">Furniture</th><td class="num">195,275.38</td><td class="num">256,233.27</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>SELECT Category,
+       ROUND(SUM(CASE WHEN YEAR([Order Date]) = 2019
+                      THEN Sales ELSE 0 END), 2) AS Sales_2019,
+       ROUND(SUM(CASE WHEN YEAR([Order Date]) = 2020
+                      THEN Sales ELSE 0 END), 2) AS Sales_2020
+FROM Superstore
+GROUP BY Category
+ORDER BY Sales_2020 DESC;</code></pre></details><p><strong>Answer.</strong> All three grew. Furniture was the largest category in 2019 and the smallest in 2020.</p>
+    </section>
+    <section id="joins">
+      <h2>Joins and window functions: 650,000 Zepto orders</h2>
+      <h3>6. Which city sells the most per store?</h3><p>Join orders to stores, then divide by the number of stores in each city.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">City</th><th scope="col" class="num">Stores</th><th scope="col" class="num">Net sales (₹)</th><th scope="col" class="num">Per store (₹)</th></tr></thead><tbody><tr><th scope="row">Kolkata</th><td class="num">14</td><td class="num">95,776,996.57</td><td class="num">6,841,214.04</td></tr><tr><th scope="row">Bangalore</th><td class="num">19</td><td class="num">128,998,254.35</td><td class="num">6,789,381.81</td></tr><tr><th scope="row">Delhi</th><td class="num">25</td><td class="num">169,506,772.82</td><td class="num">6,780,270.91</td></tr><tr><th scope="row">Noida</th><td class="num">14</td><td class="num">94,868,627.16</td><td class="num">6,776,330.51</td></tr><tr><th scope="row">Pune</th><td class="num">23</td><td class="num">155,545,886.12</td><td class="num">6,762,864.61</td></tr><tr><th scope="row">Hyderabad</th><td class="num">14</td><td class="num">94,506,190.73</td><td class="num">6,750,442.20</td></tr><tr><th scope="row">Chennai</th><td class="num">28</td><td class="num">188,996,484.63</td><td class="num">6,749,874.45</td></tr><tr><th scope="row">Mumbai</th><td class="num">24</td><td class="num">161,432,220.43</td><td class="num">6,726,342.52</td></tr><tr><th scope="row">Gurgaon</th><td class="num">19</td><td class="num">127,282,469.05</td><td class="num">6,699,077.32</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>SELECT s.City,
+       COUNT(DISTINCT s.StoreID) AS Stores,
+       ROUND(SUM(o.NetAmount), 2) AS Net_Sales,
+       ROUND(SUM(o.NetAmount) / COUNT(DISTINCT s.StoreID), 2) AS Per_Store
+FROM Orders AS o
+JOIN Stores AS s ON s.StoreID = o.StoreID
+WHERE o.OrderStatus = 'Delivered'
+GROUP BY s.City
+ORDER BY Per_Store DESC;</code></pre></details><p><strong>Answer.</strong> Kolkata, at ₹68.41 lakh per store. Chennai has the highest total only because it has 28 stores, and it drops to seventh per store.</p><h3>7. Has any customer never ordered?</h3><p>Use a <code>LEFT JOIN</code> and keep the customers that found no order.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Customers with no order</th></tr></thead><tbody><tr><th scope="row">0</th></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>SELECT COUNT(*) AS Never_Ordered
+FROM Customers AS c
+LEFT JOIN Orders AS o ON o.CustomerID = c.CustomerID
+WHERE o.OrderID IS NULL;</code></pre></details><p><strong>Answer.</strong> No. All 25,000 customers have at least one order. Zero rows is a real answer, and it tells you an inner join will not drop anyone.</p><h3>8. Did sales really fall in February 2024?</h3><p><code>LAG</code> brings the previous month onto the same row. February also has fewer days.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Month</th><th scope="col" class="num">Net sales (₹)</th><th scope="col" class="num">Change</th><th scope="col" class="num">Per day (₹)</th></tr></thead><tbody><tr><th scope="row">Jan 2024</th><td class="num">44,529,928.05</td><td class="num"></td><td class="num">1,436,449.29</td></tr><tr><th scope="row">Feb 2024</th><td class="num">41,709,625.62</td><td class="num">−6.33%</td><td class="num">1,438,262.95</td></tr><tr><th scope="row">Mar 2024</th><td class="num">44,675,195.22</td><td class="num">+7.11%</td><td class="num">1,441,135.33</td></tr><tr><th scope="row">Apr 2024</th><td class="num">43,138,617.18</td><td class="num">−3.44%</td><td class="num">1,437,953.91</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>WITH Monthly AS (
+    SELECT DATEFROMPARTS(YEAR(OrderDateTime),
+                         MONTH(OrderDateTime), 1) AS Month_Start,
+           SUM(NetAmount) AS Net_Sales
+    FROM Orders
+    WHERE OrderStatus = 'Delivered'
+      AND OrderDateTime &gt;= '2024-01-01'
+      AND OrderDateTime &lt; '2024-05-01'
+    GROUP BY YEAR(OrderDateTime), MONTH(OrderDateTime)
+)
+SELECT Month_Start,
+       ROUND(Net_Sales, 2) AS Net_Sales,
+       ROUND(100 * (Net_Sales / LAG(Net_Sales) OVER (ORDER BY Month_Start)
+                    - 1), 2) AS Change_Pct,
+       ROUND(Net_Sales / DAY(EOMONTH(Month_Start)), 2) AS Per_Day
+FROM Monthly
+ORDER BY Month_Start;</code></pre></details><p><strong>Answer.</strong> The total fell 6.33%, but sales per day rose slightly. The month was shorter, and demand did not drop.</p><h3>9. Which store leads in each city?</h3><p>Rank stores inside each city with <code>PARTITION BY</code>, then keep rank 1.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">City</th><th scope="col">Store</th><th scope="col" class="num">Net sales (₹)</th></tr></thead><tbody><tr><th scope="row">Kolkata</th><td>Dark Store 109</td><td class="num">7,047,579.51</td></tr><tr><th scope="row">Pune</th><td>Dark Store 146</td><td class="num">7,045,115.29</td></tr><tr><th scope="row">Delhi</th><td>Dark Store 98</td><td class="num">7,014,193.66</td></tr><tr><th scope="row">Noida</th><td>Dark Store 159</td><td class="num">7,011,213.27</td></tr><tr><th scope="row">Chennai</th><td>Dark Store 83</td><td class="num">7,011,128.41</td></tr><tr><th scope="row">Mumbai</th><td>Dark Store 16</td><td class="num">7,004,850.36</td></tr><tr><th scope="row">Bangalore</th><td>Dark Store 151</td><td class="num">6,969,455.46</td></tr><tr><th scope="row">Hyderabad</th><td>Dark Store 3</td><td class="num">6,967,918.47</td></tr><tr><th scope="row">Gurgaon</th><td>Dark Store 130</td><td class="num">6,912,635.21</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>WITH Ranked AS (
+    SELECT s.City, s.StoreName,
+           SUM(o.NetAmount) AS Net_Sales,
+           ROW_NUMBER() OVER (PARTITION BY s.City
+                              ORDER BY SUM(o.NetAmount) DESC) AS City_Rank
+    FROM Orders AS o
+    JOIN Stores AS s ON s.StoreID = o.StoreID
+    WHERE o.OrderStatus = 'Delivered'
+    GROUP BY s.City, s.StoreName
+)
+SELECT City, StoreName, ROUND(Net_Sales, 2) AS Net_Sales
+FROM Ranked
+WHERE City_Rank = 1
+ORDER BY Net_Sales DESC;</code></pre></details><p><strong>Answer.</strong> Dark Store 109 in Kolkata has the highest sales of all 180 stores.</p><h3>10. How much of sales comes from the top 10% of customers?</h3><p><code>NTILE(10)</code> splits customers into ten equal groups by what they spent.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Top customers</th><th scope="col" class="num">Their sales (₹)</th><th scope="col" class="num">Share</th></tr></thead><tbody><tr><th scope="row">2,500</th><td class="num">180,352,861.95</td><td class="num">14.82%</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>WITH Spend AS (
+    SELECT CustomerID,
+           SUM(NetAmount) AS Net_Sales,
+           NTILE(10) OVER (ORDER BY SUM(NetAmount) DESC) AS Spend_Group
+    FROM Orders
+    WHERE OrderStatus = 'Delivered'
+    GROUP BY CustomerID
+)
+SELECT COUNT(CASE WHEN Spend_Group = 1 THEN 1 END) AS Top_Customers,
+       ROUND(SUM(CASE WHEN Spend_Group = 1
+                      THEN Net_Sales ELSE 0 END), 2) AS Top_Sales,
+       ROUND(100.0 * SUM(CASE WHEN Spend_Group = 1
+                              THEN Net_Sales ELSE 0 END)
+             / SUM(Net_Sales), 2) AS Share_Pct
+FROM Spend;</code></pre></details><p><strong>Answer.</strong> 14.82%. The usual 80/20 pattern is missing here, because this synthetic data spreads orders evenly.</p>
+    </section>
+    <section id="cleaning">
+      <h2>Data cleaning: fashion orders and UPI payments</h2>
+      <h3>11. Can you fill the missing cities from the PIN code?</h3><p>The fashion data has a second file with one row for each PIN code.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Orders with no city</th><th scope="col" class="num">Found from the PIN code</th></tr></thead><tbody><tr><th scope="row">3,750</th><td class="num">3,750</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>SELECT COUNT(*) AS Missing_City,
+       COUNT(g.City) AS Found_By_PIN
+FROM RawSales AS r
+LEFT JOIN Geography AS g ON g.[PIN Code] = r.[PIN Code]
+WHERE r.City IS NULL;</code></pre></details><p><strong>Answer.</strong> Yes, all 3,750 of them.</p><h3>12. Do bigger discounts sell more units per order?</h3><p>Remove the 375 repeated orders first. <code>[Gross Sales]</code> is blank in some rows, so work from the quantity and unit price.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Discount</th><th scope="col" class="num">Orders</th><th scope="col" class="num">Units per order</th><th scope="col" class="num">Average order (₹)</th></tr></thead><tbody><tr><th scope="row">No discount</th><td class="num">18,320</td><td class="num">1.44</td><td class="num">2,298.49</td></tr><tr><th scope="row">Below 25%</th><td class="num">36,941</td><td class="num">1.44</td><td class="num">2,046.11</td></tr><tr><th scope="row">25% or more</th><td class="num">19,364</td><td class="num">1.43</td><td class="num">1,667.92</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>WITH Numbered AS (
+    SELECT *,
+           ROW_NUMBER() OVER (PARTITION BY [Transaction ID]
+                              ORDER BY [Order Date &amp; Time]) AS Copy_No
+    FROM RawSales
+)
+SELECT CASE WHEN [Discount %] = 0 THEN 'No discount'
+            WHEN [Discount %] &lt; 0.25 THEN 'Below 25%'
+            ELSE '25% or more' END AS Discount_Group,
+       COUNT(*) AS Orders,
+       ROUND(AVG(1.0 * Quantity), 2) AS Units_Per_Order,
+       ROUND(SUM(Quantity * [Unit Price] * (1 - [Discount %]))
+             / COUNT(*), 2) AS Avg_Order
+FROM Numbered
+WHERE Copy_No = 1
+GROUP BY CASE WHEN [Discount %] = 0 THEN 'No discount'
+              WHEN [Discount %] &lt; 0.25 THEN 'Below 25%'
+              ELSE '25% or more' END
+ORDER BY Avg_Order DESC;</code></pre></details><p><strong>Answer.</strong> No. An order holds about 1.4 units at every discount level. In this data, a bigger discount only lowers the value of the order.</p><h3>13. How many payments fall in each financial year?</h3><p>The payment date is text, day first. Convert it, then move it back three months.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Year starting April</th><th scope="col" class="num">Payments</th><th scope="col" class="num">Gross amount (₹)</th></tr></thead><tbody><tr><th scope="row">2024</th><td class="num">400,148</td><td class="num">274,402,553.74</td></tr><tr><th scope="row">2025</th><td class="num">399,851</td><td class="num">274,468,065.80</td></tr><tr><th scope="row">2026</th><td class="num">1</td><td class="num">601.85</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>WITH Dated AS (
+    SELECT TRY_CONVERT(date, LEFT(TransactionDateTime, 10), 105) AS Pay_Date,
+           GrossAmount
+    FROM Payments
+)
+SELECT YEAR(DATEADD(month, -3, Pay_Date)) AS FY_Start,
+       COUNT(*) AS Payments,
+       ROUND(SUM(GrossAmount), 2) AS Gross_Amount
+FROM Dated
+GROUP BY YEAR(DATEADD(month, -3, Pay_Date))
+ORDER BY FY_Start;</code></pre></details><p><strong>Answer.</strong> About 4 lakh in each full year. One payment lands in a third year, because it was made on 1 April 2026. Check the edges of your date range for rows like this.</p><h3>14. Which bank has the best success rate?</h3><p>The status is written as both Success and success. Make the case match before you count.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Bank</th><th scope="col" class="num">Payments</th><th scope="col" class="num">Success rate</th></tr></thead><tbody><tr><th scope="row">Paytm Payments Bank</th><td class="num">100,339</td><td class="num">85.78%</td></tr><tr><th scope="row">State Bank of India</th><td class="num">100,201</td><td class="num">85.76%</td></tr><tr><th scope="row">Axis Bank</th><td class="num">100,453</td><td class="num">85.75%</td></tr><tr><th scope="row">Kotak Mahindra Bank</th><td class="num">99,957</td><td class="num">85.72%</td></tr><tr><th scope="row">Punjab National Bank</th><td class="num">99,551</td><td class="num">85.70%</td></tr><tr><th scope="row">HDFC Bank</th><td class="num">99,556</td><td class="num">85.66%</td></tr><tr><th scope="row">Bank of Baroda</th><td class="num">99,940</td><td class="num">85.61%</td></tr><tr><th scope="row">ICICI Bank</th><td class="num">100,003</td><td class="num">85.55%</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>SELECT b.BankName,
+       COUNT(*) AS Payments,
+       ROUND(100.0 * SUM(CASE WHEN LOWER(p.TransactionStatus) = 'success'
+                              THEN 1 ELSE 0 END) / COUNT(*), 2) AS Success_Pct
+FROM Payments AS p
+JOIN Banks AS b ON b.BankKey = p.BankKey
+GROUP BY b.BankName
+ORDER BY Success_Pct DESC;</code></pre></details><p><strong>Answer.</strong> Paytm Payments Bank at 85.78%, but the lowest bank is at 85.55%. A gap of 0.23 points is too small to choose a bank on.</p><h3>15. Which failure reason blocks the most money?</h3><p>Group the payments that did not succeed by <code>FailureReason</code> and add up their value.</p><div class="table-wrap"><table class="data-table guide-table"><caption>Result to match</caption><thead><tr><th scope="col">Failure reason</th><th scope="col" class="num">Payments</th><th scope="col" class="num">Gross amount (₹)</th></tr></thead><tbody><tr><th scope="row">Bank Timeout</th><td class="num">27,142</td><td class="num">18,554,533.86</td></tr><tr><th scope="row">UPI Declined</th><td class="num">26,728</td><td class="num">18,538,637.59</td></tr><tr><th scope="row">Network Error</th><td class="num">26,589</td><td class="num">18,282,903.46</td></tr><tr><th scope="row">Fraud Blocked</th><td class="num">23,323</td><td class="num">16,244,841.96</td></tr><tr><th scope="row">Issuer Offline</th><td class="num">7,219</td><td class="num">5,014,920.28</td></tr><tr><th scope="row">Limit Exceeded</th><td class="num">3,458</td><td class="num">2,379,311.86</td></tr></tbody></table></div><details class="more-columns"><summary>Show the query</summary><pre class="query" tabindex="0"><code>SELECT FailureReason,
+       COUNT(*) AS Payments,
+       ROUND(SUM(GrossAmount), 2) AS Gross_Amount
+FROM Payments
+WHERE FailureReason IS NOT NULL
+GROUP BY FailureReason
+ORDER BY SUM(GrossAmount) DESC;</code></pre></details><p><strong>Answer.</strong> Bank timeouts, by a narrow margin over declined UPI payments.</p>
+    </section>
+    <section id="other-databases">
+      <h2>How to run these queries in MySQL or PostgreSQL</h2>
+      <p>The queries use SQL Server syntax. Most of each query stays the same elsewhere. These are the parts to change:</p><div class="table-wrap"><table class="data-table guide-table syntax"><caption>SQL Server syntax used here, and its equivalents</caption><thead><tr><th scope="col">SQL Server</th><th scope="col">MySQL</th><th scope="col">PostgreSQL</th></tr></thead><tbody><tr><th scope="row"><code>[Product line]</code></th><td><code>`Product line`</code></td><td><code>"Product line"</code></td></tr><tr><th scope="row"><code>EOMONTH(d)</code></th><td><code>LAST_DAY(d)</code></td><td><code>date_trunc('month', d) + interval '1 month - 1 day'</code></td></tr><tr><th scope="row"><code>DATEFROMPARTS(YEAR(d), MONTH(d), 1)</code></th><td><code>DATE_FORMAT(d, '%Y-%m-01')</code></td><td><code>date_trunc('month', d)</code></td></tr><tr><th scope="row"><code>DATEADD(month, -3, d)</code></th><td><code>DATE_SUB(d, INTERVAL 3 MONTH)</code></td><td><code>d - interval '3 months'</code></td></tr><tr><th scope="row"><code>TRY_CONVERT(date, s, 105)</code></th><td><code>STR_TO_DATE(s, '%d-%m-%Y')</code></td><td><code>to_date(s, 'DD-MM-YYYY')</code></td></tr></tbody></table></div><p>PostgreSQL also has no <code>YEAR(d)</code>. Use <code>EXTRACT(YEAR FROM d)</code> instead.</p>
+    </section>
+    <section id="faq">
+      <h2>SQL dataset questions</h2>
+      <h3>Where can I get free datasets to practise SQL?</h3>
+      <p>This page has five, with 15 questions and the result for each. <a href="https://www.kaggle.com/datasets">Kaggle</a> has the widest choice of CSV files, and Microsoft publishes the <a href="https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure">AdventureWorks sample databases</a> for SQL Server.</p>
+      <h3>Which dataset is best for SQL beginners?</h3>
+      <p>The <a href="/walmart-sales-dataset.html">Walmart dataset</a>. It is one table with 2,000 rows, so you can check your first results by eye.</p>
+      <h3>Which dataset is good for practising SQL joins?</h3>
+      <p>The <a href="/zepto-sales-dataset.html">Zepto dataset</a>. It has an orders table and five supporting tables, and every ID in the orders table has a match.</p>
+      <h3>Do you have longer SQL projects with solutions?</h3>
+      <p>Yes. My <a href="/sql-case-studies.html">SQL case studies with solutions</a> take one business question at a time and explain the full reasoning.</p>
+    </section>
+    <section id="next">
+      <h2>Open a dataset</h2>
+      <ul class="dataset-links"><li><a href="/walmart-sales-dataset.html"><strong>Walmart sales dataset for SQL practice</strong><span>2,000 rows · Beginner</span></a></li><li><a href="/zepto-sales-dataset.html"><strong>Zepto sales dataset for SQL and Power BI</strong><span>650,000 rows · Large</span></a></li><li><a href="/paytm-upi-transactions-dataset.html"><strong>Paytm UPI transactions dataset</strong><span>800,000 rows · Large</span></a></li></ul>
+      <p><a class="case-link" href="/datasets.html">Compare all ten free datasets</a></p>
+    </section>
+  </article>
+</main>
+<footer class="shell foot">
+  <span><a href="/">Arjun Gupta (Arjun Analyst)</a> · Data Analyst · New Delhi, India · <a href="/sql-case-studies.html">SQL case studies</a> · <a href="/datasets.html">Free&nbsp;datasets</a></span>
+  <a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+  <div class="social" role="group" aria-label="Professional profiles">
+    <a rel="me" href="https://www.linkedin.com/in/arjunguptadataanalyst/">LinkedIn</a>
+    <a rel="me" href="https://github.com/arjunguptadataanalyst">GitHub</a>
+    <a rel="me" href="https://www.kaggle.com/arjunguptadatanalyst">Kaggle</a>
+    <a rel="me" href="https://arjunguptadataanalyst.medium.com/">Medium</a>
+    <a rel="me" href="https://about.me/arjunguptadataanalyst">About.me</a>
+    <a rel="me" href="https://www.youtube.com/@arjun.analyst">YouTube</a>
+    <a rel="me" href="https://www.instagram.com/arjun.analyst/">Instagram</a>
+  </div>
+</footer>
+</body>
+</html>

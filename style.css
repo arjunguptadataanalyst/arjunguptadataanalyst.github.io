@@ -825,3 +825,17 @@ html:has(#project-viewer[open]) { overflow: hidden }
   .data-table.guide-table :is(th,td) { padding-right: .6rem }
   .data-table.guide-table .num { padding-left: .4rem; padding-right: 0 }
 }
+.detail.guide-page section h3 { font-size: 1.2rem; line-height: 1.35; margin-top: 2.2rem; max-width: 40rem }
+.guide-page .more-columns { margin: .2rem 0 .8rem }
+.guide-page .more-columns pre { margin-top: .3rem }
+.guide-page h3 ~ .table-wrap { margin: .9rem 0 .4rem; max-width: 46rem }
+.guide-page :is(p,li) code { font-size: .95em; overflow-wrap: anywhere }
+.data-table.syntax code { font-size: .86rem }
+.data-table.guide-table .num + :is(th,td):not(.num) { padding-left: 1.6rem }
+@media (max-width:640px) {
+  .data-table.guide-table th.num { white-space: normal }
+  .guide-page h3 ~ .table-wrap .guide-table { font-size: .84rem }
+  .data-table.syntax { min-width: 38rem }
+}
+.guide-page pre.query { max-width: 46rem; font-size: .88rem; white-space: pre; overflow-wrap: normal }
+@media (max-width:640px) { .guide-page pre.query { font-size: .8rem } }

@@ -33,6 +33,8 @@
 
 - [Free datasets for Power BI practice](https://arjunguptadataanalyst.github.io/power-bi-practice-datasets.html): Six free datasets for Power BI practice, from one table to seven. Each has the relationships to draw, a first DAX measure and a total to check your model.
 - [Indian datasets for data analysis practice](https://arjunguptadataanalyst.github.io/indian-datasets-for-data-analysis.html): Eight free Indian datasets for data analysis practice in CSV, six public data sources, and how to handle Indian dates, financial years, lakh and crore.
+- [Free datasets for SQL practice](https://arjunguptadataanalyst.github.io/sql-practice-datasets.html): Five free CSV datasets for SQL practice with 15 questions, from GROUP BY to window functions. Each has a query and a result from the full file to match.
+- [Free datasets for Excel practice](https://arjunguptadataanalyst.github.io/excel-practice-datasets.html): Four free datasets for Excel practice, with 12 tasks on formulas, PivotTables and data cleaning. Each task has an answer from the full file to check.
 
 ## Free dataset pages
 
