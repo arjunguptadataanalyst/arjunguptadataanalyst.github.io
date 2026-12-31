@@ -17,6 +17,7 @@
 - [Résumé](https://arjunguptadataanalyst.github.io/resume.html): one-page data analyst résumé
 - [What does a data analyst do? Six examples](https://arjunguptadataanalyst.github.io/data-analyst-work.html)
 - [SQL case studies with solutions](https://arjunguptadataanalyst.github.io/sql-case-studies.html): three SQL Server case studies with questions, queries, results and datasets
+- [Free practice datasets](https://arjunguptadataanalyst.github.io/datasets.html): UPI payments, quick commerce, fashion and supermarket sales data for SQL, Power BI and Excel, with sizes, files and which one to pick
 - [Teaching & talks](https://arjunguptadataanalyst.github.io/teaching.html): training, guest lectures, CSR programmes and credited student projects
 
 ## Case studies
@@ -27,6 +28,15 @@
 - [Superstore Power BI sales dashboard](https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html): across 5,901 sample orders, Technology earned 51.6% of profit on 30.1% of sales
 - [ITC Hotels booking channels in Python](https://arjunguptadataanalyst.github.io/itc-hotels-python.html): across 300,000 synthetic bookings the hotel website led on average booking value by ₹96.26, but for checked-out stays MakeMyTrip led by ₹284.43
 - [Bonkers Corner Excel sales dashboard](https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html): across 74,625 simulated transactions, profit per ₹100 of sales fell from ₹47.03 on regular sales to ₹31.04 on Black Friday
+
+## Datasets on Kaggle
+
+- [Paytm UPI Transactions Dataset (Synthetic)](https://www.kaggle.com/datasets/arjunguptadatanalyst/paytm-upi-transactions-dataset): 800,000 raw synthetic payments, April 2024 to April 2026, with six supporting tables for data cleaning practice. Not real Paytm data
+- [Zepto Sales Dataset: Quick Commerce (Synthetic)](https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset): 650,000 synthetic grocery orders, January 2023 to April 2025, in a six-table star schema. Not real Zepto data
+- [Bonkers Corner Sales Dataset + Excel Dashboard](https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard): 75,000 raw simulated rows for data cleaning, plus the cleaned 74,625 orders and the finished Excel workbook
+- [Walmart Sales Dataset for SQL (2,000 Invoices)](https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql): 1,000 rows adapted from the public Supermarket Sales sample and 1,000 synthetic rows. Not real Walmart data
+
+To cite one of these datasets: Gupta, A. (2026). Dataset title [Data set]. Kaggle. Dataset link. Ready-made citations: https://arjunguptadataanalyst.github.io/datasets.html#cite
 
 ## Official profiles
 

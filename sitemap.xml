@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://arjunguptadataanalyst.github.io/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://arjunguptadataanalyst.github.io/arjun-gupta.webp?v=2</image:loc>
     </image:image>
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://arjunguptadataanalyst.github.io/walmart-sql.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://arjunguptadataanalyst.github.io/walmart-sql-product-line-sales.png</image:loc>
     </image:image>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://arjunguptadataanalyst.github.io/bonkers-corner-excel.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://arjunguptadataanalyst.github.io/bonkers-corner-excel-sales-dashboard.png</image:loc>
     </image:image>
@@ -150,6 +150,22 @@
   </url>
   <url>
     <loc>https://arjunguptadataanalyst.github.io/sql-case-studies.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://arjunguptadataanalyst.github.io/datasets.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/upi-wallet-payments-synthetic-dataset-cover.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/quick-commerce-sales-synthetic-dataset-cover.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/fashion-sales-raw-data-excel-dashboard-dataset-cover.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://arjunguptadataanalyst.github.io/supermarket-sales-sql-practice-dataset-cover.webp</image:loc>
+    </image:image>
   </url>
 </urlset>
