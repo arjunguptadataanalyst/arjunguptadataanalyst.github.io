@@ -43,6 +43,10 @@ p+p { margin-top: .7rem }
 .brand { text-decoration: none; font-size: clamp(1.2rem,2vw,1.45rem); font-weight: 720; letter-spacing: -.045em; white-space: nowrap }
 .main-nav { gap: clamp(.9rem,2vw,1.65rem) }
 .main-nav a { font-size: .96rem; text-decoration: none }
+@media (min-width: 50.01rem) and (max-width: 60rem) {
+  .main-nav { gap: .7rem }
+  .main-nav a { font-size: .9rem }
+}
 .main-nav .resume-link,.nav-toggle { border: 1px solid #879b78; border-radius: 2rem; padding: .38rem .95rem; font-weight: 650 }
 .main-nav .resume-link:is(:hover,:focus-visible),.nav-toggle:is(:hover,:focus-visible) { border-color: var(--accent); color: var(--accent) }
 .nav-toggle { display: none; font: inherit; font-size: .94rem; font-weight: 650; background: transparent; color: var(--ink); cursor: pointer; align-items: center; gap: .55rem }
@@ -652,6 +656,25 @@ html:has(#project-viewer[open]) { overflow: hidden }
 .data-table th:not(:first-child),.data-table td:not(:first-child) { text-align: right }
 .detail section ol { max-width: 65ch; color: var(--muted); padding-left: 1.3rem; display: grid; gap: .4rem; margin-top: 1rem }
 .detail section h3 { font-size: 1.12rem; margin: 1.6rem 0 .45rem }
+/* Dataset library: cover beside the notes on laptops, above them on phones */
+.dataset-entry { display: grid; gap: 1rem 2rem; padding-block: 2rem; border-top: 1px solid var(--line); scroll-margin-top: 5rem }
+.detail section > p + .dataset-entry { margin-top: 1.4rem }
+.dataset-entry:last-child { padding-bottom: .6rem }
+.dataset-entry img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: .75rem }
+.detail .dataset-entry h3 { font-size: clamp(1.25rem,2.1vw,1.45rem); line-height: 1.25; margin: 0 0 .55rem; text-wrap: balance }
+.detail .dataset-entry p { font-size: 1.02rem }
+.detail .dataset-entry p + p { margin-top: .6rem }
+@media (min-width: 48rem) {
+  .dataset-entry { grid-template-columns: 20rem minmax(0,1fr); align-items: start }
+}
+.dataset-table th,.dataset-table td { vertical-align: baseline }
+.dataset-table th[scope=row] { font-weight: 500 }
+.data-table.dataset-table :is(th,td):nth-child(2) { text-align: left }
+@media (max-width: 34rem) {
+  .dataset-table { font-size: .9rem }
+  .dataset-table :is(th,td) { white-space: normal; padding: .55rem .5rem .55rem 0 }
+  .dataset-table :is(th,td):nth-child(n+3) { white-space: nowrap; padding-right: 0; padding-left: .5rem }
+}
 /* Pointer effects. effects.js moves the light and dots, which sit outside the layout and never take a click. */
 .pointer-glow,.click-dots { position: fixed; pointer-events: none }
 .pointer-glow {
