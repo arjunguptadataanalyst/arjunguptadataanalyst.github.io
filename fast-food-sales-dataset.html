@@ -57,7 +57,7 @@
       "isAccessibleForFree": true,
       "inLanguage": "en",
       "datePublished": "2026-12-31",
-      "dateModified": "2026-12-31",
+      "dateModified": "2027-01-01",
       "image": "https://arjunguptadataanalyst.github.io/fast-food-sales-india-simulated-dataset-cover.jpg",
       "keywords": [
         "fast food sales dataset",
@@ -224,26 +224,25 @@
     </section>
     <section id="try">
       <h2>Which menu category earns the most?</h2>
-      <p>Load the sales table as Sales and the menu as Products. Leave out the rows marked as duplicates first.</p>
+      <p>Load the sales table as Sales and the menu as Products. Use a <code>LEFT JOIN</code>, so that rows without a product still count.</p>
       <pre><code>SELECT p.Category,
        COUNT(*) AS Order_Lines,
        ROUND(SUM(s.NetSale), 2) AS Net_Sales
 FROM Sales AS s
-JOIN Products AS p ON p.ProductID = s.ProductID
-WHERE s.Notes IS NULL OR s.Notes &lt;&gt; 'dup'
+LEFT JOIN Products AS p ON p.ProductID = s.ProductID
 GROUP BY p.Category
 ORDER BY Net_Sales DESC;</code></pre>
-      <div class="table-wrap"><table class="data-table"><caption>All eight menu categories, in rupees</caption><thead><tr><th scope="col">Category</th><th scope="col">Order lines</th><th scope="col">Net sales</th></tr></thead><tbody><tr><th scope="row">Chaat</th><td>10,616</td><td>1,180,220.98</td></tr><tr><th scope="row">Main Course</th><td>3,682</td><td>585,061.96</td></tr><tr><th scope="row">Beverage</th><td>2,563</td><td>203,515.46</td></tr><tr><th scope="row">Thali</th><td>397</td><td>119,469.27</td></tr><tr><th scope="row">Chinese</th><td>342</td><td>43,094.25</td></tr><tr><th scope="row">Dessert</th><td>1,145</td><td>34,016.90</td></tr><tr><th scope="row">Bakery</th><td>396</td><td>18,682.84</td></tr><tr><th scope="row">Namkeen</th><td>380</td><td>17,150.67</td></tr></tbody></table></div>
-      <p><strong>Answer.</strong> Chaat earns ₹1,180,220.98, about 54% of the total. The join also leaves out 60 rows with no <code>ProductID</code>, worth ₹6,756.37, so mention them when you report the figure.</p>
-      <p>For a bigger model with the same shape, try the <a href="/zepto-sales-dataset.html">Zepto sales dataset</a> next.</p>
+      <div class="table-wrap"><table class="data-table"><caption>All eight menu categories and the blank one, in rupees</caption><thead><tr><th scope="col">Category</th><th scope="col">Order lines</th><th scope="col">Net sales</th></tr></thead><tbody><tr><th scope="row">Chaat</th><td>10,832</td><td>1,203,734.63</td></tr><tr><th scope="row">Main Course</th><td>3,771</td><td>598,753.99</td></tr><tr><th scope="row">Beverage</th><td>2,616</td><td>208,182.31</td></tr><tr><th scope="row">Thali</th><td>405</td><td>122,465.16</td></tr><tr><th scope="row">Chinese</th><td>342</td><td>43,094.25</td></tr><tr><th scope="row">Dessert</th><td>1,178</td><td>34,908.27</td></tr><tr><th scope="row">Bakery</th><td>407</td><td>19,169.17</td></tr><tr><th scope="row">Namkeen</th><td>384</td><td>17,343.24</td></tr><tr><th scope="row">NULL</th><td>65</td><td>7,214.09</td></tr></tbody></table></div>
+      <p><strong>Answer.</strong> Chaat earns ₹1,203,734.63, about 53% of the total. The last line holds 65 rows with no <code>ProductID</code>. An inner join would drop them without telling you.</p>
+      <p><a href="https://www.kaggle.com/code/arjunguptadatanalyst/fast-food-sales-data-cleaning-and-star-schema">See the cleaning and the star schema in a Python notebook</a>. For a bigger model with the same shape, try the <a href="/zepto-sales-dataset.html">Zepto sales dataset</a> next.</p>
     </section>
     <section id="watch">
       <h2>What to check before you analyse it</h2>
-      <ul class="notes"><li>419 rows are marked <code>dup</code> in <code>Notes</code>. Decide what to do with them before you total anything.</li><li><code>PaymentType</code> in the sales table holds the payment ID, 1 to 4, and not the name. Join it to <code>PaymentID</code>.</li><li>390 unit prices are not plain numbers, for example ₹ 33.55 with the symbol in the cell.</li><li>32 rows are marked <code>RETURN</code>, and some quantities are negative.</li><li><code>ProductID</code> is blank in 65 rows and <code>CustomerID</code> in 367, so an inner join drops them.</li></ul>
+      <ul class="notes"><li>419 rows are marked <code>dup</code> in <code>Notes</code>, but none of them is an exact copy of another row. Test a label like this before you delete anything.</li><li><code>PaymentType</code> in the sales table holds the payment ID, 1 to 4, and not the name. Join it to <code>PaymentID</code>.</li><li>390 unit prices are not plain numbers, for example ₹ 33.55 with the symbol in the cell.</li><li>32 rows are marked <code>RETURN</code>, and some quantities are negative.</li><li><code>ProductID</code> is blank in 65 rows and <code>CustomerID</code> in 367, so an inner join drops them.</li></ul>
     </section>
     <section id="questions">
       <h2>Practice questions</h2>
-      <ol><li>Which outlet sells the most, and does it change on weekends?</li><li>How many items are in an average order?</li><li>Do loyalty customers spend more per order than others?</li><li>How much does the sales total change once you remove the duplicates?</li></ol>
+      <ol><li>Which outlet sells the most, and does it change on weekends?</li><li>How many items are in an average order?</li><li>Do loyalty customers spend more per order than others?</li><li>419 rows are marked dup in the Notes column. Which row does each one repeat, if any?</li></ol>
     </section>
     <section id="columns">
       <h2>Column descriptions</h2>
