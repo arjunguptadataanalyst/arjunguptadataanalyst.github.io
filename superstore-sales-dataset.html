@@ -57,7 +57,7 @@
       "isAccessibleForFree": true,
       "inLanguage": "en",
       "datePublished": "2026-12-31",
-      "dateModified": "2026-12-31",
+      "dateModified": "2027-01-01",
       "image": "https://arjunguptadataanalyst.github.io/superstore-sales-power-bi-dataset-cover.jpg",
       "keywords": [
         "Superstore dataset",
@@ -203,11 +203,11 @@ GROUP BY Category
 ORDER BY Profit DESC;</code></pre>
       <div class="table-wrap"><table class="data-table"><caption>All three categories, in the source units</caption><thead><tr><th scope="col">Category</th><th scope="col">Sales</th><th scope="col">Profit</th><th scope="col">Margin %</th></tr></thead><tbody><tr><th scope="row">Technology</th><td>470,588</td><td>90,458</td><td>19.2</td></tr><tr><th scope="row">Office Supplies</th><td>643,708</td><td>74,797</td><td>11.6</td></tr><tr><th scope="row">Furniture</th><td>451,509</td><td>10,007</td><td>2.2</td></tr></tbody></table></div>
       <p><strong>Answer.</strong> Office Supplies sells the most, but Technology earns more than half of the profit on 30.1% of the sales. Furniture sells almost as much as Technology and keeps very little of it.</p>
-      <p><a href="/retail-sales-power-bi.html">Read the Power BI case study</a>, or see the <a href="https://github.com/arjunguptadataanalyst/superstore-power-bi">project on GitHub</a>.</p>
+      <p><a href="/retail-sales-power-bi.html">Read the Power BI case study</a>, see the <a href="https://github.com/arjunguptadataanalyst/superstore-power-bi">project on GitHub</a>, or follow the <a href="https://www.kaggle.com/code/arjunguptadatanalyst/superstore-sales-analysis-where-profit-leaks">profit analysis in a Python notebook</a>.</p>
     </section>
     <section id="watch">
       <h2>What to check before you analyse it</h2>
-      <ul class="notes"><li>This is a smaller version of Superstore with two years of orders, so totals will not match other Superstore files.</li><li>One order can have several lines. Count distinct <code>Order Key</code> values when you want the number of orders.</li><li><code>Sales</code> and <code>Profit</code> have no currency in the source.</li></ul>
+      <ul class="notes"><li>This is a smaller version of Superstore with two years of orders, so totals will not match other Superstore files.</li><li>One order can have several lines. Count distinct <code>Order Key</code> values when you want the number of orders.</li><li><code>Sales</code> and <code>Profit</code> have no currency in the source.</li><li>14 order lines show a profit higher than the sale itself. One copier line has 8,399.98 of profit on a sale of 499.95. Check these lines before you quote a margin.</li></ul>
     </section>
     <section id="questions">
       <h2>Practice questions</h2>
